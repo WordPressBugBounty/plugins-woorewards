@@ -4170,6 +4170,58 @@ msgstr "Long Watch Studio"
 msgid "https://longwatchstudio.com"
 msgstr "https://longwatchstudio.com"
 
+#: include/ui/admin.php:525
+msgid "Pressing Apply opens a confirmation screen with the number of selected orders and customers. No loyalty email is sent unless you tick the box there."
+msgstr "Valider ouvre un écran de confirmation indiquant le nombre de commandes et de clients sélectionnés. Aucun e-mail de fidélité n’est envoyé tant que vous n’avez pas coché la case de cet écran."
+
+#: include/ui/woocommerce/ordersbulk.php:91
+msgid "Sorry, you are not allowed to access this page."
+msgstr "Désolé, vous n’êtes pas autorisé à accéder à cette page."
+
+#: include/ui/woocommerce/ordersbulk.php:114
+msgid "The link has expired, please select the orders again."
+msgstr "Le lien a expiré, veuillez sélectionner à nouveau les commandes."
+
+#. translators: %d: number of orders selected in the Orders list
+#: include/ui/woocommerce/ordersbulk.php:134
+#, php-format
+msgid "%d selected order"
+msgid_plural "%d selected orders"
+msgstr[0] "%d commande sélectionnée"
+msgstr[1] "%d commandes sélectionnées"
+
+#. translators: %d: number of distinct customers among the selected orders
+#: include/ui/woocommerce/ordersbulk.php:136
+#, php-format
+msgid "%d customer among the selected orders"
+msgid_plural "%d customers among the selected orders"
+msgstr[0] "%d client parmi les commandes sélectionnées"
+msgstr[1] "%d clients parmi les commandes sélectionnées"
+
+#: include/ui/woocommerce/ordersbulk.php:139
+msgid "Loyalty emails currently enabled:"
+msgstr "E-mails de fidélité actuellement activés :"
+
+#: include/ui/woocommerce/ordersbulk.php:140
+msgid "none"
+msgstr "aucun"
+
+#: include/ui/woocommerce/ordersbulk.php:148
+msgid "Send loyalty emails to these customers"
+msgstr "Envoyer les e-mails de fidélité à ces clients"
+
+#: include/ui/woocommerce/ordersbulk.php:149
+msgid "Confirm"
+msgstr "Confirmer"
+
+#: include/ui/woocommerce/ordersbulk.php:150
+msgid "Cancel"
+msgstr "Annuler"
+
+#: include/ui/woocommerce/ordersbulk.php:167
+msgid "Available rewards"
+msgstr "Récompenses disponibles"
+
 #~ msgid "Start date"
 #~ msgstr "Date de début"
 

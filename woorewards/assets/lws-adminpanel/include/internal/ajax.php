@@ -36,10 +36,12 @@ class Ajax
 
 	public function permanentDismiss()
 	{
-		// phpcs:ignore WordPress.Security.NonceVerification.Recommended
-		if( isset($_GET['key']) && !empty($_GET['key']) )
+		if (!\check_ajax_referer('lws_adminpanel_forget_notice', 'nonce', false) || !\current_user_can('manage_options')) {
+			\wp_send_json_error('Unauthorized access', 403);
+		}
+		if( isset($_POST['key']) && !empty($_POST['key']) )
 		{
-			$key = sanitize_text_field(wp_unslash($_GET['key'])); // phpcs:ignore WordPress.Security.NonceVerification.Recommended
+			$key = sanitize_text_field(wp_unslash($_POST['key']));
 			\update_site_option(
 				'lws_adminpanel_notices',
 				array_filter(
@@ -49,6 +51,7 @@ class Ajax
 				)
 			);
 		}
+		\wp_send_json_success();
 	}
 
 	/** @param $_REQUEST['term'] (string) filter on post_title
@@ -453,6 +456,8 @@ class Ajax
 
 		if( empty($json) || !isset($json->items) || is_null($json->items) )
 		{
+			if ('' === $this->googleApiKey()) // no key, the standard font list stays available
+				\wp_send_json((object)array('items' => array(), 'lastUsedCount' => 0));
 			wp_die();
 		}
 		else
@@ -475,6 +480,8 @@ class Ajax
 	private function getFontsFromGoogle($sort)
 	{
 		$json = null;
+		if ('' === $this->googleApiKey())
+			return $json;
 		$url = 'https://www.googleapis.com/webfonts/v1/webfonts?key=' . $this->googleApiKey();
 		$url .= ('&sort=' . $sort);
 		$response = wp_remote_get( esc_url_raw( $url ) );
@@ -482,7 +489,7 @@ class Ajax
 
 		if( empty($json) || !isset($json->items) || is_null($json->items) )
 		{
-			if (defined('WP_DEBUG') && WP_DEBUG) error_log("Google API return an error. Key used is " . $this->googleApiKey()); // phpcs:ignore WordPress.PHP.DevelopmentFunctions.error_log_error_log
+			if (defined('WP_DEBUG') && WP_DEBUG) error_log("Google API return an error."); // phpcs:ignore WordPress.PHP.DevelopmentFunctions.error_log_error_log
 			if (defined('WP_DEBUG') && WP_DEBUG) error_log( print_r($json,true) ); // phpcs:ignore WordPress.PHP.DevelopmentFunctions.error_log_error_log, WordPress.PHP.DevelopmentFunctions.error_log_print_r
 			$json = null;
 		}
@@ -525,7 +532,6 @@ class Ajax
 	/** @see LWS\Adminpanel\Pages\FieldGoogleAPIsKey */
 	private function googleApiKey()
 	{
-		$val = get_option('lws-private-google-api-key', '');
-		return (!empty($val) ? $val : 'AIzaSyB857on4-LsALSXyTA4GB6kHN_ZdXY_z8c');
+		return trim((string)get_option('lws-private-google-api-key', ''));
 	}
 }

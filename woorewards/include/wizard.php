@@ -129,6 +129,7 @@ class Wizard extends \LWS\Adminpanel\Wizard
 							'title' => '',
 							'type'  => 'radiogrid', // radiogrid is specific to the wizard
 							'extra' => array(
+								'noconfirm' => true,
 								'type' => 'wizard-choice',
 								'source' => array(
 									array(

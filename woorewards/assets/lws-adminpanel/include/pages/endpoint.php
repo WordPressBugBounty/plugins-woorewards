@@ -268,9 +268,8 @@ class Endpoint
 	{
 		$enable = \get_option($this->options['prefix'] . '_enable', null);
 		if (null === $enable) {
+			// not stored: the default may depend on an install state that is not complete yet
 			$enable = $this->options['enable'];
-			// quicker having recorded in DB than running all path until default fallback each time.
-			\update_option($this->options['prefix'] . '_enable', $enable ? 'on' : '');
 		}
 		return $enable;
 	}

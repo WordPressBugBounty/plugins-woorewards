@@ -222,7 +222,29 @@ abstract class Wizard
 	function __construct($slug)
 	{
 		$this->slug = $slug;
-		$this->init();
+		if ($this->userCan())
+			$this->init();
+	}
+
+	/** The capability required to run the wizard.
+	 * Default is the 'rights' of the admin page registered as LWS_WIZARD_SUMMONER.$slug,
+	 * else of the page $slug, else manage_options. */
+	protected function getCapability()
+	{
+		$cap = false;
+		if (\class_exists('\LWS\Adminpanel\Internal\Pages', false)) {
+			$cap = \LWS\Adminpanel\Internal\Pages::getRights(LWS_WIZARD_SUMMONER . $this->slug);
+			if (false === $cap)
+				$cap = \LWS\Adminpanel\Internal\Pages::getRights($this->slug);
+		}
+		if (!$cap)
+			$cap = 'manage_options';
+		return \apply_filters('lws_adminpanel_wizard_capability', $cap, $this->slug);
+	}
+
+	public function userCan()
+	{
+		return \current_user_can($this->getCapability());
 	}
 
 	function scripts()
@@ -262,6 +284,10 @@ abstract class Wizard
 	 * @return array the wizard state, user inputs and so on */
 	public function getData()
 	{
+		if( null === $this->data && !$this->userCan() )
+		{
+			$this->data = array();
+		}
 		if( null === $this->data )
 		{
 			$this->repeat = false;
@@ -443,8 +469,13 @@ abstract class Wizard
 	protected function getAction()
 	{
 		if( !isset($this->action) || null === $this->action )
-			// phpcs:ignore WordPress.Security.NonceVerification.Missing
-			$this->action = isset($_POST['submit']) ? \sanitize_key($_POST['submit']) : false;
+		{
+			$this->action = false;
+			if (isset($_POST['submit'], $_POST['_wpnonce'])
+				&& \wp_verify_nonce(\sanitize_text_field(\wp_unslash($_POST['_wpnonce'])), 'lws-wizard-' . $this->slug)) {
+				$this->action = \sanitize_key($_POST['submit']);
+			}
+		}
 		return $this->action;
 	}
 

@@ -5,7 +5,7 @@
  * Plugin URI: https://plugins.longwatchstudio.com
  * Author: Long Watch Studio
  * Author URI: https://longwatchstudio.com
- * Version: 5.7.8
+ * Version: 5.7.9
  * Text Domain: lws-adminpanel
  *
  */
@@ -42,6 +42,7 @@ if( false === has_action('plugins_loaded', 'lws_adminpanel_init_v4') )
 		$versions = apply_filters('lws_adminpanel_versions', array());
 		uksort($versions, 'version_compare');
 		$file = end($versions);
+		require_once dirname($file).'/functions.php';
 		require dirname($file).'/include/admin.php';
 		$versions = array_keys($versions);
 		\LWS\Adminpanel\Admin::instanciate(end($versions), $file);
@@ -55,7 +56,39 @@ if( false === has_action('plugins_loaded', 'lws_adminpanel_init_v4') )
 }
 
 add_filter('lws_adminpanel_versions', function($versions){
-	$versions['5.7.8'] = __FILE__;
+	$previous = $versions;
+	$versions['5.7.9'] = __FILE__;
+
+	if (defined('WP_DEBUG') && WP_DEBUG) {
+		// same version declared by another copy: warn if their content differs
+		$hash = function($main) {
+			$dir = dirname($main);
+			$files = array('functions.php' => $dir . '/functions.php');
+			foreach (array('include', 'js') as $sub) {
+				if (!is_dir($dir . '/' . $sub))
+					continue;
+				$it = new \RecursiveIteratorIterator(new \RecursiveDirectoryIterator($dir . '/' . $sub, \FilesystemIterator::SKIP_DOTS));
+				foreach ($it as $f) {
+					if (in_array(strtolower($f->getExtension()), array('php', 'js'), true))
+						$files[str_replace('\\', '/', substr($f->getPathname(), strlen($dir) + 1))] = $f->getPathname();
+				}
+			}
+			ksort($files);
+			$ctx = hash_init('md5');
+			foreach ($files as $rel => $path)
+				hash_update($ctx, $rel . "\0" . str_replace("\r", '', (string)@file_get_contents($path)) . "\0");
+			return hash_final($ctx);
+		};
+		foreach ($versions as $version => $file) {
+			if (isset($previous[$version]) && $previous[$version] !== $file && $hash($previous[$version]) !== $hash($file)) {
+				// phpcs:ignore WordPress.PHP.DevelopmentFunctions.error_log_error_log
+				error_log(sprintf('LWS Admin Panel %s is bundled with different content in %s and %s; the latter is used.', $version, $previous[$version], $file));
+			}
+		}
+	}
 	return $versions;
 });
-require dirname(__FILE__) . '/functions.php';
+// Global functions come from the winning copy (lws_adminpanel_init_v4).
+// Loaded after plugins_loaded (plugin activation), no arbitration will run: provide them now.
+if (\did_action('plugins_loaded'))
+	require_once dirname(__FILE__) . '/functions.php';

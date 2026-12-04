@@ -522,13 +522,7 @@ class Admin
 				'gizmo'   => true,
 				'content' => \LWS\Adminpanel\Tools\Conveniences::array2html(array(array(
 					'tag' => 'ul',
-					sprintf('<b style="color: #dd1a1a;">%s</b>', __("If your loyalty program is live, this could lead to lots of rewards being generated and lots of emails being sent", 'woorewards-lite')),
-					sprintf('<b style="color: #dd1a1a;">%s</b>', __("Please make sure you reviewed all the settings before launching this procedure.", 'woorewards-lite')),
-					sprintf('<b style="color: #dd1a1a;">%s</b>', __("Please ensure you agree to send emails to your customers about there activities in loyalty systems or deactivate relevant emails first.", 'woorewards-lite')),
-					sprintf('<a style="color: #dd1a1a;" href="%s" target="_blank">%s</a>', \esc_attr(\add_query_arg(array(
-						'page' => LWS_WOOREWARDS_PAGE . '.appearance',
-						'tab'  => 'sty_mails',
-					), \admin_url('admin.php'))), __("See WooRewards emails settings", 'woorewards-lite')),
+					sprintf('<b style="color: #dd1a1a;">%s</b>', __("Pressing Apply opens a confirmation screen with the number of selected orders and customers. No loyalty email is sent unless you tick the box there.", 'woorewards-lite')),
 				), array(
 					/* translators: %s: URL to WooCommerce Orders */
 					sprintf(__("Go to the <a href='%s'>WooCommerce Orders list</a>.", 'woorewards-lite'), \esc_attr($url)),

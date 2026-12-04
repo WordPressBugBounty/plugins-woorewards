@@ -1,17 +1,17 @@
 <?php
 
 /**
- * Plugin Name: MyRewards
+ * Plugin Name: MyRewards - Loyalty Points and Rewards for WooCommerce
  * Description: Improve your customers experience with Rewards, Levels and Achievements. Use it with WooCommerce to set up a loyalty program.
  * Plugin URI: https://plugins.longwatchstudio.com/product/woorewards/
  * Author: Long Watch Studio
  * Author URI: https://longwatchstudio.com
- * Version: 5.7.10
+ * Version: 5.7.11
  * License: GPLv2 or later
  * Text Domain: woorewards-lite
  * Domain Path: /languages
  * WC requires at least: 7.3.0
- * WC tested up to: 11.2
+ * WC tested up to: 11.3
  *
  *
  */
@@ -109,7 +109,7 @@ final class LWS_WooRewards
 	 */
 	private function defineConstants()
 	{
-		define('LWS_WOOREWARDS_VERSION', '5.7.10');
+		define('LWS_WOOREWARDS_VERSION', '5.7.11');
 		define('LWS_WOOREWARDS_FILE', __FILE__);
 		define('LWS_WOOREWARDS_DOMAIN', 'woorewards-lite');
 		define('LWS_WOOREWARDS_PAGE', 'woorewards');
@@ -147,7 +147,7 @@ final class LWS_WooRewards
 
 	public function addPluginVersion($url)
 	{
-		return '5.7.10';
+		return '5.7.11';
 	}
 
 	public function addDocUrl($url)

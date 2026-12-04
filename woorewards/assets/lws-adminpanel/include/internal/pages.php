@@ -55,6 +55,13 @@ class Pages
 	public $doingAjax = false;
 	public $pageInstances = array();
 	public $pages = array();
+	private static $rights = array();
+
+	/** @return string|false the 'rights' declared by a registered page, false if no page has that id. */
+	public static function getRights($pageId)
+	{
+		return isset(self::$rights[$pageId]) ? self::$rights[$pageId] : false;
+	}
 
 	/** Take an array to build a set of pages. */
 	public static function makePages( $pagesArray )
@@ -83,6 +90,7 @@ class Pages
 			{
 				$id = $page['id'];
 				$this->pages[$id] = apply_filters('lws_adminpanel_make_page_' . $id, $page, self::isCurrentPage($id, $this->doingAjax));
+				self::$rights[$id] = isset($this->pages[$id]['rights']) ? (string)$this->pages[$id]['rights'] : '';
 			}
 			else
 			{

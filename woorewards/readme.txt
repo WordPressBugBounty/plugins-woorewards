@@ -1,87 +1,79 @@
-﻿=== MyRewards ===
+=== MyRewards - Loyalty Points and Rewards for WooCommerce ===
 Contributors: lwsdevelopers
-Tags: loyalty, points, referrals, rewards, coupons
+Tags: points and rewards, loyalty program, woocommerce loyalty, reward points, referral
 Requires at least: 5.3
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.3.0
-Stable tag: 5.7.10
+Stable tag: 5.7.11
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Free top-rated points and rewards program to retain your customers, grow your sales and get new customers.
+WooCommerce loyalty program: reward orders, referrals and product reviews with points, redeemed as cart discounts or WooCommerce coupons.
 
 == Description ==
 
-Loyalty Points and Rewards for WooCommerce - Reward orders, referrals, product reviews and more.
+**MyRewards is a loyalty points and rewards plugin for WooCommerce.** Your customers earn points when they order, refer a friend or review a product, and spend them as a discount on the cart or as WooCommerce coupons.
 
-TOP RATED AND MOST POWERFUL POINTS AND REWARDS PROGRAM FOR WOOCOMMERCE
+A WooCommerce loyalty program brings customers back: they return to use the points they earned, and they bring their friends with them. MyRewards lets you set up that points and rewards program in a few minutes, and adjust every rule afterwards.
 
-In order to increase sales, conversion rates and customer satisfaction, you need to engage your audience with a meaningful loyalty program.
-A loyalty program that will show your values, be attractive and rewarding for your customers.
-MyRewards will help you to achieve that as it is the most powerful and customizable points and rewards program for WooCommerce.
-Try it now to take advantage of all its possibilities.
+[Documentation](https://plugins.longwatchstudio.com/kbtopic/wr/) | [Premium version](https://plugins.longwatchstudio.com/product/woorewards/)
 
-== MyRewards offers the following features for free : ==
-* **Give points when customers spend money** - Set points earned depending on the amount of money spent on orders
-* **Give points on first order** - Welcome your customers and give them some points when they place their first order
-* **Give points on order** - Give points for each order placed by your customers
-* **Give points for referrals** - Give points when customers refer their friends
-* **Give points on Product Review** - Set how many points are earned by your customer when they review a product on your website
-* **Give points for past orders** - Give points for orders placed before you installed MyRewards
-* **Use points on cart** - Set the value of a point and let your users spend their points for immediate discount on the cart
-* **Generate WooCommerce coupons** - Automatically convert points into WooCommerce discount coupons
-* **Manage your customers** - See all customers points history and add/subtract points when need be
-* **Points Balance** - Show to your customers the points they have
-* **Cart and Checkout** - Show the content you want on the cart and checkout pages, even content from other plugins
-* **New Reward Email** - Send a customizable email to your customers when they unlock a new reward
-* **WPML Compatibility** - MyRewards is officially compatible with WPML
-* **Multiple Languages** - Multiple translations are provided when you install MyRewards
-* **Ultimate Member Compatibility** - Display Loyalty information on Ultimate Member public profiles
+= Free points and rewards features for WooCommerce =
 
-== No Intrusive ads ==
-When you download MyRewards, you won't be prompted to send information about your business.
-You won't see intrusive or repetitive ads about the pro version.
-You will get a lightweight, feature rich and functional plugin without all the usual disturbance.
+**Ways to earn loyalty points**
 
-== The Premium version offers a lot more features ==
-* **Give points for more than 20 actions** including purchases, registration, birthday, referrals, product review, recurrent visits ...
-* Choose between **more than 10 rewards** including cart discounts, woocommerce coupons, free products, free shipping, user roles ...
-* Create multiple loyalty programs working together or apart
-* Create advanced leveling and membership systems
-* Name the points, set points expiration, create events and much more
-* See the points history for all users, give them points and rewards directly
-* Advertise your customers by using between 10+ widgets and 20+ shortcodes
-* Integrate your loyalty program into all WooCommerce pages
-* Create badges and encourage your customers with achievements
+* **Points for money spent** - Set the points earned for the amount spent on each WooCommerce order
+* **Points on first order** - Welcome new customers with points on their first order
+* **Points on every order** - Give points for each order placed
+* **Referral points** - Give points when customers refer their friends
+* **Points for product reviews** - Reward customers who review a product on your store
+* **Points for past orders** - Give points for orders placed before you installed MyRewards
 
-== 21 reasons to use the Premium version of MyRewards : ==
-1. **Infinite Loyalty Programs** - You can create different loyalty programs for different purposes and even for different customers
-2. **Ambassador System** - Transform your customers into real ambassadors by rewarding them for each new customer they bring or for each dollar spent by them
-3. **Points expiration** - Choose between 3 different methods for points expiration : Inactivity, Periodical, Transactional
-4. **Events** - Create timed loyalty programs for special occasions like Christmas, Easter, your website's anniversary ...
-5. **Your Points, Your name** - For each loyalty program, you have the option to name the points how you want, or even use an image instead of a name
-6. **WooCommerce integration** - Display loyalty information inside product pages, my account pages, cart and checkout pages and even in WooCommerce emails
-7. **Wizards** - Earn time by creating quickly new events or loyalty programs thanks to our predefined wizards. They will guide you through all the process
-8. **Points Import/Export** - You want to switch from another loyalty plugin ? No problem, MyRewards includes an import/export feature, even for other plugins
-9. **Social Share** - Reward customers when they share your content on social media OR only reward them if it brings new visitors to your website
-10. **Newsletter Subscription** - Give points to users when they subscribe to your newsletter (works for MC4WP and The Newsletter Plugin)
-11. **World Class Support** - Our praised support team answers your questions and helps you set up your system
-12. **WooCommerce Subscriptions compatibility** - Give points for initial subscriptions and for subscriptions renewals
-13. **REST API** - Want to connect a third party software ? It's possible with the included REST API
-14. **Customers Management** - Manage your customers' points, rewards and levels
-15. **Shortcodes** - With more than 20 shortcodes to choose from, you always find the one you need to display the right information at the right place
-16. **Addons** - We propose a lot of free and premium addons to add even more features to your loyalty program
-17. **Emails** - Decide which emails to send between 7 sorts and customize them
-18. **Badges and Achievements** - Play with your customers' pride by adding badges and achievements to your website
-19. **Referrals** - Fully featured referral system including multiple referring options and tracking interface
-20. **Order refunds** - Remove previously earned points when an order is cancelled or refunded
-21. **Multi Currency** - WooRewards supports multi currency plugins and will let you give points differently depending on the currency used.
+**Rewards: ways to spend points**
 
-YOU CAN TEST THE PREMIUM VERSION FOR FREE FOR 30 DAYS !
+* **Points on cart** - Set the value of a point and let customers use their points for an immediate discount on the cart
+* **WooCommerce coupons** - Automatically convert points into WooCommerce discount coupons
 
-More details about the [Premium version of MyRewards](https://plugins.longwatchstudio.com/product/woorewards/)
+**Run your points and rewards program**
 
-For more information about the features, visit our website [Long Watch Plugins - Documentation](https://plugins.longwatchstudio.com/kbtopic/wr/)
+* **Customer management** - See the points history of every customer, add or subtract points
+* **Points balance** - Show customers the points they have
+* **Cart and checkout** - Show the content you want on the cart and checkout pages
+* **New reward email** - Send a customizable email when a customer unlocks a new reward
+* **WPML compatible** and delivered with several translations
+* **Ultimate Member compatible** - Display loyalty information on public profiles
+* **WooCommerce HPOS compatible** (High-Performance Order Storage)
+
+= No intrusive ads =
+
+When you install MyRewards, you are not asked for information about your business, and you do not see repeated ads for the premium version. You get a lightweight WooCommerce rewards plugin that does its job.
+
+= MyRewards Premium: a complete WooCommerce loyalty program =
+
+**You can test the premium version free for 30 days.**
+
+* **20+ ways to earn points** - purchases, registration, birthday, referrals, product reviews, recurrent visits, social shares, newsletter subscription
+* **10+ reward types** - cart discounts, WooCommerce coupons, free products, free shipping, user roles
+* **Unlimited loyalty programs**, working together or apart, for different purposes or different customers
+* **Levels and memberships** - Advanced leveling and tiered loyalty systems
+* **Ambassador and referral system** - Reward customers for each new customer they bring, with a tracking interface
+* **Points expiration** - By inactivity, periodical or transactional
+* **Events** - Timed loyalty programs for Christmas, Easter, your store's anniversary
+* **Badges and achievements**
+* **Name your points**, or use an image instead of a name
+* **WooCommerce integration** - Loyalty information on product pages, my account, cart, checkout and WooCommerce emails
+* **WooCommerce Subscriptions compatible** - Points for initial subscriptions and renewals
+* **Multi currency** - Give points differently depending on the currency
+* **Order refunds** - Remove earned points when an order is cancelled or refunded
+* **Points import and export**, including from other loyalty plugins
+* **7 customizable emails, 10+ widgets, 20+ shortcodes, REST API**
+* **Support** by the team that builds the plugin
+
+[More about MyRewards Premium](https://plugins.longwatchstudio.com/product/woorewards/)
+
+= Do you like MyRewards? =
+
+A review on wordpress.org helps other store owners find it: [leave a review](https://wordpress.org/support/plugin/woorewards/reviews/#new-post). Thank you.
 
 == Installation ==
 
@@ -95,9 +87,53 @@ This section describes how to install the plugin and get it working.
 
 == Frequently Asked Questions ==
 
-= Does this plugin support WooCommerce HPOS feature? =
+= Is MyRewards free? =
+
+Yes. The features listed under "Free points and rewards features for WooCommerce" are free, with no limit in time. A premium version adds more ways to earn points, more reward types, levels, referral tracking and more. You can test it free for 30 days.
+
+= How do customers earn loyalty points? =
+
+In the free version: for the money they spend, on their first order, on each order, when they refer a friend and when they review a product. You set the number of points for each.
+
+= How do customers use their points? =
+
+Two ways. With "points on cart", you set the value of a point and customers use their points as an immediate discount on the cart. Or MyRewards converts points into WooCommerce discount coupons automatically.
+
+= Can I give points for orders placed before I installed MyRewards? =
+
+Yes. MyRewards can give points for past orders.
+
+= Can customers see their points balance? =
+
+Yes. You can show customers the points they have, and show loyalty content on the cart and checkout pages.
+
+= Can I add or remove points by hand? =
+
+Yes. The customer management screen shows the points history of every customer and lets you add or subtract points.
+
+= Does MyRewards work with WooCommerce HPOS? =
 
 Yes, High-Performance Order Storage is supported.
+
+= Is MyRewards translated? Does it work with WPML? =
+
+MyRewards is compatible with WPML and is delivered with several translations.
+
+= Does it work with WooCommerce Subscriptions? =
+
+With the premium version: points for initial subscriptions and for renewals.
+
+= I use another points and rewards plugin. Can I switch? =
+
+The premium version includes a points import and export, including from other loyalty plugins.
+
+= Can I set an expiration date on points? =
+
+With the premium version: by inactivity, periodical or transactional.
+
+= Where do I get help? =
+
+On the wordpress.org support forum of the plugin, and in the [documentation](https://plugins.longwatchstudio.com/kbtopic/wr/).
 
 == Screenshots ==
 
@@ -108,6 +144,20 @@ Yes, High-Performance Order Storage is supported.
 5. Styling options
 
 == Changelog ==
+
+= 5.7.11 - 2026-11-30 =
+* Tag - WordPress tested up to 7.2
+* Tag - WooCommerce tested up to 11.3
+* Improvement - Improve onboarding and wizards
+* Improvement - Giving points for past orders now asks for confirmation, shows how many customers are concerned, and sends no email unless you tick the option
+* Fix - Points on cart : the Apply button now reacts to every change of the amount, not only to typing
+* MyRewards Pro :
+    * Features - On first launch, a prefilled Standard loyalty program wizard opens and tells you when the program is live
+    * Improvement - The Loyalty and Rewards tab of My Account shows the points history, with an empty state for new customers
+    * Improvement - Rewards created by the wizard get a customer-facing title
+    * Fix - The Loyalty and Rewards tab of My Account no longer answers 404 after MyRewards Pro is reactivated
+    * Fix - Free product popup on block cart and checkout : the Cancel and Apply buttons show their own labels instead of the popup title
+    * Fix - REST API : the capability to read other customers' points is now honoured
 
 = 5.7.10 =
 * Improvement - less ajax query on admin pages
@@ -518,6 +568,9 @@ Yes, High-Performance Order Storage is supported.
 	* Dev - Referrals event type name changed
 
 == Upgrade Notice ==
+
+= 5.7.11 =
+Giving points for past orders now asks for confirmation and sends no email by default.
 
 = 4.0 =
 New backend
