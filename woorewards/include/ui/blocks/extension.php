@@ -46,7 +46,13 @@ class Extension {
 			$info['amount_formated'] = $pool->formatPoints($info['amount']);
 			$systems[$slug] = $info;
 		}
-		$data = ['systems' => $systems];
+		$data = [
+			'systems' => $systems,
+			'html'    => [
+				'cart'     => \LWS\WOOREWARDS\Ui\Woocommerce\CartCheckoutContent::getBlockEntries('cart'),
+				'checkout' => \LWS\WOOREWARDS\Ui\Woocommerce\CartCheckoutContent::getBlockEntries('checkout'),
+			],
+		];
 		return \apply_filters('lws_woorewards_bloc_cart_data', $data, $this);
 	}
 
@@ -214,7 +220,44 @@ class Extension {
 				]),
 			]
 		];
+		$schema['html'] = [
+			'description' => __('Rendered content zones of the Cart and Checkout pages.', 'woorewards-lite'),
+			'context'     => ['view', 'edit'],
+			'readonly'    => true,
+			'type'        => 'object',
+			'properties'  => [
+				'cart'     => $this->htmlEntriesSchema(__('Content zones of the Cart page.', 'woorewards-lite')),
+				'checkout' => $this->htmlEntriesSchema(__('Content zones of the Checkout page.', 'woorewards-lite')),
+			],
+		];
 		return \apply_filters('lws_woorewards_bloc_cart_schema', $schema);
+	}
+
+	protected function htmlEntriesSchema($description)
+	{
+		return [
+			'description' => $description,
+			'context'     => ['view', 'edit'],
+			'readonly'    => true,
+			'type'        => 'array',
+			'items'       => [
+				'type'       => 'object',
+				'properties' => [
+					'key'  => [
+						'description' => __('Content zone option name.', 'woorewards-lite'),
+						'type'        => 'string',
+						'context'     => ['view', 'edit'],
+						'readonly'    => true,
+					],
+					'html' => [
+						'description' => __('Rendered content.', 'woorewards-lite'),
+						'type'        => 'string',
+						'context'     => ['view', 'edit'],
+						'readonly'    => true,
+					],
+				],
+			],
+		];
 	}
 
 	/** @see https://github.com/woocommerce/woocommerce/blob/trunk/plugins/woocommerce-blocks/docs/third-party-developers/extensibility/rest-api/extend-rest-api-update-cart.md */

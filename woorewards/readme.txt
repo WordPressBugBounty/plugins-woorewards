@@ -4,7 +4,7 @@ Tags: points and rewards, loyalty program, woocommerce loyalty, reward points, r
 Requires at least: 5.3
 Tested up to: 7.2
 Requires PHP: 7.3.0
-Stable tag: 5.7.11
+Stable tag: 5.7.12
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -144,6 +144,14 @@ On the wordpress.org support forum of the plugin, and in the [documentation](htt
 5. Styling options
 
 == Changelog ==
+
+= 5.7.12 - 2026-12-07 =
+* Improvement - Block cart and checkout : the content set for the cart and checkout pages now shows under the order totals
+* Improvement - Block cart and checkout : available reward coupons show as order summary rows with an Apply button
+* MyRewards Pro :
+    * Features - Block checkout : birthday field when a customer creates an account
+    * Improvement - Block cart and checkout : the points the order will earn show as a totals line and follow every cart change
+    * Fix - Block checkout : the birthday field asks for day and month on WooCommerce versions older than 11.2
 
 = 5.7.11 - 2026-11-30 =
 * Tag - WordPress tested up to 7.2
@@ -568,6 +576,9 @@ On the wordpress.org support forum of the plugin, and in the [documentation](htt
 	* Dev - Referrals event type name changed
 
 == Upgrade Notice ==
+
+= 5.7.12 =
+MyRewards content, reward coupons and points preview now show in the WooCommerce block cart and checkout.
 
 = 5.7.11 =
 Giving points for past orders now asks for confirmation and sends no email by default.

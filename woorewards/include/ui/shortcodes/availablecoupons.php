@@ -176,6 +176,12 @@ class AvailableCoupons
 			return \do_shortcode((string)$content);
 		}
 
+		if (\class_exists('\LWS\WOOREWARDS\Ui\Woocommerce\CartCheckoutContent', false)
+			&& \LWS\WOOREWARDS\Ui\Woocommerce\CartCheckoutContent::isBlockRendering()) {
+			$block = $this->getBlockContent($atts, $data);
+			return $block ? $block : \do_shortcode((string)$content);
+		}
+
 		$this->enqueueScripts();
 		return $this->getContent($atts, $data);
 	}
@@ -230,6 +236,57 @@ class AvailableCoupons
 		}
 	}
 
+	/** @return string coupon description with its expiry label, sanitized html. */
+	protected function getDescription($atts, $coupon)
+	{
+		$descr = \apply_filters('lws_woorewards_coupon_content', $coupon->post_excerpt, $coupon);
+		if ($coupon->expiry_date) {
+			if ($atts['expire-html'] === false) {
+				$date = \wp_date(\get_option('date_format'), $coupon->expiry_date, \wp_timezone());
+				/* translators: %s: expiration date */
+				$descr .= sprintf(__(' (Expires on %s)', 'woorewards-lite'), $date);
+			} else if ($atts['expire-html']) {
+				$date = \wp_date(\get_option('date_format'), $coupon->expiry_date, \wp_timezone());
+				$descr .= \str_replace('%s', $date, $atts['expire-html']);
+			}
+		}
+		return \wp_kses_post($descr);
+	}
+
+	/** Block cart and checkout: the coupons not yet applied, as rows of the order summary,
+	 *	each with an Apply button handled by the block script (data-lws-wr-coupon).
+	 *	Layout and element attributes do not apply there.
+	 *	@return string empty when every coupon is already applied. */
+	protected function getBlockContent($atts, $data)
+	{
+		$done = \WC()->cart ? \array_map('strtolower', \WC()->cart->get_applied_coupons()) : array();
+		$apply = \esc_html(\apply_filters('wpml_translate_single_string', __("Apply", 'woorewards-lite'), 'Shortcode', "MyRewards - Available Coupons - Button"));
+		$rows = '';
+		foreach ($data as $coupon) {
+			if (\in_array(\strtolower($coupon->post_title), $done, true)) {
+				continue;
+			}
+			$code = \esc_html($coupon->post_title);
+			$descr = $this->getDescription($atts, $coupon);
+			$label = $descr ? $descr : $code;
+			/* translators: %s: coupon code */
+			$codeLine = $descr ? ("<span class='lws-wr-block-reward__code'>" . sprintf(\esc_html(__('Code %s', 'woorewards-lite')), "<span class='lws-wr-block-reward__code-value'>{$code}</span>") . "</span>") : '';
+			$rows .= "<div class='lws-wr-block-reward'>"
+				. "<span class='lws-wr-block-reward__text'><span class='lws-wr-block-reward__desc'>{$label}</span>{$codeLine}</span>"
+				. "<button type='button' class='wc-block-components-button wp-element-button contained lws-wr-block-reward__apply' data-lws-wr-coupon='" . \esc_attr($coupon->post_title) . "'>"
+				. "<span class='wc-block-components-button__text'>{$apply}</span></button>"
+				. "</div>";
+		}
+		if (!$rows) {
+			return '';
+		}
+		$title = \esc_html(__("Your rewards", 'woorewards-lite'));
+		return "<div class='lws-wr-block-rewards'>"
+			. "<div class='wc-block-components-totals-item lws-wr-block-rewards__title'><span class='wc-block-components-totals-item__label'>{$title}</span></div>"
+			. $rows
+			. "</div>";
+	}
+
 	protected function getContent($atts, $data)
 	{
 		// to hide already applied
@@ -260,18 +317,7 @@ class AvailableCoupons
 		foreach ($data as $coupon) {
 			// prepare
 			$code = \esc_attr($coupon->post_title);
-			$descr = \apply_filters('lws_woorewards_coupon_content', $coupon->post_excerpt, $coupon);
-			if ($coupon->expiry_date) {
-				if ($atts['expire-html'] === false) {
-					$date = \wp_date(\get_option('date_format'), $coupon->expiry_date, \wp_timezone());
-					/* translators: %s: expiration date */
-					$descr .= sprintf(__(' (Expires on %s)', 'woorewards-lite'), $date);
-				} else if ($atts['expire-html']) {
-					$date = \wp_date(\get_option('date_format'), $coupon->expiry_date, \wp_timezone());
-					$descr .= \str_replace('%s', $date, $atts['expire-html']);
-				}
-			}
-			$descr = \wp_kses_post($descr);
+			$descr = $this->getDescription($atts, $coupon);
 			$button = '';
 			if ($btemplate) {
 				if ($reloadNonce)

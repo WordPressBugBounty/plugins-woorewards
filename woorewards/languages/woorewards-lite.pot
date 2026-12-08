@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: MyRewards\n"
-"POT-Creation-Date: 2025-05-06 18:34+0200\n"
+"POT-Creation-Date: 2026-12-07 13:21+0100\n"
 "PO-Revision-Date: 2023-06-06 15:55+0200\n"
 "Last-Translator: LongWatchStudio <plugins@longwatchstudio.com>\n"
 "Language-Team: \n"
@@ -20,217 +20,250 @@ msgstr ""
 "X-Poedit-SearchPath-0: .\n"
 "X-Poedit-SearchPathExcluded-0: *.js\n"
 
-#: include/abstracts/event.php:95
+#. Plugin Name of the plugin
+#: woorewards.php
+msgid "MyRewards - Loyalty Points and Rewards for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: woorewards.php
+#: woorewards.php:145
+msgid "https://plugins.longwatchstudio.com/product/woorewards/"
+msgstr ""
+
+#. Description of the plugin
+#: woorewards.php
+msgid "Improve your customers experience with Rewards, Levels and Achievements. Use it with WooCommerce to set up a loyalty program."
+msgstr ""
+
+#. Author of the plugin
+#: woorewards.php
+msgid "Long Watch Studio"
+msgstr ""
+
+#. Author URI of the plugin
+#: woorewards.php
+msgid "https://longwatchstudio.com"
+msgstr ""
+
+#. translators: %1$s: count, %2$s: period name
+#: include/abstracts/event.php:96
 #, php-format
 msgctxt "cooldown period eg. \"3 Months\""
 msgid "%1$s %2$s"
 msgstr ""
 
-#: include/abstracts/event.php:97
+#. translators: %1$s: time period
+#: include/abstracts/event.php:100
 #, php-format
 msgctxt "cooldown display"
 msgid "Max. once every %1$s"
 msgstr ""
 
-#: include/abstracts/event.php:99
+#. translators: %1$s: time period, %2$s: maximum count
+#: include/abstracts/event.php:103
 #, php-format
 msgctxt "cooldown display"
 msgid "Max. %2$s times per %1$s"
 msgstr ""
 
-#: include/abstracts/event.php:434 include/ui/editlists/eventlist.php:19
+#: include/abstracts/event.php:439
+#: include/ui/editlists/eventlist.php:19
 msgid "Action to perform"
 msgstr ""
 
-#: include/abstracts/event.php:436
+#: include/abstracts/event.php:441
 msgid "Action"
 msgstr ""
 
-#: include/abstracts/event.php:441
+#: include/abstracts/event.php:446
 msgctxt "Event title"
 msgid "Action title"
 msgstr ""
 
-#: include/abstracts/event.php:447
+#: include/abstracts/event.php:452
 msgid "Points settings"
 msgstr ""
 
-#: include/abstracts/event.php:450
+#: include/abstracts/event.php:455
 msgctxt "Event point multiplier"
 msgid "Earned points"
 msgstr ""
 
-#: include/abstracts/event.php:451
+#. translators: %s: hard coded flag sign
+#: include/abstracts/event.php:457
 #, php-format
 msgid "Expects an integer or an expression starting by %s"
 msgstr ""
 
-#: include/abstracts/event.php:462
+#: include/abstracts/event.php:466
 msgctxt "Event point multiplier"
 msgid "Alternative points text"
 msgstr ""
 
-#: include/abstracts/event.php:463
-msgid ""
-"What Earned points value is shown to your customer instead of the formula above when the "
-"expression cannot be resolved on the fly"
+#: include/abstracts/event.php:467
+msgid "What Earned points value is shown to your customer instead of the formula above when the expression cannot be resolved on the fly"
 msgstr ""
 
-#: include/abstracts/event.php:479
+#: include/abstracts/event.php:481
 msgctxt "Event cooldown"
 msgid "Cooldown"
 msgstr ""
 
-#: include/abstracts/event.php:480
-msgid ""
-"Allow this event to be counted no more than X times per time interval or let it empty "
-"for no limit."
+#: include/abstracts/event.php:482
+msgid "Allow this event to be counted no more than X times per time interval or let it empty for no limit."
 msgstr ""
 
-#: include/abstracts/event.php:482
+#. translators: %1$s: count input field, %2$s: period selector
+#: include/abstracts/event.php:485
 #, php-format
 msgctxt "cooldown edition"
 msgid "Max %1$s times / %2$s"
 msgstr ""
 
-#: include/abstracts/event.php:497 include/abstracts/event.php:615
+#: include/abstracts/event.php:498
+#: include/abstracts/event.php:609
 msgid "Cooldown rolling period"
 msgstr ""
 
-#: include/abstracts/event.php:498
-msgid ""
-"The default rolling period starts on the first trigger of a customer and so can be "
-"different for each customer."
-msgstr ""
-
 #: include/abstracts/event.php:499
-msgid ""
-"Uncheck that box and define a reference date, such as first day of a month. The "
-"reference date will be periodically shift by the cooldown and the release date will be "
-"the same for each customers."
+msgid "The default rolling period starts on the first trigger of a customer and so can be different for each customer."
 msgstr ""
 
 #: include/abstracts/event.php:500
-msgid "Hour"
+msgid "Uncheck that box and define a reference date, such as first day of a month. The reference date will be periodically shift by the cooldown and the release date will be the same for each customers."
 msgstr ""
 
 #: include/abstracts/event.php:501
+msgid "Hour"
+msgstr ""
+
+#: include/abstracts/event.php:502
 msgid "Minute"
 msgstr ""
 
-#: include/abstracts/event.php:518
+#: include/abstracts/event.php:517
 msgctxt "Event max triggers"
 msgid "Max Triggers"
 msgstr ""
 
-#: include/abstracts/event.php:519
-msgid ""
-"Defines how many times this action can be triggered by each user. Leave empty for "
-"unlimited times or set an integer value"
+#: include/abstracts/event.php:518
+msgid "Defines how many times this action can be triggered by each user. Leave empty for unlimited times or set an integer value"
 msgstr ""
 
-#: include/abstracts/event.php:531
+#: include/abstracts/event.php:528
 msgctxt "Event points delay"
 msgid "Points delay"
 msgstr ""
 
-#: include/abstracts/event.php:532
+#: include/abstracts/event.php:529
 msgid "If set, points will only be given after the delay you set here"
 msgstr ""
 
-#: include/abstracts/event.php:544
+#: include/abstracts/event.php:539
 msgctxt "Event points occurences"
 msgid "Repeated points"
 msgstr ""
 
-#: include/abstracts/event.php:545
+#: include/abstracts/event.php:540
 msgid "Set how many times points will be given and at what periodicity"
 msgstr ""
 
-#: include/abstracts/event.php:547
+#. translators: %1$s: count input field, %2$s: period selector
+#: include/abstracts/event.php:543
 #, php-format
 msgctxt "occurences edition"
 msgid "%1$s occurence(s) | one every %2$s"
 msgstr ""
 
-#: include/abstracts/event.php:606 include/ui/editlists/eventlist.php:17
+#: include/abstracts/event.php:600
+#: include/ui/editlists/eventlist.php:17
 msgid "Earned points"
 msgstr ""
 
-#: include/abstracts/event.php:607 include/abstracts/event.php:898
+#: include/abstracts/event.php:601
+#: include/abstracts/event.php:892
 msgid "Earned points alternative text"
 msgstr ""
 
-#: include/abstracts/event.php:608 include/abstracts/event.php:896
-#: include/abstracts/unlockable.php:209 include/abstracts/unlockable.php:381
-#: include/core/pool.php:727 include/ui/legacy/pointsdisplayer.php:93
+#: include/abstracts/event.php:602
+#: include/abstracts/event.php:890
+#: include/abstracts/unlockable.php:209
+#: include/abstracts/unlockable.php:381
+#: include/core/pool.php:746
+#: include/ui/legacy/pointsdisplayer.php:93
 msgid "Title"
 msgstr ""
 
-#: include/abstracts/event.php:609
+#: include/abstracts/event.php:603
 msgid "Max Triggers"
 msgstr ""
 
-#: include/abstracts/event.php:610
+#: include/abstracts/event.php:604
 msgid "Cooldown (action count)"
 msgstr ""
 
-#: include/abstracts/event.php:611
+#: include/abstracts/event.php:605
 msgid "Cooldown (period)"
 msgstr ""
 
-#: include/abstracts/event.php:612
+#: include/abstracts/event.php:606
 msgid "Delay"
 msgstr ""
 
-#: include/abstracts/event.php:613
+#: include/abstracts/event.php:607
 msgid "Occurences"
 msgstr ""
 
-#: include/abstracts/event.php:614
+#: include/abstracts/event.php:608
 msgid "Occurences (period)"
 msgstr ""
 
-#: include/abstracts/event.php:616
+#: include/abstracts/event.php:610
 msgid "Period reference date"
 msgstr ""
 
-#: include/abstracts/event.php:617
+#: include/abstracts/event.php:611
 msgid "Period reference hour"
 msgstr ""
 
-#: include/abstracts/event.php:618
+#: include/abstracts/event.php:612
 msgid "Period reference minute"
 msgstr ""
 
-#: include/abstracts/event.php:648
+#: include/abstracts/event.php:642
 msgid "A date is required if the cooldown is not rolling."
 msgstr ""
 
-#: include/abstracts/event.php:891
+#: include/abstracts/event.php:885
 msgid "Error occured during rewarding event saving."
 msgstr ""
 
-#: include/abstracts/event.php:1106
+#: include/abstracts/event.php:1100
 msgctxt "event points expression alternative"
 msgid "Variable"
 msgstr ""
 
-#: include/abstracts/event.php:1300 include/abstracts/unlockable.php:881
-#: include/events/sponsoredorderamount.php:87
+#: include/abstracts/event.php:1294
+#: include/abstracts/unlockable.php:887
+#: include/events/sponsoredorderamount.php:88
 msgid "Standard"
 msgstr ""
 
-#: include/abstracts/event.php:1301 include/abstracts/unlockable.php:882
+#: include/abstracts/event.php:1295
+#: include/abstracts/unlockable.php:888
 msgid "Leveling"
 msgstr ""
 
-#: include/abstracts/event.php:1302 include/events/sponsoredorderamount.php:89
+#: include/abstracts/event.php:1296
+#: include/events/sponsoredorderamount.php:90
+#: include/ui/woocommerce/ordersbulk.php:166
 msgid "Achievement"
 msgstr ""
 
-#: include/abstracts/event.php:1303 include/abstracts/unlockable.php:883
-#: include/events/sponsoredorderamount.php:90
+#: include/abstracts/event.php:1297
+#: include/abstracts/unlockable.php:889
+#: include/events/sponsoredorderamount.php:91
 msgid "Events"
 msgstr ""
 
@@ -257,7 +290,8 @@ msgctxt "Unlockable Thumbnail"
 msgid "Featured Image"
 msgstr ""
 
-#: include/abstracts/unlockable.php:142 include/ui/editlists/unlockablelist.php:53
+#: include/abstracts/unlockable.php:142
+#: include/ui/editlists/unlockablelist.php:53
 msgid "Reward Settings"
 msgstr ""
 
@@ -277,17 +311,17 @@ msgid "Max Redeems"
 msgstr ""
 
 #: include/abstracts/unlockable.php:164
-msgid ""
-"Define how many times this reward can be redeemed by customers. Leave empty or set to 0 "
-"for no limits"
+msgid "Define how many times this reward can be redeemed by customers. Leave empty or set to 0 for no limits"
 msgstr ""
 
 #: include/abstracts/unlockable.php:208
 msgid "Cost"
 msgstr ""
 
-#: include/abstracts/unlockable.php:210 include/abstracts/unlockable.php:383
-#: include/ui/admin.php:100 include/ui/shortcodes/userhistory.php:251
+#: include/abstracts/unlockable.php:210
+#: include/abstracts/unlockable.php:383
+#: include/ui/admin.php:109
+#: include/ui/shortcodes/userpointshistory.php:523
 msgid "Description"
 msgstr ""
 
@@ -323,117 +357,123 @@ msgstr ""
 msgid "Level"
 msgstr ""
 
-#: include/abstracts/unlockable.php:846
+#: include/abstracts/unlockable.php:850
 msgctxt "Cannot be redeemed"
 msgid "Not redeemable"
 msgstr ""
 
-#: include/abstracts/unlockable.php:848
+#. translators: %d: cost in points
+#: include/abstracts/unlockable.php:853
 #, php-format
 msgctxt "Out of valid date range"
 msgid "%d [Delayed]"
 msgstr ""
 
 #: include/compatibility/ultimatemember.php:37
-msgid ""
-"Set the option to true (um-public='true') to make the information public on Ultimate "
-"Members profile pages"
+msgid "Set the option to true (um-public='true') to make the information public on Ultimate Members profile pages"
 msgstr ""
 
-#: include/core/ajax.php:45
+#: include/core/ajax.php:46
 msgid "Loyalty system not found."
 msgstr ""
 
-#: include/core/ajax.php:56
+#: include/core/ajax.php:58
 msgid "Point system or user not found."
 msgstr ""
 
-#: include/core/ajax.php:59
+#: include/core/ajax.php:61
 msgid "You do not have permission to see other history."
 msgstr ""
 
-#. Plugin Name of the plugin/theme
-#: include/core/ordernote.php:47 include/pointsflow/methods/woorewards.php:39
-#: include/ui/admin.php:174
+#: include/core/ordernote.php:47
+#: include/pointsflow/methods/woorewards.php:35
+#: include/ui/admin.php:184
 msgid "MyRewards"
 msgstr ""
 
-#: include/core/pointstack.php:685
+#. translators: %s: source stack name
+#: include/core/pointstack.php:805
 #, php-format
 msgid "Points merged from %s"
 msgstr ""
 
-#: include/core/pointstack.php:686
+#: include/core/pointstack.php:806
 msgid "Lost due to inactivity"
 msgstr ""
 
-#: include/core/pool.php:719
+#: include/core/pool.php:738
 msgid "Error occured during reward system saving."
-msgstr ""
-
-#: include/core/pool.php:780
-#, php-format
-msgid "Failed to delete the reward system <b>%1$s</b>/%2$s."
 msgstr ""
 
 #: include/core/pool.php:800
 #, php-format
+msgid "Failed to delete the reward system <b>%1$s</b>/%2$s."
+msgstr ""
+
+#: include/core/pool.php:821
+#, php-format
 msgid "The reward system <b>%1$s</b>/%2$s successfully deleted."
 msgstr ""
 
-#: include/core/pool.php:905
+#. translators: %1$s: user name, %2$s: points earned, %3$s: pool title
+#: include/core/pool.php:927
 #, php-format
 msgid "<b>%1$s</b> earned <b>%2$s</b> in <b>%3$s</b> for this order"
 msgstr ""
 
-#: include/core/pool.php:912
+#. translators: %1$s: point symbol, %2$s: pool title
+#: include/core/pool.php:935
 #, php-format
 msgid "No %1$s earned in <b>%2$s</b> for this order"
 msgstr ""
 
-#: include/core/sponsorship.php:371 include/core/sponsorship.php:375
+#: include/core/sponsorship.php:377
+#: include/core/sponsorship.php:381
 msgid "You must be logged in."
 msgstr ""
 
-#: include/core/sponsorship.php:373
+#: include/core/sponsorship.php:379
 msgid "Unknown user."
 msgstr ""
 
-#: include/core/sponsorship.php:377
+#: include/core/sponsorship.php:383
 msgid "Referee email is empty."
 msgstr ""
 
-#: include/core/sponsorship.php:380
+#: include/core/sponsorship.php:386
 msgid "Referral has been temporary disabled."
 msgstr ""
 
-#: include/core/sponsorship.php:383
+#: include/core/sponsorship.php:389
 msgid "Maximum referrals reached."
 msgstr ""
 
-#: include/core/sponsorship.php:387
+#: include/core/sponsorship.php:393
 msgid "An error occured during referees emails reading."
 msgstr ""
 
-#: include/core/sponsorship.php:394
+#: include/core/sponsorship.php:400
 msgid "You cannot refer yourself."
 msgstr ""
 
-#: include/core/sponsorship.php:396
+#: include/core/sponsorship.php:402
 msgid "Some emails was omitted, maximum referrals reached."
 msgstr ""
 
-#: include/core/sponsorship.php:442
+#. translators: %s: email address
+#: include/core/sponsorship.php:450
 #, php-format
 msgid "'%s' Email address is not valid."
 msgstr ""
 
-#: include/core/sponsorship.php:446
+#. translators: %s: email address
+#: include/core/sponsorship.php:457
 #, php-format
 msgid "%s is already referred."
 msgstr ""
 
-#: include/core/sponsorship.php:449
+#. translators: %s: email address
+#: include/core/sponsorship.php:462
 #, php-format
 msgid "%s is already an active customer."
 msgstr ""
@@ -451,34 +491,45 @@ msgctxt "getDisplayType"
 msgid "Place a first order"
 msgstr ""
 
-#: include/events/firstorder.php:44 include/events/orderamount.php:59
-#: include/events/ordercompleted.php:45 include/events/sponsoredorder.php:42
+#: include/events/firstorder.php:44
+#: include/events/orderamount.php:57
+#: include/events/ordercompleted.php:45
+#: include/events/sponsoredorder.php:42
 msgid "Priority"
 msgstr ""
 
-#: include/events/firstorder.php:45 include/events/orderamount.php:60
-#: include/events/ordercompleted.php:46 include/events/sponsoredorder.php:43
+#: include/events/firstorder.php:45
+#: include/events/orderamount.php:58
+#: include/events/ordercompleted.php:46
+#: include/events/sponsoredorder.php:43
 msgid "Customer orders will run by ascending priority value."
 msgstr ""
 
-#: include/events/firstorder.php:73 include/events/orderamount.php:110
-#: include/events/ordercompleted.php:74
+#: include/events/firstorder.php:71
+#: include/events/orderamount.php:106
+#: include/events/ordercompleted.php:72
 msgid "Event Priority"
 msgstr ""
 
-#: include/events/firstorder.php:155 include/events/orderamount.php:355
-#: include/events/ordercompleted.php:153 include/events/productreview.php:259
-#: include/events/sponsoredorder.php:232 include/events/sponsoredorderamount.php:91
-#: include/ui/admin.php:742 include/unlockables/coupon.php:516
+#: include/events/firstorder.php:153
+#: include/events/orderamount.php:354
+#: include/events/ordercompleted.php:152
+#: include/events/productreview.php:259
+#: include/events/sponsoredorder.php:231
+#: include/events/sponsoredorderamount.php:92
+#: include/ui/admin.php:805
+#: include/unlockables/coupon.php:515
 msgid "WooCommerce"
 msgstr ""
 
-#: include/events/firstorder.php:156 include/events/orderamount.php:357
-#: include/events/ordercompleted.php:154
+#: include/events/firstorder.php:154
+#: include/events/orderamount.php:356
+#: include/events/ordercompleted.php:153
 msgid "Order"
 msgstr ""
 
-#: include/events/firstorder.php:163
+#. translators: %s: order number
+#: include/events/firstorder.php:162
 #, php-format
 msgid "First customer order #%s"
 msgstr ""
@@ -496,43 +547,47 @@ msgctxt "Order Amount Event money diviser"
 msgid "Money spent"
 msgstr ""
 
-#: include/events/orderamount.php:72 include/events/productreview.php:52
-#: include/events/sponsoredorder.php:54
+#: include/events/orderamount.php:68
+#: include/events/productreview.php:52
+#: include/events/sponsoredorder.php:52
 msgid "Options"
 msgstr ""
 
-#: include/events/orderamount.php:75
+#: include/events/orderamount.php:71
 msgctxt "Order Amount Event"
 msgid "Use amount after discount"
 msgstr ""
 
-#: include/events/orderamount.php:109
+#: include/events/orderamount.php:105
 msgid "After Discount"
 msgstr ""
 
-#: include/events/orderamount.php:197
+#: include/events/orderamount.php:193
 msgctxt "getDisplayType"
 msgid "Spend money"
 msgstr ""
 
-#: include/events/orderamount.php:290
+#. translators: %1$s: amount spent, %2$s: order number
+#: include/events/orderamount.php:287
 #, php-format
 msgid "Spent %1$s from order #%2$s"
 msgstr ""
 
-#: include/events/orderamount.php:340
+#. translators: %1$s: expression formula, %2$s: money amount
+#: include/events/orderamount.php:338
 #, php-format
 msgctxt "Point per money spent"
 msgid "[%1$s] / %2$s"
 msgstr ""
 
-#: include/events/orderamount.php:343
+#. translators: %1$s: points value, %2$s: money amount
+#: include/events/orderamount.php:342
 #, php-format
 msgctxt "Point per money spent"
 msgid "%1$s / %2$s"
 msgstr ""
 
-#: include/events/orderamount.php:356
+#: include/events/orderamount.php:355
 msgid "Money"
 msgstr ""
 
@@ -549,7 +604,8 @@ msgctxt "getDisplayType"
 msgid "Place an order"
 msgstr ""
 
-#: include/events/ordercompleted.php:145
+#. translators: %s: order number
+#: include/events/ordercompleted.php:144
 #, php-format
 msgid "Order #%s completed"
 msgstr ""
@@ -563,19 +619,16 @@ msgid "You can restrict this method to products already purchased by the custome
 msgstr ""
 
 #: include/events/productreview.php:34
-msgid ""
-"Points are still given once per product. The cooldown simply limits the number of times "
-"a user can earn points for his reviews during a set period."
+msgid "Points are still given once per product. The cooldown simply limits the number of times a user can earn points for his reviews during a set period."
 msgstr ""
 
-#: include/events/productreview.php:55 include/events/productreview.php:82
+#: include/events/productreview.php:55
+#: include/events/productreview.php:82
 msgid "Purchase Required"
 msgstr ""
 
 #: include/events/productreview.php:60
-msgid ""
-"If checked, points are earned only if the customer already purchased the product and "
-"order status is 'Complete'."
+msgid "If checked, points are earned only if the customer already purchased the product and order status is 'Complete'."
 msgstr ""
 
 #: include/events/productreview.php:124
@@ -583,7 +636,8 @@ msgctxt "getDisplayType"
 msgid "Product review"
 msgstr ""
 
-#: include/events/productreview.php:181
+#. translators: %s: product name
+#: include/events/productreview.php:182
 #, php-format
 msgid "Review about a product (%s)"
 msgstr ""
@@ -593,47 +647,47 @@ msgid "Website"
 msgstr ""
 
 #: include/events/sponsoredorder.php:20
-msgid ""
-"The customer will earn points when a person he referred placed an order. You can "
-"restrict this to the first referee order."
+msgid "The customer will earn points when a person he referred placed an order. You can restrict this to the first referee order."
 msgstr ""
 
-#: include/events/sponsoredorder.php:21 include/events/sponsoredorderamount.php:17
+#: include/events/sponsoredorder.php:21
+#: include/events/sponsoredorderamount.php:17
 msgid "This method will only reward the Referrer, not the Referee"
 msgstr ""
 
-#: include/events/sponsoredorder.php:57
+#: include/events/sponsoredorder.php:55
 msgctxt "Referral Order Event"
 msgid "First order only"
 msgstr ""
 
-#: include/events/sponsoredorder.php:58
+#: include/events/sponsoredorder.php:56
 msgid "If checked, only the first order placed by each referee will give points."
 msgstr ""
 
-#: include/events/sponsoredorder.php:86
+#: include/events/sponsoredorder.php:84
 msgid "First order only"
 msgstr ""
 
-#: include/events/sponsoredorder.php:87
+#: include/events/sponsoredorder.php:85
 msgid "Event priority"
 msgstr ""
 
-#: include/events/sponsoredorder.php:145
+#: include/events/sponsoredorder.php:143
 msgid " (first order only)"
 msgstr ""
 
-#: include/events/sponsoredorder.php:153
+#: include/events/sponsoredorder.php:151
 msgctxt "getDisplayType"
 msgid "Referee orders"
 msgstr ""
 
-#: include/events/sponsoredorder.php:224
+#. translators: %1$s: friend name, %2$s: order number
+#: include/events/sponsoredorder.php:223
 #, php-format
 msgid "Referred friend %1$s order #%2$s completed"
 msgstr ""
 
-#: include/events/sponsoredorder.php:233
+#: include/events/sponsoredorder.php:232
 msgid "Available for referees"
 msgstr ""
 
@@ -646,16 +700,17 @@ msgctxt "getDisplayType"
 msgid "Referee spends money"
 msgstr ""
 
-#: include/events/sponsoredorderamount.php:79
+#. translators: %1$s: amount spent, %2$s: order number, %3$s: friend name
+#: include/events/sponsoredorderamount.php:80
 #, php-format
 msgid "Referred friend %3$s spent %1$s from order #%2$s"
 msgstr ""
 
-#: include/events/sponsoredorderamount.php:88
+#: include/events/sponsoredorderamount.php:89
 msgid "Levelling"
 msgstr ""
 
-#: include/events/sponsoredorderamount.php:92
+#: include/events/sponsoredorderamount.php:93
 msgid "Available for referred"
 msgstr ""
 
@@ -675,7 +730,9 @@ msgstr ""
 msgid "Origin restrictions"
 msgstr ""
 
-#: include/mails/newreward.php:32 include/mails/newreward.php:35
+#: include/mails/newreward.php:32
+#: include/mails/newreward.php:35
+#: include/ui/woocommerce/ordersbulk.php:165
 msgid "New Reward"
 msgstr ""
 
@@ -703,121 +760,134 @@ msgstr ""
 msgid "That feature requires WooCommerce."
 msgstr ""
 
-#: include/mails/newreward.php:77
+#: include/mails/newreward.php:78
 msgid "Expiration Date"
 msgstr ""
 
-#: include/mails/newreward.php:78
+#: include/mails/newreward.php:79
 msgid "Coupon Details"
 msgstr ""
 
-#: include/mails/newreward.php:79
+#: include/mails/newreward.php:80
 msgid "Coupon Code"
 msgstr ""
 
-#: include/mails/newreward.php:80
+#: include/mails/newreward.php:81
 msgid "Coupon Value"
 msgstr ""
 
-#: include/mails/newreward.php:84
+#: include/mails/newreward.php:85
 msgctxt "permanent coupon"
 msgid "(reusable)"
 msgstr ""
 
-#: include/options.php:79
+#: include/options.php:80
 msgid "Requested loyalty system cannot be loaded or created."
 msgstr ""
 
-#: include/options.php:108
+#: include/options.php:109
 msgid "Please, set a <b>Title</b> for this Points and Rewards System."
 msgstr ""
 
-#: include/options.php:112
+#: include/options.php:113
 msgid "A Points and Rewards System without a <b>Title</b> cannot be turned <b>On</b>."
 msgstr ""
 
-#: include/pointdiscount.php:59
+#. translators: %s: reward system name
+#: include/pointdiscount.php:60
 #, php-format
 msgctxt "Reward label"
 msgid "Reward from %s"
 msgstr ""
 
-#: include/pointdiscount.php:292
+#. translators: %1$s: existing reward name, %2$s: conflicting reward name
+#: include/pointdiscount.php:291
 #, php-format
 msgid "%2$s Conflict. Reward from %1$s already uses the same points reserve."
 msgstr ""
 
-#: include/pointdiscount.php:329
+#. translators: %s: pool name
+#: include/pointdiscount.php:326
 #, php-format
 msgid "The Reward \"%s\" is unknown."
 msgstr ""
 
-#: include/pointdiscount.php:332
+#. translators: %s: pool name
+#: include/pointdiscount.php:330
 #, php-format
 msgid "The Reward \"%s\" in your cart is unknown."
 msgstr ""
 
-#: include/pointdiscount.php:337 include/pointdiscount.php:340
+#. translators: %s: pool display title
+#: include/pointdiscount.php:336
+#: include/pointdiscount.php:340
 #, php-format
 msgid "\"%s\" does not support this kind of reward anymore."
 msgstr ""
 
+#. translators: %s: point symbol name
 #: include/pointdiscount.php:365
 #, php-format
 msgid "At least one coupon requires %s. Guest order is not supported."
 msgstr ""
 
-#: include/pointdiscount.php:371
+#. translators: %s: point symbol name
+#: include/pointdiscount.php:369
 #, php-format
 msgid "At least one coupon requires %s. You must log in to continue."
 msgstr ""
 
-#: include/pointdiscount.php:421
+#. translators: %1$s: point symbol, %2$s: reward title
+#: include/pointdiscount.php:417
 #, php-format
 msgid "You do not have enough %1$s to purchase the reward %2$s."
 msgstr ""
 
-#: include/pointdiscount.php:462
+#. translators: %1$s: point symbol, %2$s: reward title
+#: include/pointdiscount.php:455
 #, php-format
 msgid "Customer does not have enough %1$s to purchase the reward %2$s."
 msgstr ""
 
-#: include/pointdiscount.php:498
+#. translators: %1$s: points with symbol, %2$s: reward system title
+#: include/pointdiscount.php:489
 #, php-format
 msgctxt "order note"
 msgid "Use <i>%1$s</i> from <i>%2$s</i> to get a discount on this order"
 msgstr ""
 
-#: include/pointdiscount.php:586
+#. translators: %1$s: pool title, %2$s: order number
+#: include/pointdiscount.php:593
 #, php-format
 msgid "Reward from %1$s on Order #%2$s"
 msgstr ""
 
-#: include/pointdiscount.php:603
+#: include/pointdiscount.php:611
 msgid "Action control failed. Try to refresh the page."
 msgstr ""
 
-#: include/pointdiscount.php:607
+#: include/pointdiscount.php:615
 msgid "A connected user is required."
 msgstr ""
 
-#: include/pointdiscount.php:610
+#: include/pointdiscount.php:618
 msgid "Missing destination or bad format."
 msgstr ""
 
-#: include/pointdiscount.php:613
+#: include/pointdiscount.php:621
 msgid "Cannot load the Cart. Operation aborted."
 msgstr ""
 
-#: include/pointdiscount.php:617
+#: include/pointdiscount.php:625
 msgid "Points and Rewards System missing or access not granted."
 msgstr ""
 
-#: include/pointdiscount.php:619
+#: include/pointdiscount.php:627
 msgid "Points and Rewards System does not accept this kind of reward."
 msgstr ""
 
-#: include/pointdiscount.php:649
+#. translators: %1$s: formatted points, %2$s: pool display title
+#: include/pointdiscount.php:658
 #, php-format
 msgid "Use %1$s from %2$s"
 msgstr ""
@@ -826,52 +896,53 @@ msgstr ""
 msgid "Import Error"
 msgstr ""
 
-#: include/pointsflow/action.php:49
+#: include/pointsflow/action.php:50
 msgid "You are not allowed to do that"
 msgstr ""
 
-#: include/pointsflow/action.php:70
+#: include/pointsflow/action.php:71
 msgid "Missing destination loyalty system."
 msgstr ""
 
-#: include/pointsflow/action.php:84
+#. translators: %s: filename
+#: include/pointsflow/action.php:87
 #, php-format
-msgid ""
-"Error during upload of file %s, perhaps the file is too big. You can try to split it up "
-"or increase max allowed file size on your server."
+msgid "Error during upload of file %s, perhaps the file is too big. You can try to split it up or increase max allowed file size on your server."
 msgstr ""
 
-#: include/pointsflow/action.php:90
+#: include/pointsflow/action.php:93
 msgid "Expects a JSON file."
 msgstr ""
 
-#: include/pointsflow/action.php:100
+#: include/pointsflow/action.php:104
 msgid "The file cannot be read or format is invalid. Expects JSON content."
 msgstr ""
 
-#: include/pointsflow/action.php:106
+#: include/pointsflow/action.php:110
 msgid "Please, select a file to import."
 msgstr ""
 
-#: include/pointsflow/action.php:120 include/ui/adminscreens/pointsmanagement.php:164
+#: include/pointsflow/action.php:125
+#: include/ui/adminscreens/pointsmanagement.php:166
 msgctxt "History line"
 msgid "Import"
 msgstr ""
 
-#: include/pointsflow/action.php:181
+#: include/pointsflow/action.php:186
 msgid "Invalid data: "
 msgstr ""
 
-#: include/pointsflow/action.php:186
+#. translators: %d: number of items
+#: include/pointsflow/action.php:192
 #, php-format
 msgid "Import done. %d items affected."
 msgstr ""
 
-#: include/pointsflow/action.php:189
+#: include/pointsflow/action.php:195
 msgid "The following users cannot be found. Points ignored."
 msgstr ""
 
-#: include/pointsflow/action.php:196
+#: include/pointsflow/action.php:202
 msgid "The following point pools cannot be found. Points ignored."
 msgstr ""
 
@@ -883,7 +954,7 @@ msgstr ""
 msgid "IgniteWoo"
 msgstr ""
 
-#: include/pointsflow/methods/metakey.php:26
+#: include/pointsflow/methods/metakey.php:22
 msgid "By User Meta Key"
 msgstr ""
 
@@ -899,808 +970,884 @@ msgstr ""
 msgid "Loyalty Program by Rymera"
 msgstr ""
 
-#: include/pointsflow/methods/sumo.php:35
+#: include/pointsflow/methods/sumo.php:29
 msgid "Sumo"
 msgstr ""
 
-#: include/pointsflow/methods/woocommercepandr.php:29
+#: include/pointsflow/methods/woocommercepandr.php:24
 msgid "WooCommerce Points And Rewards (by WooCommerce)"
 msgstr ""
 
-#: include/pointsflow/methods/yith.php:33
+#: include/pointsflow/methods/yith.php:28
 msgid "Yith Points and rewards"
 msgstr ""
 
-#: include/ui/admin.php:58
-msgid ""
-"WooCommerce Coupons are disabled. Several MyRewards features will be broken without "
-"Coupons."
+#: include/ui/admin.php:65
+msgid "WooCommerce Coupons are disabled. Several MyRewards features will be broken without Coupons."
 msgstr ""
 
-#: include/ui/admin.php:59
-msgid ""
-"You can check your WooCommerce General Settings and look for : <b>Enable coupons</b>."
+#: include/ui/admin.php:66
+msgid "You can check your WooCommerce General Settings and look for : <b>Enable coupons</b>."
 msgstr ""
 
-#: include/ui/admin.php:61
+#. translators: %1$s: link to resolve, %2$s: link to ignore
+#: include/ui/admin.php:70
 #, php-format
 msgid "%1$s or %2$s this warning at your own risks."
 msgstr ""
 
-#: include/ui/admin.php:65
+#: include/ui/admin.php:74
 msgid "Click here to resolve the problem immediately"
 msgstr ""
 
-#: include/ui/admin.php:70
+#: include/ui/admin.php:79
 msgid "ignore"
 msgstr ""
 
-#: include/ui/admin.php:99 include/ui/shortcodes/userhistory.php:42
+#: include/ui/admin.php:108
+#: include/ui/shortcodes/userpointshistory.php:54
 msgid "Points History"
 msgstr ""
 
-#: include/ui/admin.php:101 include/ui/shortcodes/userhistory.php:248
+#: include/ui/admin.php:110
+#: include/ui/shortcodes/userpointshistory.php:520
 msgid "Date"
 msgstr ""
 
-#: include/ui/admin.php:102 include/ui/admin.php:1101
-#: include/ui/legacy/pointsdisplayer.php:195 include/ui/shortcodes/userhistory.php:254
-#: woorewards.php:233
+#: include/ui/admin.php:111
+#: include/ui/admin.php:1160
+#: include/ui/legacy/pointsdisplayer.php:195
+#: include/ui/shortcodes/userpointshistory.php:526
+#: woorewards.php:232
 msgid "Points"
 msgstr ""
 
-#: include/ui/admin.php:103
+#: include/ui/admin.php:112
 msgid "Total"
 msgstr ""
 
-#: include/ui/admin.php:133
+#: include/ui/admin.php:143
 msgid "Add fun and achievements for your customers with the <a>Pro Version</a>"
 msgstr ""
 
-#: include/ui/admin.php:134
+#: include/ui/admin.php:144
 msgid "Try the <a>Pro Version</a> for free for 30 days"
 msgstr ""
 
-#: include/ui/admin.php:135
+#: include/ui/admin.php:145
 msgid "The <a>Pro Version</a> adds Events and Levelling systems. Try <a>it</a>"
 msgstr ""
 
-#: include/ui/admin.php:138
+#: include/ui/admin.php:148
 msgid "Your settings have been saved."
 msgstr ""
 
-#: include/ui/admin.php:182 include/ui/admin.php:207 include/ui/admin.php:215
+#: include/ui/admin.php:192
+#: include/ui/admin.php:217
+#: include/ui/admin.php:225
 msgid "Customers"
 msgstr ""
 
-#: include/ui/admin.php:200
+#: include/ui/admin.php:210
 msgid "Search..."
 msgstr ""
 
-#: include/ui/admin.php:212
+#: include/ui/admin.php:222
 msgid "Use this page to manage your customers, see and edit their points and rewards"
 msgstr ""
 
-#: include/ui/admin.php:220
+#: include/ui/admin.php:230
 msgid "Points Management"
 msgstr ""
 
-#: include/ui/admin.php:223
+#: include/ui/admin.php:233
 msgid "Here you can see and manage your customers reward points"
 msgstr ""
 
-#: include/ui/admin.php:224
+#: include/ui/admin.php:234
 msgid "You can view the points <b>history</b> by clicking the points total in the table"
 msgstr ""
 
-#: include/ui/admin.php:238 woorewards.php:135
+#: include/ui/admin.php:248
+#: woorewards.php:134
 msgid "Settings"
 msgstr ""
 
-#: include/ui/admin.php:243
+#: include/ui/admin.php:253
 msgid "Use this page to manage your loyalty program, see and edit actions and rewards"
 msgstr ""
 
-#: include/ui/admin.php:246
+#: include/ui/admin.php:256
 msgid "Points and Rewards"
 msgstr ""
 
-#: include/ui/admin.php:252
+#: include/ui/admin.php:262
 msgid "Other Settings"
 msgstr ""
 
-#: include/ui/admin.php:264 include/ui/admin.php:265
+#: include/ui/admin.php:274
+#: include/ui/admin.php:275
 msgid "Wizard"
 msgstr ""
 
-#: include/ui/admin.php:270
+#: include/ui/admin.php:280
 msgid "The wizard page lets you setup your points and rewards program in a few minutes"
 msgstr ""
 
-#: include/ui/admin.php:280
+#: include/ui/admin.php:290
 msgid "General settings"
 msgstr ""
 
-#: include/ui/admin.php:281
-msgid ""
-"Check the options below according to your needs. If you want to exclude shipping fees "
-"from points calculation, it can be done inside your loyalty systems."
+#: include/ui/admin.php:291
+msgid "Check the options below according to your needs. If you want to exclude shipping fees from points calculation, it can be done inside your loyalty systems."
 msgstr ""
 
-#: include/ui/admin.php:286
+#: include/ui/admin.php:296
 msgid "Includes taxes"
 msgstr ""
 
-#: include/ui/admin.php:290
+#: include/ui/admin.php:300
 msgid "If checked, taxes will be included in the points earned when spending money"
 msgstr ""
 
-#: include/ui/admin.php:295
+#: include/ui/admin.php:305
 msgid "Coupon prefix"
 msgstr ""
 
-#: include/ui/admin.php:299
+#: include/ui/admin.php:309
 msgid "Set a prefix code that will be added on all coupon codes generated by MyRewards"
 msgstr ""
 
-#: include/ui/admin.php:304
+#: include/ui/admin.php:314
 msgid "Coupon code length"
 msgstr ""
 
-#: include/ui/admin.php:310
-msgid ""
-"Set the length of the generated coupon code. The length comes in addition to the code "
-"prefix."
+#: include/ui/admin.php:320
+msgid "Set the length of the generated coupon code. The length comes in addition to the code prefix."
 msgstr ""
 
-#: include/ui/admin.php:311
+#. translators: %s: minimum code length
+#: include/ui/admin.php:322
 #, php-format
 msgid "Minimum length is %s."
 msgstr ""
 
-#: include/ui/admin.php:316
+#: include/ui/admin.php:327
 msgid "Order statuses for points"
 msgstr ""
 
-#: include/ui/admin.php:320
-msgid ""
-"Default state to get points is the processing order status.<br/>If you want to use other "
-"statuses instead (recommanded), select them here"
+#: include/ui/admin.php:331
+msgid "Default state to get points is the processing order status.<br/>If you want to use other statuses instead (recommanded), select them here"
 msgstr ""
 
-#: include/ui/admin.php:325
+#: include/ui/admin.php:336
 msgid "Deep customer search"
 msgstr ""
 
-#: include/ui/admin.php:330
-msgid ""
-"If you have troubles with searching in WooRewards Customers administration screen, "
-"disable this option. This will speed up the search but it will take less data into "
-"account."
+#: include/ui/admin.php:341
+msgid "If you have troubles with searching in WooRewards Customers administration screen, disable this option. This will speed up the search but it will take less data into account."
 msgstr ""
 
-#: include/ui/admin.php:335
+#: include/ui/admin.php:346
 msgid "Show loading orders"
 msgstr ""
 
-#: include/ui/admin.php:339
-msgid ""
-"For some advanced setups, managing loyalty system loading order and event trigger "
-"priority could be meaningful."
+#: include/ui/admin.php:350
+msgid "For some advanced setups, managing loyalty system loading order and event trigger priority could be meaningful."
 msgstr ""
 
-#: include/ui/admin.php:347
+#: include/ui/admin.php:358
 msgid "Order statuses to consume used points"
 msgstr ""
 
-#: include/ui/admin.php:348
+#: include/ui/admin.php:359
 msgid "Points used to get a discount are consumed when order status changes."
 msgstr ""
 
-#: include/ui/admin.php:352
+#: include/ui/admin.php:363
 msgid "Order statuses to pay discount"
 msgstr ""
 
-#: include/ui/admin.php:361
+#: include/ui/admin.php:372
 msgid "Order status on payment failure"
 msgstr ""
 
-#: include/ui/admin.php:366
+#: include/ui/admin.php:377
 msgid "[do nothing]"
 msgstr ""
 
-#: include/ui/admin.php:370
+#: include/ui/admin.php:381
 msgid "Change order status if points cannot be paid after all."
 msgstr ""
 
-#: include/ui/admin.php:379
+#: include/ui/admin.php:390
 msgid "Referral Features"
 msgstr ""
 
-#: include/ui/admin.php:380
-msgid ""
-"Here, you'll find the different tools customers can use to refer their friends and the "
-"reward given to referred users."
+#: include/ui/admin.php:391
+msgid "Here, you'll find the different tools customers can use to refer their friends and the reward given to referred users."
 msgstr ""
 
-#: include/ui/admin.php:381
-msgid ""
-"To reward the referrers, either use the dedicated wizard or select an appropriate "
-"earning method inside a points and rewards system."
+#: include/ui/admin.php:392
+msgid "To reward the referrers, either use the dedicated wizard or select an appropriate earning method inside a points and rewards system."
 msgstr ""
 
-#: include/ui/admin.php:386
+#: include/ui/admin.php:397
 msgid "Enable Referrals"
 msgstr ""
 
-#: include/ui/admin.php:396
+#: include/ui/admin.php:407
 msgid "Allow referrals via referral link"
 msgstr ""
 
-#: include/ui/admin.php:400
-msgid ""
-"When a visitor comes from a referral link and registers, he will be referred by the user "
-"that posted the link."
-msgstr ""
-
-#: include/ui/admin.php:405
-msgid "Try to shorten the referral URL"
-msgstr ""
-
-#: include/ui/admin.php:408
-msgid ""
-"Disable that feature if you encounter plugin conflicts or redirection problems. Disable "
-"that feature makes bigger and less readable QR codes."
+#: include/ui/admin.php:411
+msgid "When a visitor comes from a referral link and registers, he will be referred by the user that posted the link."
 msgstr ""
 
 #: include/ui/admin.php:416
-msgid "Alternative Short Site URL"
+msgid "Try to shorten the referral URL"
 msgstr ""
 
 #: include/ui/admin.php:419
-msgid ""
-"To make the QR-Code as simple as possible, you can specify a shorter version of your "
-"site URL here that will be used as base for the image generation."
+msgid "Disable that feature if you encounter plugin conflicts or redirection problems. Disable that feature makes bigger and less readable QR codes."
 msgstr ""
 
-#: include/ui/admin.php:426
+#: include/ui/admin.php:427
+msgid "Alternative Short Site URL"
+msgstr ""
+
+#: include/ui/admin.php:430
+msgid "To make the QR-Code as simple as possible, you can specify a shorter version of your site URL here that will be used as base for the image generation."
+msgstr ""
+
+#: include/ui/admin.php:437
 msgid "Max referrals per customer"
 msgstr ""
 
-#: include/ui/admin.php:431
-msgid ""
-"Set the maximum referrals allowed for users. No restriction on empty value or zero (0)."
+#: include/ui/admin.php:442
+msgid "Set the maximum referrals allowed for users. No restriction on empty value or zero (0)."
 msgstr ""
 
-#: include/ui/admin.php:444 include/ui/admin.php:445
+#: include/ui/admin.php:455
+#: include/ui/admin.php:456
 msgid "Appearance"
 msgstr ""
 
-#: include/ui/admin.php:450
+#: include/ui/admin.php:461
 msgid "Use this page to display loyalty content to your customers on your website"
 msgstr ""
 
-#: include/ui/admin.php:456
+#: include/ui/admin.php:467
 msgid "Emails"
 msgstr ""
 
-#: include/ui/admin.php:473 include/ui/admin.php:474
+#: include/ui/admin.php:484
+#: include/ui/admin.php:485
 msgid "System"
 msgstr ""
 
-#: include/ui/admin.php:479
+#: include/ui/admin.php:490
 msgid "Export or import your customers points, process past orders in this page"
 msgstr ""
 
-#: include/ui/admin.php:484
+#: include/ui/admin.php:495
 msgid "Data Management"
 msgstr ""
 
-#: include/ui/admin.php:490
+#: include/ui/admin.php:501
+#: include/ui/woocommerce/ordersbulk.php:67
+#: include/ui/woocommerce/ordersbulk.php:81
+#: include/ui/woocommerce/ordersbulk.php:132
 msgid "Give Points for Past orders"
 msgstr ""
 
-#: include/ui/admin.php:491
-msgid ""
-"If you want to give points for orders that pre-existed your loyalty system, you can do "
-"it here"
+#: include/ui/admin.php:502
+msgid "If you want to give points for orders that pre-existed your loyalty system, you can do it here"
 msgstr ""
 
-#: include/ui/admin.php:500
-msgid ""
-"This operation can take several minutes. Depending on your server configuration, you "
-"should run this operation several times on small subsets of orders."
+#: include/ui/admin.php:511
+msgid "This operation can take several minutes. Depending on your server configuration, you should run this operation several times on small subsets of orders."
 msgstr ""
 
-#: include/ui/admin.php:514 include/ui/admin.php:1242
-msgid ""
-"If your loyalty program is live, this could lead to lots of rewards being generated and "
-"lots of emails being sent"
+#: include/ui/admin.php:525
+msgid "Pressing Apply opens a confirmation screen with the number of selected orders and customers. No loyalty email is sent unless you tick the box there."
 msgstr ""
 
-#: include/ui/admin.php:515 include/ui/admin.php:1243
-msgid "Please make sure you reviewed all the settings before launching this procedure."
-msgstr ""
-
-#: include/ui/admin.php:516
-msgid ""
-"Please ensure you agree to send emails to your customers about there activities in "
-"loyalty systems or deactivate relevant emails first."
-msgstr ""
-
-#: include/ui/admin.php:520
-msgid "See WooRewards emails settings"
-msgstr ""
-
-#: include/ui/admin.php:522
+#. translators: %s: URL to WooCommerce Orders
+#: include/ui/admin.php:528
 #, php-format
 msgid "Go to the <a href='%s'>WooCommerce Orders list</a>."
 msgstr ""
 
-#: include/ui/admin.php:523
+#: include/ui/admin.php:529
 msgid "Check the box at left of the orders to process."
 msgstr ""
 
-#: include/ui/admin.php:524
+#. translators: %s: bulk action label
+#: include/ui/admin.php:531
 #, php-format
 msgid "In the <b>Bulk Actions</b> drop-list, pick <b>%s</b>."
 msgstr ""
 
-#: include/ui/admin.php:525
+#: include/ui/admin.php:532
 msgid "Then, press the <b>Apply</b> button."
 msgstr ""
 
-#: include/ui/admin.php:541
+#: include/ui/admin.php:548
 msgid "Or use our date range selector"
 msgstr ""
 
-#: include/ui/admin.php:543
-msgid ""
-"(Don't be too greedy. Depending on your sales volume, cut the period into smaller ones "
-"or the procedure may stop in timeout. In any case, the same order will not be processed "
-"twice.)"
+#: include/ui/admin.php:550
+msgid "(Don't be too greedy. Depending on your sales volume, cut the period into smaller ones or the procedure may stop in timeout. In any case, the same order will not be processed twice.)"
 msgstr ""
 
-#: include/ui/admin.php:551
+#: include/ui/admin.php:558
 msgid "Date range"
 msgstr ""
 
-#: include/ui/admin.php:575 include/ui/admin.php:1241
+#: include/ui/admin.php:582
+#: include/ui/admin.php:1302
 msgid "Launch the procedure"
 msgstr ""
 
-#: include/ui/admin.php:588
+#: include/ui/admin.php:595
+msgid "Restore Points to Historical Date"
+msgstr ""
+
+#: include/ui/admin.php:598
+msgid "Rollback all users' point balances to their state on a specific date."
+msgstr ""
+
+#: include/ui/admin.php:599
+msgid "This analyzes the history table and adjusts current balances accordingly."
+msgstr ""
+
+#: include/ui/admin.php:600
+msgid "Note: New history entries will be created showing the adjustment."
+msgstr ""
+
+#: include/ui/admin.php:604
+msgid "Select points and rewards system"
+msgstr ""
+
+#: include/ui/admin.php:611
+msgid "Select the loyalty system to restore. Only one system can be restored at a time."
+msgstr ""
+
+#: include/ui/admin.php:616
+msgid "Restore to date"
+msgstr ""
+
+#: include/ui/admin.php:624
+msgid "Select the target date for restoration."
+msgstr ""
+
+#: include/ui/admin.php:629
+msgid "Restore to time"
+msgstr ""
+
+#: include/ui/admin.php:636
+msgid "Select the specific time. Points will be restored to their balance at this exact time. Default is end of day (23:59)."
+msgstr ""
+
+#: include/ui/admin.php:641
+#: include/ui/admin.php:1512
+msgid "Restore Points"
+msgstr ""
+
+#: include/ui/admin.php:653
 msgid "Delete all data"
 msgstr ""
 
-#: include/ui/admin.php:591
+#: include/ui/admin.php:656
 msgid "Remove all loyalty systems, user points and all MyRewards related data."
 msgstr ""
 
-#: include/ui/admin.php:592
+#: include/ui/admin.php:657
 msgid "Use this feature with care since this action is <b>irreversible</b>."
 msgstr ""
 
-#: include/ui/admin.php:596 include/ui/admin.php:1295
+#: include/ui/admin.php:661
+#: include/ui/admin.php:1356
 msgid "Delete All Data"
 msgstr ""
 
-#: include/ui/admin.php:613
+#. translators: %1$s: date and time, %2$s: UTC offset
+#: include/ui/admin.php:679
 #, php-format
 msgid "Next CRON action planned at %1$s (UTC%2$s)."
 msgstr ""
 
-#: include/ui/admin.php:615
+#: include/ui/admin.php:681
 msgid "CRON action is not registered. To fix it, deactivate then re-activate this plugin."
 msgstr ""
 
-#: include/ui/admin.php:619
+#. translators: %1$s: date and time, %2$s: UTC offset
+#: include/ui/admin.php:686
 #, php-format
 msgid "Last CRON action ran at %1$s (UTC%2$s)."
 msgstr ""
 
-#: include/ui/admin.php:628 include/ui/admin.php:629 include/ui/admin.php:630
 #: include/ui/admin.php:695
+#: include/ui/admin.php:696
+#: include/ui/admin.php:697
+#: include/ui/admin.php:758
 msgid "Pro Version"
 msgstr ""
 
-#: include/ui/admin.php:636
-msgid ""
-"Unlock this plugin's full potential by switching to the pro version. Check all the "
-"features and discover how to install it"
+#: include/ui/admin.php:703
+msgid "Unlock this plugin's full potential by switching to the pro version. Check all the features and discover how to install it"
 msgstr ""
 
-#: include/ui/admin.php:700
+#: include/ui/admin.php:763
 msgid "Pro Version - How to Install"
 msgstr ""
 
-#: include/ui/admin.php:703
-msgid ""
-"If you already purchased the pro version, follow the instructions below to install and "
-"activate it"
+#: include/ui/admin.php:766
+msgid "If you already purchased the pro version, follow the instructions below to install and activate it"
 msgstr ""
 
-#: include/ui/admin.php:717
+#: include/ui/admin.php:780
 msgid "Pro Version - Test if for free for 1 month !"
 msgstr ""
 
-#: include/ui/admin.php:720
-msgid ""
-"Discover the features of the pro version and how it will help your online store grow."
+#: include/ui/admin.php:783
+msgid "Discover the features of the pro version and how it will help your online store grow."
 msgstr ""
 
-#: include/ui/admin.php:749
+#: include/ui/admin.php:812
 msgid "Cart Page Content"
 msgstr ""
 
-#: include/ui/admin.php:750
-msgid ""
-"Select what and where you want to display content on the WooCommerce Cart Page. You can "
-"even display other plugins shortcodes"
+#: include/ui/admin.php:813
+msgid "Select what and where you want to display content on the WooCommerce Cart Page. You can even display other plugins shortcodes"
 msgstr ""
 
-#: include/ui/admin.php:757
+#: include/ui/admin.php:820
 msgid "Checkout Page Content"
 msgstr ""
 
-#: include/ui/admin.php:758
-msgid ""
-"Select what and where you want to display content on the WooCommerce Checkout Page. You "
-"can even display other plugins shortcodes"
-msgstr ""
-
-#: include/ui/admin.php:773
-msgid "Fields below are for legacy [woocommerce_cart] shortcode."
-msgstr ""
-
-#: include/ui/admin.php:774
-msgid "It seems your Cart page is setup with Woocommerce blocks."
-msgstr ""
-
-#: include/ui/admin.php:775
-msgid "Please edit the WooCommerce Cart page and insert our shortcodes directly in it."
-msgstr ""
-
-#: include/ui/admin.php:789
-msgid "Fields below are for legacy [woocommerce_checkout] shortcode."
-msgstr ""
-
-#: include/ui/admin.php:790
-msgid "It seems your Checkout page is setup with Woocommerce blocks."
-msgstr ""
-
-#: include/ui/admin.php:791
-msgid "Please edit the WooCommerce Checkout page and insert our shortcodes directly in it."
-msgstr ""
-
-#: include/ui/admin.php:829 include/ui/admin.php:834 include/ui/admin.php:976
-msgid "Shortcodes"
+#: include/ui/admin.php:821
+msgid "Select what and where you want to display content on the WooCommerce Checkout Page. You can even display other plugins shortcodes"
 msgstr ""
 
 #: include/ui/admin.php:836
-msgid "In this section, you will find various shortcodes you can use on your website."
+msgid "Your Cart page uses WooCommerce blocks: this content shows under the cart totals. Shortcodes that need the page itself may show nothing there."
 msgstr ""
 
 #: include/ui/admin.php:850
-msgid "Legacy"
-msgstr ""
-
-#: include/ui/admin.php:856
-msgid "Points On Cart"
-msgstr ""
-
-#: include/ui/admin.php:857
-msgid "Select where the Points on Cart tool will be displayed and how it will look"
-msgstr ""
-
-#: include/ui/admin.php:861
-msgid "Cart Display"
-msgstr ""
-
-#: include/ui/admin.php:868 include/ui/admin.php:894
-msgid "Not displayed at all"
-msgstr ""
-
-#: include/ui/admin.php:869
-msgid "Between products and totals"
-msgstr ""
-
-#: include/ui/admin.php:870
-msgid "Aside from cart totals"
+msgid "Your Checkout page uses WooCommerce blocks: this content shows under the order summary. Shortcodes that need the page itself may show nothing there."
 msgstr ""
 
 #: include/ui/admin.php:873
-msgid ""
-"The following options are used to decide where and how the Points on Cart tool will be "
-"displayed in the cart page"
+msgid "Show the points this order earns in block cart and checkout"
 msgstr ""
 
-#: include/ui/admin.php:878
-msgid "Reload cart page after amount modification"
-msgstr ""
-
-#: include/ui/admin.php:882 include/ui/admin.php:909
-msgid ""
-"By default, changing the amount will provoke a javascript (ajax) update. Check this box "
-"if the default behavior doesn't work."
-msgstr ""
-
-#: include/ui/admin.php:887
-msgid "Checkout Display"
-msgstr ""
-
-#: include/ui/admin.php:895 include/ui/woocommerce/cartcheckoutcontent.php:72
-msgid "Top of the page"
+#: include/ui/admin.php:889
+#: include/ui/admin.php:894
+#: include/ui/admin.php:1036
+msgid "Shortcodes"
 msgstr ""
 
 #: include/ui/admin.php:896
+msgid "In this section, you will find various shortcodes you can use on your website."
+msgstr ""
+
+#: include/ui/admin.php:910
+msgid "Legacy"
+msgstr ""
+
+#: include/ui/admin.php:916
+msgid "Points On Cart"
+msgstr ""
+
+#: include/ui/admin.php:917
+msgid "Select where the Points on Cart tool will be displayed and how it will look"
+msgstr ""
+
+#: include/ui/admin.php:921
+msgid "Cart Display"
+msgstr ""
+
+#: include/ui/admin.php:928
+#: include/ui/admin.php:954
+msgid "Not displayed at all"
+msgstr ""
+
+#: include/ui/admin.php:929
+msgid "Between products and totals"
+msgstr ""
+
+#: include/ui/admin.php:930
+msgid "Aside from cart totals"
+msgstr ""
+
+#: include/ui/admin.php:933
+msgid "The following options are used to decide where and how the Points on Cart tool will be displayed in the cart page"
+msgstr ""
+
+#: include/ui/admin.php:938
+msgid "Reload cart page after amount modification"
+msgstr ""
+
+#: include/ui/admin.php:942
+#: include/ui/admin.php:969
+msgid "By default, changing the amount will provoke a javascript (ajax) update. Check this box if the default behavior doesn't work."
+msgstr ""
+
+#: include/ui/admin.php:947
+msgid "Checkout Display"
+msgstr ""
+
+#: include/ui/admin.php:955
+#: include/ui/woocommerce/cartcheckoutcontent.php:140
+msgid "Top of the page"
+msgstr ""
+
+#: include/ui/admin.php:956
 msgid "Before customer details"
 msgstr ""
 
-#: include/ui/admin.php:897
+#: include/ui/admin.php:957
 msgid "Before order review"
 msgstr ""
 
-#: include/ui/admin.php:900
-msgid ""
-"The following options are used to decide where and how the Points on Cart tool will be "
-"displayed in the checkout page"
-msgstr ""
-
-#: include/ui/admin.php:905
-msgid "Reload checkout page after amount modification"
-msgstr ""
-
-#: include/ui/admin.php:914 include/ui/woocommerce/pointsoncart.php:241
-msgid "Tool Header"
-msgstr ""
-
-#: include/ui/admin.php:917 include/ui/woocommerce/pointsoncart.php:244
-#: include/ui/woocommerce/pointsoncart.php:721
-msgid "Loyalty points discount"
-msgstr ""
-
-#: include/ui/admin.php:930 include/ui/woocommerce/pointsoncart.php:257
-msgid "Use the styling tool to change the tool's frontend appearance"
-msgstr ""
-
-#: include/ui/admin.php:944
-msgid "Display Points Widget"
-msgstr ""
-
-#: include/ui/admin.php:946
-msgid ""
-"Legacy : This widget is no longer maintained or updated. Use the points balance "
-"shortcode instead."
-msgstr ""
-
-#: include/ui/admin.php:950
-msgid "Text displayed if user not connected"
-msgstr ""
-
-#: include/ui/admin.php:954 include/ui/legacy/pointsdisplayer.php:255
-msgid "Please log in if you want to see your loyalty points"
+#: include/ui/admin.php:960
+msgid "The following options are used to decide where and how the Points on Cart tool will be displayed in the checkout page"
 msgstr ""
 
 #: include/ui/admin.php:965
-msgid "Here you can customize the look and displayed text of the shortcode/widget"
+msgid "Reload checkout page after amount modification"
 msgstr ""
 
-#: include/ui/admin.php:978
-msgid ""
-"These shortcodes are deprecated and are kept here for compatibility. Try to replace them "
-"with other shortcodes"
+#: include/ui/admin.php:974
+#: include/ui/woocommerce/pointsoncart.php:255
+msgid "Tool Header"
 msgstr ""
 
-#: include/ui/admin.php:982
-msgid "Simple Points Display"
+#: include/ui/admin.php:977
+#: include/ui/woocommerce/pointsoncart.php:258
+#: include/ui/woocommerce/pointsoncart.php:779
+msgid "Loyalty points discount"
 msgstr ""
 
-#: include/ui/admin.php:986
-msgid "This simple shortcode is used to display the user's points with no decoration."
+#: include/ui/admin.php:990
+#: include/ui/woocommerce/pointsoncart.php:271
+msgid "Use the styling tool to change the tool's frontend appearance"
 msgstr ""
 
-#: include/ui/admin.php:987
-msgid "This is very convenient if you want to display points within a phrase for example."
-msgstr ""
-
-#: include/ui/admin.php:994
-msgid "Display Points"
-msgstr ""
-
-#: include/ui/admin.php:998
-msgid "This shortcode shows to customers the points they have on a loyalty system."
-msgstr ""
-
-#: include/ui/admin.php:1002
-msgid "The text displayed before the points."
+#: include/ui/admin.php:1004
+msgid "Display Points Widget"
 msgstr ""
 
 #: include/ui/admin.php:1006
-msgid "(Optional) If set, the number of points displayed will show the points currency."
+msgid "Legacy : This widget is no longer maintained or updated. Use the points balance shortcode instead."
 msgstr ""
 
-#: include/ui/admin.php:1026
-msgid "Information"
+#: include/ui/admin.php:1010
+msgid "Text displayed if user not connected"
 msgstr ""
 
-#: include/ui/admin.php:1028
-msgid ""
-"MyRewards Standard uses WooCommerce <i>orders</i> and <i>coupons</i>.\n"
-"\t\t\t\t\t\t\t<br/>You should install <a href='https://wordpress.org/plugins/"
-"woocommerce/' target='_blank'>WooCommerce</a> to have them active.\n"
-"\t\t\t\t\t\t\t<br/>Or <a href='https://plugins.longwatchstudio.com/product/woorewards/' "
-"target='_blank'>upgrade <b>MyRewards</b> to the <b>Pro</b> version</a>\n"
-"\t\t\t\t\t\t\tand enjoy new ways to earn points (social media, sponsoring... with or "
-"without WooCommerce) and a lot of new reward types !"
+#: include/ui/admin.php:1014
+#: include/ui/legacy/pointsdisplayer.php:250
+msgid "Please log in if you want to see your loyalty points"
 msgstr ""
 
-#: include/ui/admin.php:1061
-msgid ""
-"You are now using the Free Version of WooRewards. However, we detect that you still have "
-"Premium Version settings that are not compatible with the Free Version."
+#: include/ui/admin.php:1025
+msgid "Here you can customize the look and displayed text of the shortcode/widget"
+msgstr ""
+
+#: include/ui/admin.php:1038
+msgid "These shortcodes are deprecated and are kept here for compatibility. Try to replace them with other shortcodes"
+msgstr ""
+
+#: include/ui/admin.php:1042
+msgid "Simple Points Display"
+msgstr ""
+
+#: include/ui/admin.php:1046
+msgid "This simple shortcode is used to display the user's points with no decoration."
+msgstr ""
+
+#: include/ui/admin.php:1047
+msgid "This is very convenient if you want to display points within a phrase for example."
+msgstr ""
+
+#: include/ui/admin.php:1054
+msgid "Display Points"
+msgstr ""
+
+#: include/ui/admin.php:1058
+msgid "This shortcode shows to customers the points they have on a loyalty system."
 msgstr ""
 
 #: include/ui/admin.php:1062
-msgid ""
-"If you buy a Premium Version License and activate it, it will restore all the Premium "
-"Version data (points and rewards systems, user points, settings)."
+msgid "The text displayed before the points."
 msgstr ""
 
-#: include/ui/admin.php:1063
+#: include/ui/admin.php:1066
+msgid "(Optional) If set, the number of points displayed will show the points currency."
+msgstr ""
+
+#: include/ui/admin.php:1086
+msgid "Information"
+msgstr ""
+
+#: include/ui/admin.php:1087
+msgid ""
+"MyRewards Standard uses WooCommerce <i>orders</i> and <i>coupons</i>.\r\n"
+"\t\t\t\t\t\t\t<br/>You should install <a href='https://wordpress.org/plugins/woocommerce/' target='_blank'>WooCommerce</a> to have them active.\r\n"
+"\t\t\t\t\t\t\t<br/>Or <a href='https://plugins.longwatchstudio.com/product/woorewards/' target='_blank'>upgrade <b>MyRewards</b> to the <b>Pro</b> version</a>\r\n"
+"\t\t\t\t\t\t\tand enjoy new ways to earn points (social media, sponsoring... with or without WooCommerce) and a lot of new reward types !"
+msgstr ""
+
+#: include/ui/admin.php:1121
+msgid "You are now using the Free Version of WooRewards. However, we detect that you still have Premium Version settings that are not compatible with the Free Version."
+msgstr ""
+
+#: include/ui/admin.php:1122
+msgid "If you buy a Premium Version License and activate it, it will restore all the Premium Version data (points and rewards systems, user points, settings)."
+msgstr ""
+
+#: include/ui/admin.php:1123
 msgid "If you prefer to only use the free version, please follow the instructions below :"
 msgstr ""
 
-#: include/ui/admin.php:1070
+#. translators: %s: Wizard link
+#: include/ui/admin.php:1129
 #, php-format
-msgid ""
-"The WooRewards default points and rewards system does not exist. Please run the "
-"<a href='%s' class='lws-adm-btn'>wizard</a> tool to create one."
+msgid "The WooRewards default points and rewards system does not exist. Please run the <a href='%s' class='lws-adm-btn'>wizard</a> tool to create one."
 msgstr ""
 
-#: include/ui/admin.php:1075
-msgid ""
-"The MyRewards default points and rewards system does not exist. Try to re-activate this "
-"plugin. If the problem persists, contact your administrator."
+#: include/ui/admin.php:1134
+msgid "The MyRewards default points and rewards system does not exist. Try to re-activate this plugin. If the problem persists, contact your administrator."
 msgstr ""
 
-#: include/ui/admin.php:1081
+#: include/ui/admin.php:1140
 msgid "Loading failure"
 msgstr ""
 
-#: include/ui/admin.php:1093
+#: include/ui/admin.php:1152
 msgid "General Settings"
 msgstr ""
 
-#: include/ui/admin.php:1095
-msgid ""
-"Before activating your loyalty program, make sure you've read the documentation. You "
-"will find links to the documentation on the top right of each group."
+#: include/ui/admin.php:1154
+msgid "Before activating your loyalty program, make sure you've read the documentation. You will find links to the documentation on the top right of each group."
 msgstr ""
 
-#: include/ui/admin.php:1104
+#: include/ui/admin.php:1163
 msgid "Here you can manage how your customers earn loyalty points"
 msgstr ""
 
-#: include/ui/admin.php:1116 include/ui/editlists/userspoints.php:28 woorewards.php:448
+#: include/ui/admin.php:1175
+#: include/ui/editlists/userspoints.php:33
+#: woorewards.php:459
 msgid "Rewards"
 msgstr ""
 
-#: include/ui/admin.php:1119
-msgid ""
-"Here you can manage the rewards for your customers. Rewards can either be automatically "
-"generated WooCommerce Coupons or points usable on cart for immediate discounts"
+#: include/ui/admin.php:1178
+msgid "Here you can manage the rewards for your customers. Rewards can either be automatically generated WooCommerce Coupons or points usable on cart for immediate discounts"
 msgstr ""
 
-#: include/ui/admin.php:1125
+#: include/ui/admin.php:1184
 msgid "Reward Type"
 msgstr ""
 
-#: include/ui/admin.php:1132
+#: include/ui/admin.php:1191
 msgid "WooCommerce Coupon"
 msgstr ""
 
-#: include/ui/admin.php:1133 include/wizards/standard.php:145
-#: include/wizards/standard.php:355
+#: include/ui/admin.php:1192
+#: include/wizards/standard.php:147
+#: include/wizards/standard.php:369
 msgid "Points on Cart"
 msgstr ""
 
-#: include/ui/admin.php:1142
+#. translators: %s: currency symbol
+#: include/ui/admin.php:1202
 #, php-format
 msgid "Point Value in %s"
 msgstr ""
 
-#: include/ui/admin.php:1145
+#: include/ui/admin.php:1205
 msgid "Each point spent on the cart will decrease the order total of that value"
 msgstr ""
 
-#: include/ui/admin.php:1152 include/unlockables/coupon.php:517
+#: include/ui/admin.php:1212
+#: include/unlockables/coupon.php:516
 msgid "Coupon"
 msgstr ""
 
-#: include/ui/admin.php:1170 include/unlockables/coupon.php:117
+#: include/ui/admin.php:1230
+#: include/unlockables/coupon.php:115
 msgid "Exclusive categories"
 msgstr ""
 
-#: include/ui/admin.php:1176 include/unlockables/coupon.php:76
-msgid ""
-"Exclusive categories that the coupon will be applied to. Extends the <i>“Individual use "
-"only”</i> rule."
+#: include/ui/admin.php:1236
+#: include/unlockables/coupon.php:76
+msgid "Exclusive categories that the coupon will be applied to. Extends the <i>“Individual use only”</i> rule."
 msgstr ""
 
-#: include/ui/admin.php:1215
+#: include/ui/admin.php:1275
 msgctxt "pool enabled switch"
 msgid "Off"
 msgstr ""
 
-#: include/ui/admin.php:1216
+#: include/ui/admin.php:1276
 msgctxt "pool enabled switch"
 msgid "On"
 msgstr ""
 
-#: include/ui/admin.php:1224
+#: include/ui/admin.php:1284
 msgctxt "Pool title"
 msgid "Title"
 msgstr ""
 
-#: include/ui/admin.php:1240
+#. translators: %s: button label
+#: include/ui/admin.php:1301
 #, php-format
-msgid ""
-"If you really want to process pre-existing orders, check this box and click on <i>'%s'</"
-"i> again."
+msgid "If you really want to process pre-existing orders, check this box and click on <i>'%s'</i> again."
 msgstr ""
 
-#: include/ui/admin.php:1255 include/ui/admin.php:1256
+#: include/ui/admin.php:1303
+msgid "If your loyalty program is live, this could lead to lots of rewards being generated and lots of emails being sent"
+msgstr ""
+
+#: include/ui/admin.php:1304
+msgid "Please make sure you reviewed all the settings before launching this procedure."
+msgstr ""
+
+#: include/ui/admin.php:1314
+#: include/ui/admin.php:1315
 msgid "Dates are required"
 msgstr ""
 
-#: include/ui/admin.php:1286
+#. translators: %s: number of orders
+#: include/ui/admin.php:1346
 #, php-format
 msgid "<b>%s</b> order(s) processed."
 msgstr ""
 
-#: include/ui/admin.php:1294
+#. translators: %s: button label
+#: include/ui/admin.php:1355
 #, php-format
-msgid ""
-"If you really want to reset all MyRewards data, check this box and click on <i>'%s'</i> "
-"again."
+msgid "If you really want to reset all MyRewards data, check this box and click on <i>'%s'</i> again."
 msgstr ""
 
-#: include/ui/admin.php:1296
+#: include/ui/admin.php:1357
 msgid "This operation is irreversible!"
 msgstr ""
 
-#: include/ui/admin.php:1297
+#: include/ui/admin.php:1358
 msgid "Consider making a backup of your database before continue."
 msgstr ""
 
-#: include/ui/admin.php:1373
-msgid ""
-"You can now create new Points and Rewards System for your customers or uninstall "
-"MyRewards."
+#: include/ui/admin.php:1445
+msgid "You can now create new Points and Rewards System for your customers or uninstall MyRewards."
 msgstr ""
 
-#: include/ui/admin.php:1386 include/wizard.php:177 woorewards.php:597 woorewards.php:615
+#: include/ui/admin.php:1458
+#: include/wizard.php:178
+#: woorewards.php:609
+#: woorewards.php:628
 msgid "Referrals"
 msgstr ""
 
-#: include/ui/admin.php:1400
+#: include/ui/admin.php:1473
 msgid "Referrals Information"
 msgstr ""
 
-#: include/ui/admin.php:1404
+#: include/ui/admin.php:1477
 msgid "You will find here a list of all customers who referred other people."
 msgstr ""
 
-#: include/ui/admin.php:1406
+#. translators: %s: shortcode link
+#: include/ui/admin.php:1480
 #, php-format
 msgid "See %s to let your customer share a referral link and get referees."
 msgstr ""
 
-#: include/ui/admin.php:1634
+#: include/ui/admin.php:1501
+msgid "Please select a loyalty system"
+msgstr ""
+
+#: include/ui/admin.php:1506
+msgid "Please select a date"
+msgstr ""
+
+#. translators: %s: button label
+#: include/ui/admin.php:1511
 #, php-format
-msgid ""
-"Points restoration completed for system <b>%1$s</b> to date <b>%2$s</b>:"
+msgid "If you really want to restore points, check this box and click on <i>'%s'</i> again."
+msgstr ""
+
+#: include/ui/admin.php:1513
+msgid "This will adjust all users' points in the selected system."
+msgstr ""
+
+#: include/ui/admin.php:1530
+msgid "Invalid time format"
+msgstr ""
+
+#: include/ui/admin.php:1538
+msgid "Invalid time values"
+msgstr ""
+
+#: include/ui/admin.php:1544
+msgid "Invalid date format"
+msgstr ""
+
+#: include/ui/admin.php:1551
+msgid "Cannot restore to a future date"
+msgstr ""
+
+#: include/ui/admin.php:1570
+msgid "The selected loyalty system can't be found"
+msgstr ""
+
+#: include/ui/admin.php:1576
+#: include/ui/shortcodes/userpointshistory.php:517
+#: include/wizards/standard.php:296
+#: woorewards.php:442
+msgid "Loyalty System"
+msgstr ""
+
+#. translators: %s: target date
+#: include/ui/admin.php:1616
+#, php-format
+msgid "Points restored to %s"
+msgstr ""
+
+#. translators: %1$s: system name, %2$s: target date
+#: include/ui/admin.php:1644
+#, php-format
+msgid "Points restoration completed for system <b>%1$s</b> to date <b>%2$s</b>:"
+msgstr ""
+
+#. translators: %d: number of users
+#: include/ui/admin.php:1649
+#, php-format
+msgid "%d user(s) adjusted"
+msgstr ""
+
+#. translators: %d: number of users
+#: include/ui/admin.php:1653
+#, php-format
+msgid "%d user(s) reset to zero"
+msgstr ""
+
+#. translators: %d: number of users
+#: include/ui/admin.php:1657
+#, php-format
+msgid "%d user(s) unchanged"
+msgstr ""
+
+#: include/ui/admin.php:1661
+msgid "No users affected"
+msgstr ""
+
+#: include/ui/admin.php:1676
+msgid "An error occurred during point restoration"
 msgstr ""
 
 #: include/ui/adminscreens/pointsmanagement.php:23
@@ -1716,103 +1863,99 @@ msgid "points and rewards system"
 msgstr ""
 
 #: include/ui/adminscreens/pointsmanagement.php:40
-#: include/ui/adminscreens/pointsmanagement.php:89
+#: include/ui/adminscreens/pointsmanagement.php:90
 msgid "Export"
 msgstr ""
 
-#: include/ui/adminscreens/pointsmanagement.php:51
+#: include/ui/adminscreens/pointsmanagement.php:52
 msgid "Export from other plugins"
 msgstr ""
 
-#: include/ui/adminscreens/pointsmanagement.php:54
-msgid ""
-"If you're migrating from another loyalty plugin, you can export the users points from "
-"the other plugin and import them into MyRewards."
+#: include/ui/adminscreens/pointsmanagement.php:55
+msgid "If you're migrating from another loyalty plugin, you can export the users points from the other plugin and import them into MyRewards."
 msgstr ""
 
-#: include/ui/adminscreens/pointsmanagement.php:55
+#: include/ui/adminscreens/pointsmanagement.php:56
 msgid "The other plugin needs to be installed and active for this procedure to work."
 msgstr ""
 
-#: include/ui/adminscreens/pointsmanagement.php:61
+#: include/ui/adminscreens/pointsmanagement.php:62
 msgid "Loyalty Plugin or Meta Key"
 msgstr ""
 
-#: include/ui/adminscreens/pointsmanagement.php:69
+#: include/ui/adminscreens/pointsmanagement.php:70
 msgid "Do not change that value if you are not sure about what you are doing."
 msgstr ""
 
-#: include/ui/adminscreens/pointsmanagement.php:75
+#: include/ui/adminscreens/pointsmanagement.php:76
 msgid "Some Plugin need extra arguments"
 msgstr ""
 
-#: include/ui/adminscreens/pointsmanagement.php:83
-msgid ""
-"Main purpose is for plugins that support several point pools. If the plugin is not "
-"listed here, it does not need an extra argument."
+#: include/ui/adminscreens/pointsmanagement.php:84
+msgid "Main purpose is for plugins that support several point pools. If the plugin is not listed here, it does not need an extra argument."
 msgstr ""
 
-#: include/ui/adminscreens/pointsmanagement.php:99
+#: include/ui/adminscreens/pointsmanagement.php:101
 msgid "Import Points"
 msgstr ""
 
-#: include/ui/adminscreens/pointsmanagement.php:102
+#: include/ui/adminscreens/pointsmanagement.php:104
 msgid "Select the exported file, then click on «Import»."
 msgstr ""
 
-#: include/ui/adminscreens/pointsmanagement.php:103
+#: include/ui/adminscreens/pointsmanagement.php:105
 msgid "The Import process does <b>not</b> generate any reward."
 msgstr ""
 
-#: include/ui/adminscreens/pointsmanagement.php:109
+#: include/ui/adminscreens/pointsmanagement.php:111
 msgid "Round imported points"
 msgstr ""
 
-#: include/ui/adminscreens/pointsmanagement.php:114
+#: include/ui/adminscreens/pointsmanagement.php:116
 msgid "MyRewards only support integer points"
 msgstr ""
 
-#: include/ui/adminscreens/pointsmanagement.php:116
+#: include/ui/adminscreens/pointsmanagement.php:118
 msgid "Round fractions down"
 msgstr ""
 
-#: include/ui/adminscreens/pointsmanagement.php:117
+#: include/ui/adminscreens/pointsmanagement.php:119
 msgid "Round fractions up"
 msgstr ""
 
-#: include/ui/adminscreens/pointsmanagement.php:118
+#: include/ui/adminscreens/pointsmanagement.php:120
 msgid "Round to nearest integer, half way round up"
 msgstr ""
 
-#: include/ui/adminscreens/pointsmanagement.php:119
+#: include/ui/adminscreens/pointsmanagement.php:121
 msgid "Round to nearest integer, half way round down"
 msgstr ""
 
-#: include/ui/adminscreens/pointsmanagement.php:126
+#: include/ui/adminscreens/pointsmanagement.php:128
 msgid "Multiply imported points by"
 msgstr ""
 
-#: include/ui/adminscreens/pointsmanagement.php:135
+#: include/ui/adminscreens/pointsmanagement.php:137
 msgid "Import Mode"
 msgstr ""
 
-#: include/ui/adminscreens/pointsmanagement.php:141
+#: include/ui/adminscreens/pointsmanagement.php:143
 msgid "Replace customers points"
 msgstr ""
 
-#: include/ui/adminscreens/pointsmanagement.php:142
+#: include/ui/adminscreens/pointsmanagement.php:144
 msgid "Add points to customers totals"
 msgstr ""
 
-#: include/ui/adminscreens/pointsmanagement.php:149
+#: include/ui/adminscreens/pointsmanagement.php:151
 msgid "Add points to that points and rewards system"
 msgstr ""
 
-#: include/ui/adminscreens/pointsmanagement.php:158
+#: include/ui/adminscreens/pointsmanagement.php:160
 msgid "History Reason"
 msgstr ""
 
-#: include/ui/adminscreens/pointsmanagement.php:184
+#: include/ui/adminscreens/pointsmanagement.php:186
 msgid "Import"
 msgstr ""
 
@@ -1820,291 +1963,334 @@ msgstr ""
 msgid "Styling"
 msgstr ""
 
-#: include/ui/adminscreens/styling.php:58
+#: include/ui/adminscreens/styling.php:63
 msgid "Blocks"
 msgstr ""
 
-#: include/ui/adminscreens/styling.php:61
+#: include/ui/adminscreens/styling.php:66
 msgid "Set the styling of wrapping elements used on front-end elements and shortcodes"
 msgstr ""
 
-#: include/ui/adminscreens/styling.php:65
+#: include/ui/adminscreens/styling.php:70
 msgid "Border Width"
 msgstr ""
 
-#: include/ui/adminscreens/styling.php:71 include/ui/adminscreens/styling.php:200
+#. translators: %1$s: example value, %2$s: example value
+#: include/ui/adminscreens/styling.php:77
+#: include/ui/adminscreens/styling.php:207
 #, php-format
-msgid ""
-"Define the blocks border width. Set 0px for no border. You can set up to 4 values. %s "
-"works, %s also works"
+msgid "Define the blocks border width. Set 0px for no border. You can set up to 4 values. %1$s works, %2$s also works"
 msgstr ""
 
-#: include/ui/adminscreens/styling.php:77
+#: include/ui/adminscreens/styling.php:83
 msgid "Border Style"
 msgstr ""
 
-#: include/ui/adminscreens/styling.php:83 include/ui/adminscreens/styling.php:212
+#: include/ui/adminscreens/styling.php:89
+#: include/ui/adminscreens/styling.php:219
 msgid "Inherit"
 msgstr ""
 
-#: include/ui/adminscreens/styling.php:84 include/ui/adminscreens/styling.php:213
+#: include/ui/adminscreens/styling.php:90
+#: include/ui/adminscreens/styling.php:220
 msgid "None"
 msgstr ""
 
-#: include/ui/adminscreens/styling.php:85 include/ui/adminscreens/styling.php:214
+#: include/ui/adminscreens/styling.php:91
+#: include/ui/adminscreens/styling.php:221
 msgid "Solid"
 msgstr ""
 
-#: include/ui/adminscreens/styling.php:86 include/ui/adminscreens/styling.php:215
+#: include/ui/adminscreens/styling.php:92
+#: include/ui/adminscreens/styling.php:222
 msgid "Hidden"
 msgstr ""
 
-#: include/ui/adminscreens/styling.php:87 include/ui/adminscreens/styling.php:216
+#: include/ui/adminscreens/styling.php:93
+#: include/ui/adminscreens/styling.php:223
 msgid "Dotted"
 msgstr ""
 
-#: include/ui/adminscreens/styling.php:88 include/ui/adminscreens/styling.php:217
+#: include/ui/adminscreens/styling.php:94
+#: include/ui/adminscreens/styling.php:224
 msgid "Dashed"
 msgstr ""
 
-#: include/ui/adminscreens/styling.php:89 include/ui/adminscreens/styling.php:218
+#: include/ui/adminscreens/styling.php:95
+#: include/ui/adminscreens/styling.php:225
 msgid "Double"
 msgstr ""
 
-#: include/ui/adminscreens/styling.php:90 include/ui/adminscreens/styling.php:219
+#: include/ui/adminscreens/styling.php:96
+#: include/ui/adminscreens/styling.php:226
 msgid "Groove"
 msgstr ""
 
-#: include/ui/adminscreens/styling.php:91 include/ui/adminscreens/styling.php:220
+#: include/ui/adminscreens/styling.php:97
+#: include/ui/adminscreens/styling.php:227
 msgid "Ridge"
 msgstr ""
 
-#: include/ui/adminscreens/styling.php:92 include/ui/adminscreens/styling.php:221
+#: include/ui/adminscreens/styling.php:98
+#: include/ui/adminscreens/styling.php:228
 msgid "Inset"
 msgstr ""
 
-#: include/ui/adminscreens/styling.php:93 include/ui/adminscreens/styling.php:222
+#: include/ui/adminscreens/styling.php:99
+#: include/ui/adminscreens/styling.php:229
 msgid "Outset"
 msgstr ""
 
-#: include/ui/adminscreens/styling.php:99
+#: include/ui/adminscreens/styling.php:105
 msgid "Border Radius"
 msgstr ""
 
-#: include/ui/adminscreens/styling.php:105 include/ui/adminscreens/styling.php:234
+#. translators: %1$s: example value, %2$s: example value
+#: include/ui/adminscreens/styling.php:112
+#: include/ui/adminscreens/styling.php:242
 #, php-format
-msgid ""
-"Define the blocks border radius. Set 0px for no radius. You can set up to 4 values. %s "
-"works, %s also works"
+msgid "Define the blocks border radius. Set 0px for no radius. You can set up to 4 values. %1$s works, %2$s also works"
 msgstr ""
 
-#: include/ui/adminscreens/styling.php:111
+#: include/ui/adminscreens/styling.php:118
 msgid "Border Color"
 msgstr ""
 
-#: include/ui/adminscreens/styling.php:115 include/ui/adminscreens/styling.php:244
+#: include/ui/adminscreens/styling.php:122
+#: include/ui/adminscreens/styling.php:252
 msgid "Define the blocks border color"
 msgstr ""
 
-#: include/ui/adminscreens/styling.php:120
+#: include/ui/adminscreens/styling.php:127
 msgid "Background Color"
 msgstr ""
 
-#: include/ui/adminscreens/styling.php:124 include/ui/adminscreens/styling.php:253
+#: include/ui/adminscreens/styling.php:131
+#: include/ui/adminscreens/styling.php:261
 msgid "Define the blocks background color"
 msgstr ""
 
-#: include/ui/adminscreens/styling.php:129
+#: include/ui/adminscreens/styling.php:136
 msgid "Font Size"
 msgstr ""
 
-#: include/ui/adminscreens/styling.php:140
+#: include/ui/adminscreens/styling.php:147
 msgid "Text Color"
 msgstr ""
 
-#: include/ui/adminscreens/styling.php:144 include/ui/adminscreens/styling.php:273
+#: include/ui/adminscreens/styling.php:151
+#: include/ui/adminscreens/styling.php:281
 msgid "Define the text color"
 msgstr ""
 
-#: include/ui/adminscreens/styling.php:149
+#: include/ui/adminscreens/styling.php:156
 msgid "Padding"
 msgstr ""
 
-#: include/ui/adminscreens/styling.php:155
+#. translators: %1$s: example value, %2$s: example value
+#: include/ui/adminscreens/styling.php:163
 #, php-format
-msgid ""
-"Define the blocks inner padding. Set 0px for no padding. You can set up to 4 values. %s "
-"works, %s also works"
+msgid "Define the blocks inner padding. Set 0px for no padding. You can set up to 4 values. %1$s works, %2$s also works"
 msgstr ""
 
-#: include/ui/adminscreens/styling.php:161 include/ui/adminscreens/styling.php:317
+#: include/ui/adminscreens/styling.php:169
+#: include/ui/adminscreens/styling.php:326
 msgid "Preview"
 msgstr ""
 
-#: include/ui/adminscreens/styling.php:187
+#: include/ui/adminscreens/styling.php:193
 msgid "Buttons"
 msgstr ""
 
-#: include/ui/adminscreens/styling.php:190
+#: include/ui/adminscreens/styling.php:196
 msgid "Set the styling of buttons used on front-end elements and shortcodes"
 msgstr ""
 
-#: include/ui/adminscreens/styling.php:194
+#: include/ui/adminscreens/styling.php:200
 msgid "Button Border Width"
 msgstr ""
 
-#: include/ui/adminscreens/styling.php:206
+#: include/ui/adminscreens/styling.php:213
 msgid "Button Border Style"
 msgstr ""
 
-#: include/ui/adminscreens/styling.php:228
+#: include/ui/adminscreens/styling.php:235
 msgid "Button Border Radius"
 msgstr ""
 
-#: include/ui/adminscreens/styling.php:240
+#: include/ui/adminscreens/styling.php:248
 msgid "Button Border Color"
 msgstr ""
 
-#: include/ui/adminscreens/styling.php:249
+#: include/ui/adminscreens/styling.php:257
 msgid "Button Background Color"
 msgstr ""
 
-#: include/ui/adminscreens/styling.php:258
+#: include/ui/adminscreens/styling.php:266
 msgid "Button Font Size"
 msgstr ""
 
-#: include/ui/adminscreens/styling.php:269
+#: include/ui/adminscreens/styling.php:277
 msgid "Button Text Color"
 msgstr ""
 
-#: include/ui/adminscreens/styling.php:278
+#: include/ui/adminscreens/styling.php:286
 msgid "Mouseover Border Color"
 msgstr ""
 
-#: include/ui/adminscreens/styling.php:282
+#: include/ui/adminscreens/styling.php:290
 msgid "Define the blocks border color on mouse over"
 msgstr ""
 
-#: include/ui/adminscreens/styling.php:287
+#: include/ui/adminscreens/styling.php:295
 msgid "Mouseover Background Color"
 msgstr ""
 
-#: include/ui/adminscreens/styling.php:291
+#: include/ui/adminscreens/styling.php:299
 msgid "Define the blocks background color on mouse over"
 msgstr ""
 
-#: include/ui/adminscreens/styling.php:296
+#: include/ui/adminscreens/styling.php:304
 msgid "Mouseover Text Color"
 msgstr ""
 
-#: include/ui/adminscreens/styling.php:300
+#: include/ui/adminscreens/styling.php:308
 msgid "Define the text color on mouse over"
 msgstr ""
 
-#: include/ui/adminscreens/styling.php:305
+#: include/ui/adminscreens/styling.php:313
 msgid "Button Padding"
 msgstr ""
 
-#: include/ui/adminscreens/styling.php:311
+#. translators: %1$s: example value, %2$s: example value
+#: include/ui/adminscreens/styling.php:320
 #, php-format
-msgid ""
-"Define the button inner padding. Set 0px for no padding. You can set up to 4 values. %s "
-"works, %s also works"
+msgid "Define the button inner padding. Set 0px for no padding. You can set up to 4 values. %1$s works, %2$s also works"
 msgstr ""
 
-#: include/ui/blocks/extension.php:149
+#: include/ui/blocks/extension.php:155
 msgid "List of Loyalty systems."
 msgstr ""
 
-#: include/ui/blocks/extension.php:154
+#: include/ui/blocks/extension.php:160
 msgid "System description."
 msgstr ""
 
-#: include/ui/blocks/extension.php:160
+#: include/ui/blocks/extension.php:166
 msgid "Points used in Cart."
 msgstr ""
 
-#: include/ui/blocks/extension.php:166
+#: include/ui/blocks/extension.php:172
 msgid "Points used in Cart for display."
 msgstr ""
 
-#: include/ui/blocks/extension.php:172
+#: include/ui/blocks/extension.php:178
 msgid "Available Points."
 msgstr ""
 
-#: include/ui/blocks/extension.php:178
+#: include/ui/blocks/extension.php:184
 msgid "Available Points for display."
 msgstr ""
 
-#: include/ui/blocks/extension.php:184
+#: include/ui/blocks/extension.php:190
 msgid "Minimum Points to use in Cart."
 msgstr ""
 
-#: include/ui/blocks/extension.php:190
+#: include/ui/blocks/extension.php:196
 msgid "Maximum Points to use in Cart."
 msgstr ""
 
-#: include/ui/blocks/extension.php:196
+#: include/ui/blocks/extension.php:202
 msgid "Maximum Points to use in Cart for display."
 msgstr ""
 
-#: include/ui/blocks/extension.php:202
+#: include/ui/blocks/extension.php:208
 msgid "Points reserve."
 msgstr ""
 
-#: include/ui/blocks/extension.php:208
+#: include/ui/blocks/extension.php:214
 msgid "Loyalty system."
 msgstr ""
 
-#: include/ui/blocks/integration.php:25
+#: include/ui/blocks/extension.php:224
+msgid "Rendered content zones of the Cart and Checkout pages."
+msgstr ""
+
+#: include/ui/blocks/extension.php:229
+msgid "Content zones of the Cart page."
+msgstr ""
+
+#: include/ui/blocks/extension.php:230
+msgid "Content zones of the Checkout page."
+msgstr ""
+
+#: include/ui/blocks/extension.php:247
+msgid "Content zone option name."
+msgstr ""
+
+#: include/ui/blocks/extension.php:253
+msgid "Rendered content."
+msgstr ""
+
+#. translators: %s: points symbol
+#: include/ui/blocks/integration.php:26
 #, php-format
 msgid "Use your %s"
 msgstr ""
 
-#: include/ui/blocks/integration.php:26
+#: include/ui/blocks/integration.php:27
 msgid "You own"
 msgstr ""
 
-#: include/ui/blocks/integration.php:27
+#: include/ui/blocks/integration.php:28
 msgid "Enter a value"
 msgstr ""
 
-#: include/ui/blocks/integration.php:28 include/ui/shortcodes/availablecoupons.php:253
-#: include/ui/woocommerce/pointsoncart.php:685
+#: include/ui/blocks/integration.php:29
+#: include/ui/shortcodes/availablecoupons.php:263
+#: include/ui/shortcodes/availablecoupons.php:312
+#: include/ui/woocommerce/pointsoncart.php:743
 msgid "Apply"
 msgstr ""
 
-#: include/ui/blocks/integration.php:58
+#. translators: %1$s: points amount, %2$s: currency value
+#: include/ui/blocks/integration.php:60
 #, php-format
 msgid "%1$s → %2$s"
 msgstr ""
 
-#: include/ui/blocks/integration.php:70
+#. translators: %s: minimum points
+#: include/ui/blocks/integration.php:73
 #, php-format
 msgid "Minimum: %s"
 msgstr ""
 
-#: include/ui/blocks/integration.php:77
+#. translators: %s: maximum points
+#: include/ui/blocks/integration.php:81
 #, php-format
 msgid "Maximum: %s"
 msgstr ""
 
-#: include/ui/blocks/integration.php:84
+#. translators: %s: maximum percentage
+#: include/ui/blocks/integration.php:89
 #, php-format
 msgid "Max. discount: %s%%"
 msgstr ""
 
-#: include/ui/blocks/integration.php:91
+#. translators: %s: minimum cart total
+#: include/ui/blocks/integration.php:97
 #, php-format
 msgid "Min. total: %s"
 msgstr ""
 
-#: include/ui/blocks/integration.php:98
+#. translators: %s: minimum subtotal amount
+#: include/ui/blocks/integration.php:105
 #, php-format
 msgid "Requires at least a %s subtotal"
 msgstr ""
 
-#: include/ui/editlists/eventlist.php:18 include/ui/editlists/unlockablelist.php:19
+#: include/ui/editlists/eventlist.php:18
+#: include/ui/editlists/unlockablelist.php:19
 msgid "Public title"
 msgstr ""
 
@@ -2172,7 +2358,8 @@ msgstr ""
 msgid "Referrers earn points when they refer someone"
 msgstr ""
 
-#: include/ui/editlists/eventlist.php:108 include/ui/editlists/unlockablelist.php:99
+#: include/ui/editlists/eventlist.php:108
+#: include/ui/editlists/unlockablelist.php:99
 msgctxt "Option Group"
 msgid "Miscellaneous"
 msgstr ""
@@ -2204,8 +2391,7 @@ msgid "The selected Earning Points System cannot be found."
 msgstr ""
 
 #: include/ui/editlists/eventlist.php:129
-msgid ""
-"Earning Points System Type cannot be changed. Delete this and create a new one instead."
+msgid "Earning Points System Type cannot be changed. Delete this and create a new one instead."
 msgstr ""
 
 #: include/ui/editlists/eventlist.php:135
@@ -2216,37 +2402,38 @@ msgstr ""
 msgid "The selected Earning Point System cannot be found."
 msgstr ""
 
-#: include/ui/editlists/multiformlist.php:51
+#: include/ui/editlists/multiformlist.php:57
 msgid "First Step"
 msgstr ""
 
-#: include/ui/editlists/multiformlist.php:52 include/ui/editlists/multiformlist.php:56
+#: include/ui/editlists/multiformlist.php:58
+#: include/ui/editlists/multiformlist.php:62
 msgid "Step : "
 msgstr ""
 
-#: include/ui/editlists/multiformlist.php:55
+#: include/ui/editlists/multiformlist.php:61
 msgid "Second Step"
 msgstr ""
 
-#: include/ui/editlists/sponsorships.php:23
+#: include/ui/editlists/sponsorships.php:28
 msgid "Search Users..."
 msgstr ""
 
-#: include/ui/editlists/sponsorships.php:31
+#: include/ui/editlists/sponsorships.php:36
 msgid "Referrer"
 msgstr ""
 
-#: include/ui/editlists/sponsorships.php:32
+#: include/ui/editlists/sponsorships.php:37
 msgid "Referee"
 msgstr ""
 
-#: include/ui/editlists/sponsorships.php:120
+#. translators: %s: link to PRO version
+#: include/ui/editlists/sponsorships.php:123
 #, php-format
-msgid ""
-"Not available here. Please take a look at our PRO version and its free Referral addon %s!"
+msgid "Not available here. Please take a look at our PRO version and its free Referral addon %s!"
 msgstr ""
 
-#: include/ui/editlists/sponsorships.php:123
+#: include/ui/editlists/sponsorships.php:126
 msgid "here"
 msgstr ""
 
@@ -2314,7 +2501,8 @@ msgstr ""
 msgid "Other types of rewards"
 msgstr ""
 
-#: include/ui/editlists/unlockablelist.php:131 include/ui/editlists/unlockablelist.php:167
+#: include/ui/editlists/unlockablelist.php:131
+#: include/ui/editlists/unlockablelist.php:167
 msgid "The selected reward cannot be found."
 msgstr ""
 
@@ -2326,52 +2514,51 @@ msgstr ""
 msgid "The selected reward type cannot be found."
 msgstr ""
 
-#: include/ui/editlists/userspoints.php:26
+#: include/ui/editlists/userspoints.php:31
 msgid "Users"
 msgstr ""
 
-#: include/ui/editlists/userspoints.php:174
+#: include/ui/editlists/userspoints.php:181
 msgid "User Login"
 msgstr ""
 
-#: include/ui/editlists/userspoints.php:175
+#: include/ui/editlists/userspoints.php:182
 msgid "Email"
 msgstr ""
 
-#: include/ui/editlists/userspoints.php:176
+#: include/ui/editlists/userspoints.php:183
 msgid "Display Name"
 msgstr ""
 
-#: include/ui/editlists/userspoints.php:178
+#. translators: %s: loyalty system name
+#: include/ui/editlists/userspoints.php:186
 #, php-format
 msgid "Points : %s"
 msgstr ""
 
 #: include/ui/editlists/userspointsbulkaction.php:14
-msgid ""
-"Enter '=42' to set a total of 42 points to selected users instead of adding it to "
-"current amounts."
+msgid "Enter '=42' to set a total of 42 points to selected users instead of adding it to current amounts."
 msgstr ""
 
 #: include/ui/editlists/userspointsbulkaction.php:15
 msgid "Add/Subtract points"
 msgstr ""
 
-#: include/ui/editlists/userspointsbulkaction.php:54
+#: include/ui/editlists/userspointsbulkaction.php:55
 msgid "Cannot load default loyalty system."
 msgstr ""
 
-#: include/ui/editlists/userspointsbulkaction.php:60
+#: include/ui/editlists/userspointsbulkaction.php:61
 msgid "Commercial operation"
 msgstr ""
 
-#: include/ui/editlists/userspointsbulkaction.php:71
+#: include/ui/editlists/userspointsbulkaction.php:72
 msgid "Points added to user."
 msgid_plural "Points added to users."
 msgstr[0] ""
 msgstr[1] ""
 
-#: include/ui/editlists/userspointsbulkaction.php:73
+#: include/ui/editlists/userspointsbulkaction.php:74
 msgid "A reward was generated."
 msgid_plural "Few rewards generated."
 msgstr[0] ""
@@ -2385,7 +2572,8 @@ msgstr ""
 msgid "Let your customers see their points."
 msgstr ""
 
-#: include/ui/legacy/pointsdisplayer.php:96 include/ui/legacy/pointsdisplayer.php:164
+#: include/ui/legacy/pointsdisplayer.php:96
+#: include/ui/legacy/pointsdisplayer.php:164
 msgctxt "frontend"
 msgid "Current Points"
 msgstr ""
@@ -2410,7 +2598,7 @@ msgstr ""
 msgid "Display the Points currency"
 msgstr ""
 
-#: include/ui/legacy/pointsdisplayer.php:233
+#: include/ui/legacy/pointsdisplayer.php:232
 msgid "More Details"
 msgstr ""
 
@@ -2456,7 +2644,8 @@ msgstr ""
 msgid "Default Value. Horizontal display in stylable elements"
 msgstr ""
 
-#: include/ui/shortcodes/availablecoupons.php:80 include/ui/shortcodes/pointsbalance.php:58
+#: include/ui/shortcodes/availablecoupons.php:80
+#: include/ui/shortcodes/pointsbalance.php:58
 msgid "Stylable tile with a background color"
 msgstr ""
 
@@ -2465,74 +2654,79 @@ msgid "Simple text without stylable elements"
 msgstr ""
 
 #: include/ui/shortcodes/availablecoupons.php:91
-msgid ""
-"(Optional) If set to true, apply buttons are added on each element to apply the coupon "
-"on the cart. Default is false"
+msgid "(Optional) If set to true, apply buttons are added on each element to apply the coupon on the cart. Default is false"
 msgstr ""
 
-#: include/ui/shortcodes/availablecoupons.php:96
+#. translators: %s: placeholder name
+#: include/ui/shortcodes/availablecoupons.php:97
 #, php-format
-msgid ""
-"(Optional) Override the expiration label if any. Use the <b>%s</b> placeholder for the "
-"date. You can set an empty string to display nothing."
-msgstr ""
-
-#: include/ui/shortcodes/availablecoupons.php:102
-msgid "(Optional) Show only coupons created in the last given period."
+msgid "(Optional) Override the expiration label if any. Use the <b>%s</b> placeholder for the date. You can set an empty string to display nothing."
 msgstr ""
 
 #: include/ui/shortcodes/availablecoupons.php:103
-msgid "A period is defined by a number and a duration unit."
+msgid "(Optional) Show only coupons created in the last given period."
 msgstr ""
 
 #: include/ui/shortcodes/availablecoupons.php:104
-msgid "Accepted units are:"
+msgid "A period is defined by a number and a duration unit."
 msgstr ""
 
 #: include/ui/shortcodes/availablecoupons.php:105
-msgid "for Days"
+msgid "Accepted units are:"
 msgstr ""
 
 #: include/ui/shortcodes/availablecoupons.php:106
-msgid "for Weeks"
+msgid "for Days"
 msgstr ""
 
 #: include/ui/shortcodes/availablecoupons.php:107
-msgid "for Months"
+msgid "for Weeks"
 msgstr ""
 
 #: include/ui/shortcodes/availablecoupons.php:108
+msgid "for Months"
+msgstr ""
+
+#: include/ui/shortcodes/availablecoupons.php:109
 msgid "for Years"
 msgstr ""
 
-#: include/ui/shortcodes/availablecoupons.php:116
-#, php-format
-msgid ""
-"(Optional) Works with %s attribute to build an incremental period instead the default "
-"shift date."
-msgstr ""
-
-#: include/ui/shortcodes/availablecoupons.php:117
-msgid ""
-"Expect the day of the month the period should reset within the original rolling period."
-msgstr ""
-
+#. translators: %s: attribute name
 #: include/ui/shortcodes/availablecoupons.php:118
+#, php-format
+msgid "(Optional) Works with %s attribute to build an incremental period instead the default shift date."
+msgstr ""
+
+#: include/ui/shortcodes/availablecoupons.php:119
+msgid "Expect the day of the month the period should reset within the original rolling period."
+msgstr ""
+
+#: include/ui/shortcodes/availablecoupons.php:120
 msgid "The value is automatically clamped to the last day of the month if necessary."
 msgstr ""
 
-#: include/ui/shortcodes/availablecoupons.php:129
-msgid ""
-"(Optional) Only applies if buttons is set to true. If set to true, clicking an apply "
-"button will refresh the page."
+#: include/ui/shortcodes/availablecoupons.php:131
+msgid "(Optional) Only applies if buttons is set to true. If set to true, clicking an apply button will refresh the page."
 msgstr ""
 
-#: include/ui/shortcodes/availablecoupons.php:265
+#. translators: %s: expiration date
+#: include/ui/shortcodes/availablecoupons.php:247
 #, php-format
 msgid " (Expires on %s)"
 msgstr ""
 
-#: include/ui/shortcodes/pointsbalance.php:41 include/ui/shortcodes/userhistory.php:257
+#. translators: %s: coupon code
+#: include/ui/shortcodes/availablecoupons.php:273
+#, php-format
+msgid "Code %s"
+msgstr ""
+
+#: include/ui/shortcodes/availablecoupons.php:283
+msgid "Your rewards"
+msgstr ""
+
+#: include/ui/shortcodes/pointsbalance.php:41
+#: include/ui/shortcodes/userpointshistory.php:529
 msgid "Points Balance"
 msgstr ""
 
@@ -2548,7 +2742,8 @@ msgstr ""
 msgid "(Optional) Select how the points balance element is displayed. 3 possible values :"
 msgstr ""
 
-#: include/ui/shortcodes/pointsbalance.php:54 include/ui/shortcodes/pointsbalance.php:116
+#: include/ui/shortcodes/pointsbalance.php:54
+#: include/ui/shortcodes/pointsbalance.php:116
 msgid "Default value. Simple text without stylable elements"
 msgstr ""
 
@@ -2577,25 +2772,24 @@ msgid "(Optional) Set to 'off' to do not append points currency but show only th
 msgstr ""
 
 #: include/ui/shortcodes/pointsbalance.php:106
-msgid ""
-"(Optional, comma separated) Select the points and rewards systems you want to show. If "
-"left empty, all active systems are displayed"
+msgid "(Optional, comma separated) Select the points and rewards systems you want to show. If left empty, all active systems are displayed"
 msgstr ""
 
-#: include/ui/shortcodes/pointsbalance.php:107 include/ui/woocommerce/pointsoncart.php:291
-msgid ""
-"You can find the points and rewards systems names in WooRewards → Points and Rewards"
+#: include/ui/shortcodes/pointsbalance.php:107
+#: include/ui/woocommerce/pointsoncart.php:305
+msgid "You can find the points and rewards systems names in WooRewards → Points and Rewards"
 msgstr ""
 
 #: include/ui/shortcodes/pointsbalance.php:112
-msgid ""
-"(Optional) Select how the points balance elements are organized . 4 possible values :"
+msgid "(Optional) Select how the points balance elements are organized . 4 possible values :"
 msgstr ""
 
-#: include/ui/shortcodes/pointsbalance.php:128 include/ui/woocommerce/pointsoncart.php:222
+#: include/ui/shortcodes/pointsbalance.php:128
+#: include/ui/woocommerce/pointsoncart.php:233
 msgid "Elements are displayed on top of another"
 msgstr ""
 
+#. translators: %1$s: system name, %2$s: points balance
 #: include/ui/shortcodes/pointsbalance.php:206
 #, php-format
 msgctxt "wr_points_balance element=\"none\""
@@ -2619,16 +2813,11 @@ msgid "The text displayed before the points value."
 msgstr ""
 
 #: include/ui/shortcodes/pointsvalue.php:40
-msgid ""
-"(Optional) If set to true, the result will be displayed as a simple text. Otherwise, it "
-"will be wrapped in stylable elements"
+msgid "(Optional) If set to true, the result will be displayed as a simple text. Otherwise, it will be wrapped in stylable elements"
 msgstr ""
 
 #: include/ui/shortcodes/pointsvalue.php:56
-msgid ""
-"The points and rewards system you want to display. You can find this value in "
-"<strong>MyRewards → Points and Rewards</strong>, in the <b>Shortcode Attribute</b> "
-"column. If you don’t set this value, nothing will be displayed."
+msgid "The points and rewards system you want to display. You can find this value in <strong>MyRewards → Points and Rewards</strong>, in the <b>Shortcode Attribute</b> column. If you don’t set this value, nothing will be displayed."
 msgstr ""
 
 #: include/ui/shortcodes/referrallink.php:45
@@ -2643,7 +2832,8 @@ msgstr ""
 msgid "Customers can use then share this link with their friends."
 msgstr ""
 
-#: include/ui/shortcodes/referrallink.php:55 include/ui/shortcodes/referrallink.php:92
+#: include/ui/shortcodes/referrallink.php:55
+#: include/ui/shortcodes/referrallink.php:92
 msgid "Select the type of referral link your customers will get :"
 msgstr ""
 
@@ -2656,8 +2846,7 @@ msgid "Customers will get a QR Code link"
 msgstr ""
 
 #: include/ui/shortcodes/referrallink.php:66
-msgid ""
-"(Optional) If set, customers will see the referral link or QR-Code above the copy button"
+msgid "(Optional) If set, customers will see the referral link or QR-Code above the copy button"
 msgstr ""
 
 #: include/ui/shortcodes/referrallink.php:71
@@ -2665,9 +2854,7 @@ msgid "(Optional, default is 'true') Show or hide the copy button"
 msgstr ""
 
 #: include/ui/shortcodes/referrallink.php:76
-msgid ""
-"(Optional) By default, the shortcode shares the url of the page it’s displayed on. You "
-"can override that setting by setting an url in this option."
+msgid "(Optional) By default, the shortcode shares the url of the page it’s displayed on. You can override that setting by setting an url in this option."
 msgstr ""
 
 #: include/ui/shortcodes/referrallink.php:81
@@ -2686,98 +2873,116 @@ msgstr ""
 msgid "Try to follow the text flow"
 msgstr ""
 
-#: include/ui/shortcodes/referrallink.php:167
+#: include/ui/shortcodes/referrallink.php:170
 msgid "Get your referral link"
 msgstr ""
 
-#: include/ui/shortcodes/referrallink.php:174
+#: include/ui/shortcodes/referrallink.php:180
 msgid "Get your referral QR Code"
 msgstr ""
 
-#: include/ui/shortcodes/referrallink.php:178
+#: include/ui/shortcodes/referrallink.php:184
 msgid "Your code has been copied !"
 msgstr ""
 
-#: include/ui/shortcodes/userhistory.php:46
-msgid "This shortcode displays a user's points history."
+#: include/ui/shortcodes/userpointshistory.php:43
+msgid "Loading..."
 msgstr ""
 
-#: include/ui/shortcodes/userhistory.php:50
-msgid "(Optional) The number of rows displayed. Default is 15."
+#: include/ui/shortcodes/userpointshistory.php:44
+msgid "Error loading history. Please try again."
 msgstr ""
 
-#: include/ui/shortcodes/userhistory.php:58
-msgid ""
-"(Optional) The Columns to display (comma separated). <b>The order in which you specify "
-"the columns will be the grid columns order</b>."
+#: include/ui/shortcodes/userpointshistory.php:58
+msgid "This shortcode displays a user's points history with pagination."
 msgstr ""
 
-#: include/ui/shortcodes/userhistory.php:59
-msgid ""
-"If not specified, the history will display the points and rewards system name, date, "
-"reason and points movement columns"
+#: include/ui/shortcodes/userpointshistory.php:62
+msgid "(Optional) The number of rows displayed per page. Default is 15."
 msgstr ""
 
-#: include/ui/shortcodes/userhistory.php:60
+#: include/ui/shortcodes/userpointshistory.php:70
+msgid "(Optional) The Columns to display (comma separated). <b>The order in which you specify the columns will be the grid columns order</b>."
+msgstr ""
+
+#: include/ui/shortcodes/userpointshistory.php:71
+msgid "If not specified, the history will display the points and rewards system name, date, reason and points movement columns"
+msgstr ""
+
+#: include/ui/shortcodes/userpointshistory.php:72
 msgid " Here are the different options available :"
 msgstr ""
 
-#: include/ui/shortcodes/userhistory.php:66
+#: include/ui/shortcodes/userpointshistory.php:78
 msgid "The points and rewards system's name."
 msgstr ""
 
-#: include/ui/shortcodes/userhistory.php:69
+#: include/ui/shortcodes/userpointshistory.php:81
 msgid "The date at which the points movement happened."
 msgstr ""
 
-#: include/ui/shortcodes/userhistory.php:72
+#: include/ui/shortcodes/userpointshistory.php:84
 msgid "The operation's description."
 msgstr ""
 
-#: include/ui/shortcodes/userhistory.php:75
+#: include/ui/shortcodes/userpointshistory.php:87
 msgid "The amount of points earned or lost during the operation."
 msgstr ""
 
-#: include/ui/shortcodes/userhistory.php:78
+#: include/ui/shortcodes/userpointshistory.php:90
 msgid "The new total of points in the user's reserve at the end of the operation."
 msgstr ""
 
-#: include/ui/shortcodes/userhistory.php:85
-msgid ""
-"(Optional) The column headers (comma separated). <b>Must be specified if you specified "
-"the columns option</b>. The headers must respect the same order than the ones of the "
-"previous option."
+#: include/ui/shortcodes/userpointshistory.php:97
+msgid "(Optional) The column headers (comma separated). <b>Must be specified if you specified the columns option</b>. The headers must respect the same order than the ones of the previous option."
 msgstr ""
 
-#: include/ui/shortcodes/userhistory.php:101
-msgid ""
-"(Optional) The points and rewards systems you want to display (comma separated). You can "
-"find this value in <strong>MyRewards → points and rewards systems</strong>, in the "
-"<b>Shortcode Attribute</b> column."
+#: include/ui/shortcodes/userpointshistory.php:112
+msgid "(Optional) The points and rewards systems you want to display (comma separated). You can find this value in <strong>MyRewards → points and rewards systems</strong>, in the <b>Shortcode Attribute</b> column."
 msgstr ""
 
-#: include/ui/shortcodes/userhistory.php:245 include/wizards/standard.php:291
-#: woorewards.php:431
-msgid "Loyalty System"
+#: include/ui/shortcodes/userpointshistory.php:134
+msgid "Security check failed."
 msgstr ""
 
-#: include/ui/woocommerce/cartcheckoutcontent.php:70
+#: include/ui/shortcodes/userpointshistory.php:143
+#: include/ui/shortcodes/userpointshistory.php:149
+msgid "Invalid user."
+msgstr ""
+
+#: include/ui/shortcodes/userpointshistory.php:160
+msgid "No history found."
+msgstr ""
+
+#: include/ui/shortcodes/userpointshistory.php:180
+msgid "An error occurred while loading history."
+msgstr ""
+
+#: include/ui/shortcodes/userpointshistory.php:368
+msgid "Previous"
+msgstr ""
+
+#: include/ui/shortcodes/userpointshistory.php:402
+msgid "Next"
+msgstr ""
+
+#: include/ui/woocommerce/cartcheckoutcontent.php:138
 msgid "Between Products and Totals"
 msgstr ""
 
-#: include/ui/woocommerce/cartcheckoutcontent.php:71
+#: include/ui/woocommerce/cartcheckoutcontent.php:139
 msgid "Aside From Totals"
 msgstr ""
 
-#: include/ui/woocommerce/cartcheckoutcontent.php:73
+#: include/ui/woocommerce/cartcheckoutcontent.php:141
 msgid "Before Customer Details"
 msgstr ""
 
-#: include/ui/woocommerce/cartcheckoutcontent.php:74
+#: include/ui/woocommerce/cartcheckoutcontent.php:142
 msgid "Before Order Review"
 msgstr ""
 
-#: include/ui/woocommerce/cartcheckoutcontent.php:75
+#: include/ui/woocommerce/cartcheckoutcontent.php:143
 msgid "Inside Order Review"
 msgstr ""
 
@@ -2785,833 +2990,22 @@ msgstr ""
 msgid "Loyalty system notes"
 msgstr ""
 
-#: include/ui/woocommerce/ordernote.php:67
+#. translators: %1$s: date, %2$s: time
+#: include/ui/woocommerce/ordernote.php:66
 #, php-format
 msgid "%1$s at %2$s"
 msgstr ""
 
-#: include/ui/woocommerce/ordernote.php:78
+#: include/ui/woocommerce/ordernote.php:77
 msgid "There are no notes yet."
 msgstr ""
 
-#: include/ui/woocommerce/ordersbulk.php:33
+#: include/ui/woocommerce/ordersbulk.php:40
 msgid "Process MyRewards Points"
 msgstr ""
 
-#: include/ui/woocommerce/ordersbulk.php:104
-#, php-format
-msgid ""
-"<b>%1$d</b> orders verified, including <b>%2$d</b> processed for a sum of "
-"<b>%3$d</b> points."
-msgstr ""
-
-#: include/ui/woocommerce/pointsoncart.php:90
-#, php-format
-msgctxt "Points on cart message"
-msgid "%s discount applied successfully."
-msgstr ""
-
-#: include/ui/woocommerce/pointsoncart.php:93
-#, php-format
-msgctxt "Points on cart message"
-msgid "%s discount removed successfully."
-msgstr ""
-
-#: include/ui/woocommerce/pointsoncart.php:114
-#, php-format
-msgctxt "Points on cart error"
-msgid "Sorry, %s discount cannot be applied."
-msgstr ""
-
-#: include/ui/woocommerce/pointsoncart.php:117
-#, php-format
-msgctxt "Points on cart error"
-msgid "Sorry, %s discount is no longer available."
-msgstr ""
-
-#: include/ui/woocommerce/pointsoncart.php:120
-#, php-format
-msgctxt "Points on cart error"
-msgid ""
-"Sorry, %s discount has been removed from your order because the requirements are no "
-"longer met."
-msgstr ""
-
-#: include/ui/woocommerce/pointsoncart.php:123
-#, php-format
-msgctxt "Points on cart error"
-msgid "Sorry, %s discount cannot be used in conjunction with other coupons."
-msgstr ""
-
-#: include/ui/woocommerce/pointsoncart.php:127
-#, php-format
-msgctxt "Points on cart error"
-msgid "Sorry, %s discount is not applicable to selected products."
-msgstr ""
-
-#: include/ui/woocommerce/pointsoncart.php:200
-msgid "Points on Cart Tool"
-msgstr ""
-
-#: include/ui/woocommerce/pointsoncart.php:204
-msgid "This shortcode is used to display the Points on Cart tool."
-msgstr ""
-
-#: include/ui/woocommerce/pointsoncart.php:205
-msgid "You can customize its appearance in the Widgets Tab."
-msgstr ""
-
-#: include/ui/woocommerce/pointsoncart.php:209
-msgid ""
-"(Optional) Set it to true to force a page reload when customers modify the points they "
-"want to apply on the order"
-msgstr ""
-
-#: include/ui/woocommerce/pointsoncart.php:214
-msgid "(Optional) Select how the tool is displayed. 3 possible values :"
-msgstr ""
-
-#: include/ui/woocommerce/pointsoncart.php:218
-msgid "Default value. Elements are displayed in one line"
-msgstr ""
-
-#: include/ui/woocommerce/pointsoncart.php:226
-msgid ""
-"If you present this tool next to the cart totals block, use this option to display the "
-"tool vertically with some spacing"
-msgstr ""
-
-#: include/ui/woocommerce/pointsoncart.php:233
-msgid ""
-"(Optional, default is false) Set it to true to show this widget only if the current "
-"customer has points to spend."
-msgstr ""
-
-#: include/ui/woocommerce/pointsoncart.php:268
-msgid "Maximum Point Amount on Cart"
-msgstr ""
-
-#: include/ui/woocommerce/pointsoncart.php:272
-msgid ""
-"This shortcode will show the maximum quantity of Point that could be used on this cart."
-msgstr ""
-
-#: include/ui/woocommerce/pointsoncart.php:276
-msgid ""
-"(Optional) If set, the amount will be a simple text. Otherwise, it will be presented "
-"inside a stylable element"
-msgstr ""
-
-#: include/ui/woocommerce/pointsoncart.php:290
-msgid ""
-"(Optional, comma separated) Select the points and rewards systems you want to show. If "
-"left empty, the first available system will be displayed"
-msgstr ""
-
-#: include/ui/woocommerce/pointsoncart.php:420
-msgid "Demo. System"
-msgstr ""
-
-#: include/ui/woocommerce/pointsoncart.php:683
-#, php-format
-msgid "Your %s :"
-msgstr ""
-
-#: include/ui/woocommerce/pointsoncart.php:684
-msgctxt "Part of Points to use as reward"
-msgid "Used Amount :"
-msgstr ""
-
-#: include/ui/woocommerce/pointsoncart.php:686
-msgid "Use Max Amount"
-msgstr ""
-
-#: include/ui/woocommerce/pointsoncart.php:773
-#, php-format
-msgid "Every %1$s you use is worth %2$s"
-msgstr ""
-
-#: include/ui/woocommerce/pointsoncart.php:784
-#, php-format
-msgid "You can use a minimum of %s on a single cart."
-msgstr ""
-
-#: include/ui/woocommerce/pointsoncart.php:794
-#, php-format
-msgid "You can use a maximum of %s on a single cart."
-msgstr ""
-
-#: include/ui/woocommerce/pointsoncart.php:804
-#, php-format
-msgid "You can only use your %1$s to reduce the cart total by %2$s%%"
-msgstr ""
-
-#: include/ui/woocommerce/pointsoncart.php:815
-#, php-format
-msgid "You can only use your %1$s to reduce the cart total to %2$s"
-msgstr ""
-
-#: include/ui/woocommerce/pointsoncart.php:826
-#, php-format
-msgid "The cart subtotal needs to be over %1$s if you want to use %2$s"
-msgstr ""
-
-#: include/unlockables/coupon.php:24
-msgid ""
-"The customer will receive a WooCommerce Coupon, either for a fix discount or a "
-"percentage one."
-msgstr ""
-
-#: include/unlockables/coupon.php:25
-msgid "The generated coupon can be used like any other WooCommerce coupon."
-msgstr ""
-
-#: include/unlockables/coupon.php:45
-msgid "Coupon options"
-msgstr ""
-
-#: include/unlockables/coupon.php:48
-msgctxt "Coupon Unlockable"
-msgid "Discount type"
-msgstr ""
-
-#: include/unlockables/coupon.php:52
-msgid "Fixed cart discount"
-msgstr ""
-
-#: include/unlockables/coupon.php:52
-msgid "Percentage discount"
-msgstr ""
-
-#: include/unlockables/coupon.php:60
-msgctxt "Coupon Unlockable"
-msgid "Coupon amount"
-msgstr ""
-
-#: include/unlockables/coupon.php:67
-msgctxt "Coupon Unlockable"
-msgid "Validity period"
-msgstr ""
-
-#: include/unlockables/coupon.php:75
-msgctxt "Coupon category"
-msgid "Exclusive categories"
-msgstr ""
-
-#: include/unlockables/coupon.php:109
-msgid "Validity period"
-msgstr ""
-
-#: include/unlockables/coupon.php:110
-msgid "Coupon amount"
-msgstr ""
-
-#: include/unlockables/coupon.php:111
-msgid "Discount in percent or fixed price"
-msgstr ""
-
-#: include/unlockables/coupon.php:188
-msgctxt "getDisplayType"
-msgid "Fixed/Percentage discount"
-msgstr ""
-
-#: include/unlockables/coupon.php:213
-#, php-format
-msgid "%s discount on an order"
-msgstr ""
-
-#: include/unlockables/coupon.php:221
-#, php-format
-msgid "valid up to %s"
-msgstr ""
-
-#: include/unlockables/coupon.php:226
-#, php-format
-msgid "valid for %1$d %2$s"
-msgstr ""
-
-#: include/unlockables/coupon.php:253
-msgid " (excl. tax)"
-msgstr ""
-
-#: include/unlockables/coupon.php:255
-msgid " (incl. tax)"
-msgstr ""
-
-#: include/unlockables/coupon.php:299
-msgctxt "Cannot be bought cause no discount"
-msgid "No discount"
-msgstr ""
-
-#: include/unlockables/coupon.php:329
-msgid "TESTCODE"
-msgstr ""
-
-#: include/unlockables/coupon.php:347
-#, php-format
-msgid "Coupon code : %s"
-msgstr ""
-
-#: include/unlockables/coupon.php:465
-msgid "Customer Email"
-msgstr ""
-
-#: include/unlockables/coupon.php:496
-msgid "No coupon"
-msgstr ""
-
-#: include/unlockables/coupon.php:503
-msgid "See coupons"
-msgstr ""
-
-#: include/unlockables/coupon.php:518
-msgctxt "unlockable category"
-msgid "Referred"
-msgstr ""
-
-#: include/updater.php:334 include/wizard.php:138 include/wizards/standard.php:27
-#: include/wizards/standard.php:56 include/wizards/standard.php:292
-#: include/wizards/standard.php:422
-msgid "Standard System"
-msgstr ""
-
-#: include/updater.php:392
-msgid ""
-"Your settings have been migrated during MyRewards update.\n"
-"We tried our best to conserve the same behavior as before but we advise you to check "
-"them anyway."
-msgstr ""
-
-#: include/wizard.php:28
-msgid "Loyalty System Setup"
-msgstr ""
-
-#: include/wizard.php:92
-msgid "Choose a Wizard"
-msgstr ""
-
-#: include/wizard.php:96
-msgid "Settings…"
-msgstr ""
-
-#: include/wizard.php:139
-msgid ""
-"The standard system is the most common loyalty system available. Users earn points by "
-"performing various actions. When they have enough points, they can unlock rewards such "
-"as discount coupons."
-msgstr ""
-
-#: include/wizard.php:146
-msgid "Leveling System"
-msgstr ""
-
-#: include/wizard.php:147
-msgid ""
-"Leveling systems works differently than standard systems. Users earn points by "
-"performing various actions. But they don't spend their points. Instead, they reach "
-"different levels and unlock all rewards set at a level when they have enough points."
-msgstr ""
-
-#: include/wizard.php:155
-msgid "Special Events"
-msgstr ""
-
-#: include/wizard.php:156
-msgid ""
-"Use the special events wizard to create temporary loyalty programs for various "
-"occasions. This wizard proposes scenarios for the following events :"
-msgstr ""
-
-#: include/wizard.php:158
-msgid "Black Friday"
-msgstr ""
-
-#: include/wizard.php:159
-msgid "Christmas"
-msgstr ""
-
-#: include/wizard.php:160
-msgid "Easter"
-msgstr ""
-
-#: include/wizard.php:168
-msgid "Double Points"
-msgstr ""
-
-#: include/wizard.php:169
-msgid ""
-"Create a special event and allow customers to earn twice the points for a limited period "
-"of time. You can also choose to allow users with a special role to earn twice the "
-"points. Or both."
-msgstr ""
-
-#: include/wizard.php:178
-msgid ""
-"Add a points and rewards system that rewards customers for referring new people on your "
-"website. Referees also receive a reward to encourage them to subscribe and buy on your "
-"website."
-msgstr ""
-
-#: include/wizard.php:186
-msgid "Customer Birthday or Registration Anniversary"
-msgstr ""
-
-#: include/wizard.php:187
-msgid ""
-"Celebrate your customers birthday or registration anniversary by sending them a discount "
-"coupon on that occasion. Really easy to set up and very appreciated by customers."
-msgstr ""
-
-#: include/wizards/standard.php:29 include/wizards/standard.php:299
-msgid "Methods to earn points"
-msgstr ""
-
-#: include/wizards/standard.php:31 include/wizards/standard.php:339 woorewards.php:449
-msgid "Reward"
-msgstr ""
-
-#: include/wizards/standard.php:33
-msgid "Summary"
-msgstr ""
-
-#: include/wizards/standard.php:45
-msgid ""
-"Welcome to this Wizard. This tool will help you configure your first loyalty system in "
-"less than 5 minutes."
-msgstr ""
-
-#: include/wizards/standard.php:46
-msgid "This wizard is limited for MyRewards Standard."
-msgstr ""
-
-#: include/wizards/standard.php:47
-msgid ""
-"If you want to have access to all methods and rewards, please consider trying MyRewards "
-"Pro."
-msgstr ""
-
-#: include/wizards/standard.php:53
-msgid "Loyalty system name"
-msgstr ""
-
-#: include/wizards/standard.php:57
-msgid "Name your loyalty system. If you leave it empty, it will be named automatically"
-msgstr ""
-
-#: include/wizards/standard.php:67
-msgid "Your customers will earn points every time they perform the actions defined here."
-msgstr ""
-
-#: include/wizards/standard.php:68
-msgid ""
-"Set points for all the methods you want and ignore the ones you don't want. You can "
-"change all these settings later."
-msgstr ""
-
-#: include/wizards/standard.php:69
-msgid "Some categories are not accessible in the free version of MyRewards."
-msgstr ""
-
-#: include/wizards/standard.php:75
-#, php-format
-msgid "Points for each %s spent"
-msgstr ""
-
-#: include/wizards/standard.php:79 include/wizards/standard.php:88
-#: include/wizards/standard.php:97 include/wizards/standard.php:105
-#: include/wizards/standard.php:114 include/wizards/standard.php:123
-msgid "Number | Empty to ignore"
-msgstr ""
-
-#: include/wizards/standard.php:84
-msgid "Points on order placed"
-msgstr ""
-
-#: include/wizards/standard.php:93
-msgid "Extra points on first order"
-msgstr ""
-
-#: include/wizards/standard.php:102
-msgid "Points on product review"
-msgstr ""
-
-#: include/wizards/standard.php:110
-#, php-format
-msgid "Points for each %s spent by Referee"
-msgstr ""
-
-#: include/wizards/standard.php:119
-msgid "Points on Referee orders"
-msgstr ""
-
-#: include/wizards/standard.php:133
-msgid ""
-"Select the reward for your customers. The rewards types are limited in the standard "
-"version. You can change these settings later."
-msgstr ""
-
-#: include/wizards/standard.php:139
-msgid "Select a reward"
-msgstr ""
-
-#: include/wizards/standard.php:146
-#, php-format
-msgctxt "Coupon Unlockable"
-msgid "Coupon (%s)"
-msgstr ""
-
-#: include/wizards/standard.php:147 include/wizards/standard.php:203
-msgid "Discount (%)"
-msgstr ""
-
-#: include/wizards/standard.php:148
-msgid "Free Product"
-msgstr ""
-
-#: include/wizards/standard.php:149
-msgid "Free Shipping"
-msgstr ""
-
-#: include/wizards/standard.php:150
-msgid "Variable Discount"
-msgstr ""
-
-#: include/wizards/standard.php:151
-msgid "Badge"
-msgstr ""
-
-#: include/wizards/standard.php:152
-msgid "User Role"
-msgstr ""
-
-#: include/wizards/standard.php:153
-msgid "VIP Membership"
-msgstr ""
-
-#: include/wizards/standard.php:165
-#, php-format
-msgctxt "Points on Cart Reward"
-msgid "Point value in %s"
-msgstr ""
-
-#: include/wizards/standard.php:169
-msgid ""
-"Set the monetary value of a point. Each point used on a cart will discount the total by "
-"that value."
-msgstr ""
-
-#: include/wizards/standard.php:179
-msgid "Points Needed"
-msgstr ""
-
-#: include/wizards/standard.php:189
-#, php-format
-msgctxt "Coupon Unlockable"
-msgid "Coupon Amount (%s)"
-msgstr ""
-
-#: include/wizards/standard.php:193
-msgid ""
-"Every time customers have enough points, those points will be used to generate a coupon "
-"of that amount."
-msgstr ""
-
-#: include/wizards/standard.php:207
-msgid ""
-"Every time customers have enough points, those points will be used to generate a "
-"discount coupon with that percentage."
-msgstr ""
-
-#: include/wizards/standard.php:217
-msgid ""
-"You're almost done. Check your settings below and submit if you're satisfied with the "
-"settings."
-msgstr ""
-
-#: include/wizards/standard.php:223
-msgid "Settings Summary"
-msgstr ""
-
-#: include/wizards/standard.php:227 include/wizards/standard.php:257
-msgid ""
-"Do you want to start your loyalty system at the end of this wizard ? If you select No, "
-"you'll have to start it manually later."
-msgstr ""
-
-#: include/wizards/standard.php:232
-msgid "Enable rewards emails ?"
-msgstr ""
-
-#: include/wizards/standard.php:238 include/wizards/standard.php:253
-msgid "Yes"
-msgstr ""
-
-#: include/wizards/standard.php:239 include/wizards/standard.php:254
-msgid "No"
-msgstr ""
-
-#: include/wizards/standard.php:242
-msgid ""
-"By setting this option to Yes, customers will receive an email every time they receive a "
-"new coupon reward."
-msgstr ""
-
-#: include/wizards/standard.php:247
-msgid "Start the program ?"
-msgstr ""
-
-#: include/wizards/standard.php:293
-msgid "Loyalty System Name"
-msgstr ""
-
-#: include/wizards/standard.php:302
-#, php-format
-msgid " %1$s points earned for each %2$s spent"
-msgstr ""
-
-#: include/wizards/standard.php:303
-msgid "Spend Money"
-msgstr ""
-
-#: include/wizards/standard.php:308
-#, php-format
-msgid " %s points for each placed order"
-msgstr ""
-
-#: include/wizards/standard.php:309
-msgid "Place an order"
-msgstr ""
-
-#: include/wizards/standard.php:314
-#, php-format
-msgid " %s extra points for the first order"
-msgstr ""
-
-#: include/wizards/standard.php:315
-msgid "Place a first order"
-msgstr ""
-
-#: include/wizards/standard.php:320
-#, php-format
-msgid " %s points for a product review"
-msgstr ""
-
-#: include/wizards/standard.php:321
-msgid "Product Review"
-msgstr ""
-
-#: include/wizards/standard.php:326
-#, php-format
-msgid " %1$s points earned for each %2$s spent by a Referee"
-msgstr ""
-
-#: include/wizards/standard.php:327
-msgid "Referee Spends Money"
-msgstr ""
-
-#: include/wizards/standard.php:332
-#, php-format
-msgid " %s points for each time a Referee places order"
-msgstr ""
-
-#: include/wizards/standard.php:333
-msgid "Referee places an order"
-msgstr ""
-
-#: include/wizards/standard.php:342
-#, php-format
-msgid " %1$s percent discount for %2$s points"
-msgstr ""
-
-#: include/wizards/standard.php:343
-msgid "Percentage Discount"
-msgstr ""
-
-#: include/wizards/standard.php:348
-#, php-format
-msgid " %1$s%2$s discount for %3$s points"
-msgstr ""
-
-#: include/wizards/standard.php:349
-msgid "Fixed Discount"
-msgstr ""
-
-#: include/wizards/standard.php:354
-#, php-format
-msgid " %1$s%2$s discount for each point"
-msgstr ""
-
-#: include/wizards/standard.php:369
-#, php-format
-msgid "Points for each %s spent expects numeric value greater than zero or leave blank."
-msgstr ""
-
-#: include/wizards/standard.php:372
-msgid "Points on order placed expects numeric value greater than zero or leave blank."
-msgstr ""
-
-#: include/wizards/standard.php:375
-msgid "Extra points on first order expects numeric value greater than zero or leave blank."
-msgstr ""
-
-#: include/wizards/standard.php:377
-msgid "Points for product review expects numeric value greater than zero or leave blank."
-msgstr ""
-
-#: include/wizards/standard.php:380
-#, php-format
-msgid ""
-"Points for each %s spent by Referee expects numeric value greater than zero or leave "
-"blank."
-msgstr ""
-
-#: include/wizards/standard.php:382
-msgid ""
-"Points on order placed by Referee expects numeric value greater than zero or leave blank."
-msgstr ""
-
-#: include/wizards/standard.php:390
-msgid "Points Needed expects numeric value greater than zero."
-msgstr ""
-
-#: include/wizards/standard.php:395
-msgid "Please, set a reward percentage greater than 0% up to 100%."
-msgstr ""
-
-#: include/wizards/standard.php:400
-msgid "Please, set a positive reward amount."
-msgstr ""
-
-#: include/wizards/standard.php:405
-msgid "Please, set a positive point value."
-msgstr ""
-
-#: include/wizards/standard.php:408
-msgid "Please, select a reward type."
-msgstr ""
-
-#: woorewards.php:138
-msgid "Help"
-msgstr ""
-
-#. Plugin URI of the plugin/theme
-#: woorewards.php:146
-msgid "https://plugins.longwatchstudio.com/product/woorewards/"
-msgstr ""
-
-#: woorewards.php:233
-msgid "Point"
-msgstr ""
-
-#: woorewards.php:298
-msgid "MyRewards Thumbnail"
-msgstr ""
-
-#: woorewards.php:299
-msgid "MyRewards Thumbnail Small"
-msgstr ""
-
-#: woorewards.php:360
-msgid "WooRewards Blocks"
-msgstr ""
-
-#: woorewards.php:430
-msgid "Loyalty Systems"
-msgstr ""
-
-#: woorewards.php:439
-msgid "Earning Points Methods"
-msgstr ""
-
-#: woorewards.php:440
-msgid "Earning Points Method"
-msgstr ""
-
-#: woorewards.php:512
-msgid ""
-"We detect a MyRewards licence downgrade: Click here to restore missing configuration."
-msgstr ""
-
-#: woorewards.php:513
-msgid "Restore"
-msgstr ""
-
-#: woorewards.php:593
-msgid "Your MyRewards Premium trial period is about to expire"
-msgstr ""
-
-#: woorewards.php:594 woorewards.php:613
-#, php-format
-msgid "Thank you for trying MyRewards Premium. The trial period will end on <b>%s</b>"
-msgstr ""
-
-#: woorewards.php:595
-#, php-format
-msgid "If you want to keep using all Pro Features, please purchase a %s License"
-msgstr ""
-
-#: woorewards.php:596 woorewards.php:614
-msgid "Premium Version features include :"
-msgstr ""
-
-#: woorewards.php:598 woorewards.php:616
-msgid "Free products rewards"
-msgstr ""
-
-#: woorewards.php:599 woorewards.php:617
-msgid "WooCommerce integration tools"
-msgstr ""
-
-#: woorewards.php:600 woorewards.php:618
-msgid "Multiple points and rewards systems"
-msgstr ""
-
-#: woorewards.php:601 woorewards.php:619
-msgid "Lots of widgets and shortcodes"
-msgstr ""
-
-#: woorewards.php:602 woorewards.php:620
-msgid "And a lot more ..."
-msgstr ""
-
-#: woorewards.php:604
-msgid ""
-"Purchase WooRewads Premium today to keep the most powerful and customizable loyalty "
-"program"
-msgstr ""
-
-#: woorewards.php:612
-msgid "Welcome to your MyRewards Premium trial"
-msgstr ""
-
-#: woorewards.php:622
-msgid ""
-"Try all these premium features and create the perfect loyalty program for your website"
-msgstr ""
-
-#: woorewards.php:623
-msgid "At the end of your trial, consider purchasing a MyRewards License"
-msgstr ""
-
-#. Description of the plugin/theme
-msgid ""
-"Improve your customers experience with Rewards, Levels and Achievements. Use it with "
-"WooCommerce to set up a loyalty program."
-msgstr ""
-
-#. Author of the plugin/theme
-msgid "Long Watch Studio"
-msgstr ""
-
-#. Author URI of the plugin/theme
-msgid "https://longwatchstudio.com"
-msgstr ""
-
-#: include/ui/admin.php:525
-msgid "Pressing Apply opens a confirmation screen with the number of selected orders and customers. No loyalty email is sent unless you tick the box there."
-msgstr ""
-
 #: include/ui/woocommerce/ordersbulk.php:91
+#: include/ui/woocommerce/ordersbulk.php:112
 msgid "Sorry, you are not allowed to access this page."
 msgstr ""
 
@@ -3657,4 +3051,812 @@ msgstr ""
 
 #: include/ui/woocommerce/ordersbulk.php:167
 msgid "Available rewards"
+msgstr ""
+
+#. translators: %1$d: orders checked, %2$d: orders processed, %3$d: points total
+#: include/ui/woocommerce/ordersbulk.php:248
+#, php-format
+msgid "<b>%1$d</b> orders verified, including <b>%2$d</b> processed for a sum of <b>%3$d</b> points."
+msgstr ""
+
+#. translators: %s: discount title
+#: include/ui/woocommerce/pointsoncart.php:91
+#, php-format
+msgctxt "Points on cart message"
+msgid "%s discount applied successfully."
+msgstr ""
+
+#. translators: %s: discount title
+#: include/ui/woocommerce/pointsoncart.php:95
+#, php-format
+msgctxt "Points on cart message"
+msgid "%s discount removed successfully."
+msgstr ""
+
+#. translators: %s: discount title
+#: include/ui/woocommerce/pointsoncart.php:117
+#, php-format
+msgctxt "Points on cart error"
+msgid "Sorry, %s discount cannot be applied."
+msgstr ""
+
+#. translators: %s: discount title
+#: include/ui/woocommerce/pointsoncart.php:121
+#, php-format
+msgctxt "Points on cart error"
+msgid "Sorry, %s discount is no longer available."
+msgstr ""
+
+#. translators: %s: discount title
+#: include/ui/woocommerce/pointsoncart.php:125
+#, php-format
+msgctxt "Points on cart error"
+msgid "Sorry, %s discount has been removed from your order because the requirements are no longer met."
+msgstr ""
+
+#. translators: %s: discount title
+#: include/ui/woocommerce/pointsoncart.php:129
+#, php-format
+msgctxt "Points on cart error"
+msgid "Sorry, %s discount cannot be used in conjunction with other coupons."
+msgstr ""
+
+#. translators: %s: discount title
+#: include/ui/woocommerce/pointsoncart.php:134
+#, php-format
+msgctxt "Points on cart error"
+msgid "Sorry, %s discount is not applicable to selected products."
+msgstr ""
+
+#: include/ui/woocommerce/pointsoncart.php:211
+msgid "Points on Cart Tool"
+msgstr ""
+
+#: include/ui/woocommerce/pointsoncart.php:215
+msgid "This shortcode is used to display the Points on Cart tool."
+msgstr ""
+
+#: include/ui/woocommerce/pointsoncart.php:216
+msgid "You can customize its appearance in the Widgets Tab."
+msgstr ""
+
+#: include/ui/woocommerce/pointsoncart.php:220
+msgid "(Optional) Set it to true to force a page reload when customers modify the points they want to apply on the order"
+msgstr ""
+
+#: include/ui/woocommerce/pointsoncart.php:225
+msgid "(Optional) Select how the tool is displayed. 3 possible values :"
+msgstr ""
+
+#: include/ui/woocommerce/pointsoncart.php:229
+msgid "Default value. Elements are displayed in one line"
+msgstr ""
+
+#: include/ui/woocommerce/pointsoncart.php:237
+msgid "If you present this tool next to the cart totals block, use this option to display the tool vertically with some spacing"
+msgstr ""
+
+#: include/ui/woocommerce/pointsoncart.php:244
+msgid "(Optional, default is false) Set it to true to show this widget only if the current customer has points to spend."
+msgstr ""
+
+#: include/ui/woocommerce/pointsoncart.php:251
+msgid "WooCommerce is required but cannot be found on the website!"
+msgstr ""
+
+#: include/ui/woocommerce/pointsoncart.php:282
+msgid "Maximum Point Amount on Cart"
+msgstr ""
+
+#: include/ui/woocommerce/pointsoncart.php:286
+msgid "This shortcode will show the maximum quantity of Point that could be used on this cart."
+msgstr ""
+
+#: include/ui/woocommerce/pointsoncart.php:290
+msgid "(Optional) If set, the amount will be a simple text. Otherwise, it will be presented inside a stylable element"
+msgstr ""
+
+#: include/ui/woocommerce/pointsoncart.php:304
+msgid "(Optional, comma separated) Select the points and rewards systems you want to show. If left empty, the first available system will be displayed"
+msgstr ""
+
+#: include/ui/woocommerce/pointsoncart.php:434
+msgid "Demo. System"
+msgstr ""
+
+#. translators: %s: points symbol
+#: include/ui/woocommerce/pointsoncart.php:741
+#, php-format
+msgid "Your %s :"
+msgstr ""
+
+#: include/ui/woocommerce/pointsoncart.php:742
+msgctxt "Part of Points to use as reward"
+msgid "Used Amount :"
+msgstr ""
+
+#: include/ui/woocommerce/pointsoncart.php:744
+msgid "Use Max Amount"
+msgstr ""
+
+#. translators: %1$s: points amount, %2$s: currency price
+#: include/ui/woocommerce/pointsoncart.php:851
+#, php-format
+msgid "Every %1$s you use is worth %2$s"
+msgstr ""
+
+#. translators: %s: minimum points amount
+#: include/ui/woocommerce/pointsoncart.php:864
+#, php-format
+msgid "You can use a minimum of %s on a single cart."
+msgstr ""
+
+#. translators: %s: maximum points amount
+#: include/ui/woocommerce/pointsoncart.php:875
+#, php-format
+msgid "You can use a maximum of %s on a single cart."
+msgstr ""
+
+#. translators: %1$s: points symbol, %2$s: maximum percentage
+#: include/ui/woocommerce/pointsoncart.php:886
+#, php-format
+msgid "You can only use your %1$s to reduce the cart total by %2$s%%"
+msgstr ""
+
+#. translators: %1$s: points symbol, %2$s: minimum cart total
+#: include/ui/woocommerce/pointsoncart.php:898
+#, php-format
+msgid "You can only use your %1$s to reduce the cart total to %2$s"
+msgstr ""
+
+#. translators: %1$s: minimum subtotal amount, %2$s: points symbol
+#: include/ui/woocommerce/pointsoncart.php:910
+#, php-format
+msgid "The cart subtotal needs to be over %1$s if you want to use %2$s"
+msgstr ""
+
+#: include/unlockables/coupon.php:24
+msgid "The customer will receive a WooCommerce Coupon, either for a fix discount or a percentage one."
+msgstr ""
+
+#: include/unlockables/coupon.php:25
+msgid "The generated coupon can be used like any other WooCommerce coupon."
+msgstr ""
+
+#: include/unlockables/coupon.php:45
+msgid "Coupon options"
+msgstr ""
+
+#: include/unlockables/coupon.php:48
+msgctxt "Coupon Unlockable"
+msgid "Discount type"
+msgstr ""
+
+#: include/unlockables/coupon.php:52
+msgid "Fixed cart discount"
+msgstr ""
+
+#: include/unlockables/coupon.php:52
+msgid "Percentage discount"
+msgstr ""
+
+#: include/unlockables/coupon.php:60
+msgctxt "Coupon Unlockable"
+msgid "Coupon amount"
+msgstr ""
+
+#: include/unlockables/coupon.php:67
+msgctxt "Coupon Unlockable"
+msgid "Validity period"
+msgstr ""
+
+#: include/unlockables/coupon.php:75
+msgctxt "Coupon category"
+msgid "Exclusive categories"
+msgstr ""
+
+#: include/unlockables/coupon.php:107
+msgid "Validity period"
+msgstr ""
+
+#: include/unlockables/coupon.php:108
+msgid "Coupon amount"
+msgstr ""
+
+#: include/unlockables/coupon.php:109
+msgid "Discount in percent or fixed price"
+msgstr ""
+
+#: include/unlockables/coupon.php:186
+msgctxt "getDisplayType"
+msgid "Fixed/Percentage discount"
+msgstr ""
+
+#. translators: %s: discount value
+#: include/unlockables/coupon.php:211
+#, php-format
+msgid "%s discount on an order"
+msgstr ""
+
+#. translators: %s: expiration date
+#: include/unlockables/coupon.php:218
+#, php-format
+msgid "valid up to %s"
+msgstr ""
+
+#. translators: %1$d: duration count, %2$s: period text (days, weeks...)
+#: include/unlockables/coupon.php:221
+#, php-format
+msgid "valid for %1$d %2$s"
+msgstr ""
+
+#: include/unlockables/coupon.php:245
+msgid " (excl. tax)"
+msgstr ""
+
+#: include/unlockables/coupon.php:247
+msgid " (incl. tax)"
+msgstr ""
+
+#: include/unlockables/coupon.php:291
+msgctxt "Cannot be bought cause no discount"
+msgid "No discount"
+msgstr ""
+
+#: include/unlockables/coupon.php:321
+msgid "TESTCODE"
+msgstr ""
+
+#. translators: %s: coupon code
+#: include/unlockables/coupon.php:340
+#, php-format
+msgid "Coupon code : %s"
+msgstr ""
+
+#: include/unlockables/coupon.php:463
+msgid "Customer Email"
+msgstr ""
+
+#: include/unlockables/coupon.php:495
+msgid "No coupon"
+msgstr ""
+
+#: include/unlockables/coupon.php:502
+msgid "See coupons"
+msgstr ""
+
+#: include/unlockables/coupon.php:517
+msgctxt "unlockable category"
+msgid "Referred"
+msgstr ""
+
+#: include/wizard.php:28
+msgid "Loyalty System Setup"
+msgstr ""
+
+#: include/wizard.php:92
+msgid "Choose a Wizard"
+msgstr ""
+
+#: include/wizard.php:96
+msgid "Settings…"
+msgstr ""
+
+#: include/wizard.php:139
+#: include/wizards/standard.php:27
+#: include/wizards/standard.php:56
+#: include/wizards/standard.php:297
+#: include/wizards/standard.php:438
+msgid "Standard System"
+msgstr ""
+
+#: include/wizard.php:140
+msgid "The standard system is the most common loyalty system available. Users earn points by performing various actions. When they have enough points, they can unlock rewards such as discount coupons."
+msgstr ""
+
+#: include/wizard.php:147
+msgid "Leveling System"
+msgstr ""
+
+#: include/wizard.php:148
+msgid "Leveling systems works differently than standard systems. Users earn points by performing various actions. But they don't spend their points. Instead, they reach different levels and unlock all rewards set at a level when they have enough points."
+msgstr ""
+
+#: include/wizard.php:156
+msgid "Special Events"
+msgstr ""
+
+#: include/wizard.php:157
+msgid "Use the special events wizard to create temporary loyalty programs for various occasions. This wizard proposes scenarios for the following events :"
+msgstr ""
+
+#: include/wizard.php:159
+msgid "Black Friday"
+msgstr ""
+
+#: include/wizard.php:160
+msgid "Christmas"
+msgstr ""
+
+#: include/wizard.php:161
+msgid "Easter"
+msgstr ""
+
+#: include/wizard.php:169
+msgid "Double Points"
+msgstr ""
+
+#: include/wizard.php:170
+msgid "Create a special event and allow customers to earn twice the points for a limited period of time. You can also choose to allow users with a special role to earn twice the points. Or both."
+msgstr ""
+
+#: include/wizard.php:179
+msgid "Add a points and rewards system that rewards customers for referring new people on your website. Referees also receive a reward to encourage them to subscribe and buy on your website."
+msgstr ""
+
+#: include/wizard.php:187
+msgid "Customer Birthday or Registration Anniversary"
+msgstr ""
+
+#: include/wizard.php:188
+msgid "Celebrate your customers birthday or registration anniversary by sending them a discount coupon on that occasion. Really easy to set up and very appreciated by customers."
+msgstr ""
+
+#: include/wizards/standard.php:29
+#: include/wizards/standard.php:304
+msgid "Methods to earn points"
+msgstr ""
+
+#: include/wizards/standard.php:31
+#: include/wizards/standard.php:350
+#: woorewards.php:460
+msgid "Reward"
+msgstr ""
+
+#: include/wizards/standard.php:33
+msgid "Summary"
+msgstr ""
+
+#: include/wizards/standard.php:45
+msgid "Welcome to this Wizard. This tool will help you configure your first loyalty system in less than 5 minutes."
+msgstr ""
+
+#: include/wizards/standard.php:46
+msgid "This wizard is limited for MyRewards Standard."
+msgstr ""
+
+#: include/wizards/standard.php:47
+msgid "If you want to have access to all methods and rewards, please consider trying MyRewards Pro."
+msgstr ""
+
+#: include/wizards/standard.php:53
+msgid "Loyalty system name"
+msgstr ""
+
+#: include/wizards/standard.php:57
+msgid "Name your loyalty system. If you leave it empty, it will be named automatically"
+msgstr ""
+
+#: include/wizards/standard.php:67
+msgid "Your customers will earn points every time they perform the actions defined here."
+msgstr ""
+
+#: include/wizards/standard.php:68
+msgid "Set points for all the methods you want and ignore the ones you don't want. You can change all these settings later."
+msgstr ""
+
+#: include/wizards/standard.php:69
+msgid "Some categories are not accessible in the free version of MyRewards."
+msgstr ""
+
+#. translators: %s: currency symbol
+#: include/wizards/standard.php:76
+#, php-format
+msgid "Points for each %s spent"
+msgstr ""
+
+#: include/wizards/standard.php:80
+#: include/wizards/standard.php:89
+#: include/wizards/standard.php:98
+#: include/wizards/standard.php:106
+#: include/wizards/standard.php:116
+#: include/wizards/standard.php:125
+msgid "Number | Empty to ignore"
+msgstr ""
+
+#: include/wizards/standard.php:85
+msgid "Points on order placed"
+msgstr ""
+
+#: include/wizards/standard.php:94
+msgid "Extra points on first order"
+msgstr ""
+
+#: include/wizards/standard.php:103
+msgid "Points on product review"
+msgstr ""
+
+#. translators: %s: currency symbol
+#: include/wizards/standard.php:112
+#, php-format
+msgid "Points for each %s spent by Referee"
+msgstr ""
+
+#: include/wizards/standard.php:121
+msgid "Points on Referee orders"
+msgstr ""
+
+#: include/wizards/standard.php:135
+msgid "Select the reward for your customers. The rewards types are limited in the standard version. You can change these settings later."
+msgstr ""
+
+#: include/wizards/standard.php:141
+msgid "Select a reward"
+msgstr ""
+
+#. translators: %s: currency symbol
+#: include/wizards/standard.php:149
+#, php-format
+msgctxt "Coupon Unlockable"
+msgid "Coupon (%s)"
+msgstr ""
+
+#: include/wizards/standard.php:150
+#: include/wizards/standard.php:208
+msgid "Discount (%)"
+msgstr ""
+
+#: include/wizards/standard.php:151
+msgid "Free Product"
+msgstr ""
+
+#: include/wizards/standard.php:152
+msgid "Free Shipping"
+msgstr ""
+
+#: include/wizards/standard.php:153
+msgid "Variable Discount"
+msgstr ""
+
+#: include/wizards/standard.php:154
+msgid "Badge"
+msgstr ""
+
+#: include/wizards/standard.php:155
+msgid "User Role"
+msgstr ""
+
+#: include/wizards/standard.php:156
+msgid "VIP Membership"
+msgstr ""
+
+#. translators: %s: currency symbol
+#: include/wizards/standard.php:169
+#, php-format
+msgctxt "Points on Cart Reward"
+msgid "Point value in %s"
+msgstr ""
+
+#: include/wizards/standard.php:173
+msgid "Set the monetary value of a point. Each point used on a cart will discount the total by that value."
+msgstr ""
+
+#: include/wizards/standard.php:183
+msgid "Points Needed"
+msgstr ""
+
+#. translators: %s: currency symbol
+#: include/wizards/standard.php:194
+#, php-format
+msgctxt "Coupon Unlockable"
+msgid "Coupon Amount (%s)"
+msgstr ""
+
+#: include/wizards/standard.php:198
+msgid "Every time customers have enough points, those points will be used to generate a coupon of that amount."
+msgstr ""
+
+#: include/wizards/standard.php:212
+msgid "Every time customers have enough points, those points will be used to generate a discount coupon with that percentage."
+msgstr ""
+
+#: include/wizards/standard.php:222
+msgid "You're almost done. Check your settings below and submit if you're satisfied with the settings."
+msgstr ""
+
+#: include/wizards/standard.php:228
+msgid "Settings Summary"
+msgstr ""
+
+#: include/wizards/standard.php:232
+#: include/wizards/standard.php:262
+msgid "Do you want to start your loyalty system at the end of this wizard ? If you select No, you'll have to start it manually later."
+msgstr ""
+
+#: include/wizards/standard.php:237
+msgid "Enable rewards emails ?"
+msgstr ""
+
+#: include/wizards/standard.php:243
+#: include/wizards/standard.php:258
+msgid "Yes"
+msgstr ""
+
+#: include/wizards/standard.php:244
+#: include/wizards/standard.php:259
+msgid "No"
+msgstr ""
+
+#: include/wizards/standard.php:247
+msgid "By setting this option to Yes, customers will receive an email every time they receive a new coupon reward."
+msgstr ""
+
+#: include/wizards/standard.php:252
+msgid "Start the program ?"
+msgstr ""
+
+#: include/wizards/standard.php:298
+msgid "Loyalty System Name"
+msgstr ""
+
+#. translators: %1$s: number of points, %2$s: currency symbol
+#: include/wizards/standard.php:308
+#, php-format
+msgid " %1$s points earned for each %2$s spent"
+msgstr ""
+
+#: include/wizards/standard.php:309
+msgid "Spend Money"
+msgstr ""
+
+#. translators: %s: number of points
+#: include/wizards/standard.php:315
+#, php-format
+msgid " %s points for each placed order"
+msgstr ""
+
+#: include/wizards/standard.php:316
+msgid "Place an order"
+msgstr ""
+
+#. translators: %s: number of points
+#: include/wizards/standard.php:322
+#, php-format
+msgid " %s extra points for the first order"
+msgstr ""
+
+#: include/wizards/standard.php:323
+msgid "Place a first order"
+msgstr ""
+
+#. translators: %s: number of points
+#: include/wizards/standard.php:329
+#, php-format
+msgid " %s points for a product review"
+msgstr ""
+
+#: include/wizards/standard.php:330
+msgid "Product Review"
+msgstr ""
+
+#. translators: %1$s: number of points, %2$s: currency symbol
+#: include/wizards/standard.php:336
+#, php-format
+msgid " %1$s points earned for each %2$s spent by a Referee"
+msgstr ""
+
+#: include/wizards/standard.php:337
+msgid "Referee Spends Money"
+msgstr ""
+
+#. translators: %s: number of points
+#: include/wizards/standard.php:343
+#, php-format
+msgid " %s points for each time a Referee places order"
+msgstr ""
+
+#: include/wizards/standard.php:344
+msgid "Referee places an order"
+msgstr ""
+
+#. translators: %1$s: discount percentage, %2$s: points required
+#: include/wizards/standard.php:354
+#, php-format
+msgid " %1$s percent discount for %2$s points"
+msgstr ""
+
+#: include/wizards/standard.php:355
+msgid "Percentage Discount"
+msgstr ""
+
+#. translators: %1$s: discount amount, %2$s: currency symbol, %3$s: points required
+#: include/wizards/standard.php:361
+#, php-format
+msgid " %1$s%2$s discount for %3$s points"
+msgstr ""
+
+#: include/wizards/standard.php:362
+msgid "Fixed Discount"
+msgstr ""
+
+#. translators: %1$s: discount value, %2$s: currency symbol
+#: include/wizards/standard.php:368
+#, php-format
+msgid " %1$s%2$s discount for each point"
+msgstr ""
+
+#. translators: %s: currency symbol
+#: include/wizards/standard.php:384
+#, php-format
+msgid "Points for each %s spent expects numeric value greater than zero or leave blank."
+msgstr ""
+
+#: include/wizards/standard.php:387
+msgid "Points on order placed expects numeric value greater than zero or leave blank."
+msgstr ""
+
+#: include/wizards/standard.php:390
+msgid "Extra points on first order expects numeric value greater than zero or leave blank."
+msgstr ""
+
+#: include/wizards/standard.php:392
+msgid "Points for product review expects numeric value greater than zero or leave blank."
+msgstr ""
+
+#. translators: %s: currency symbol
+#: include/wizards/standard.php:396
+#, php-format
+msgid "Points for each %s spent by Referee expects numeric value greater than zero or leave blank."
+msgstr ""
+
+#: include/wizards/standard.php:398
+msgid "Points on order placed by Referee expects numeric value greater than zero or leave blank."
+msgstr ""
+
+#: include/wizards/standard.php:406
+msgid "Points Needed expects numeric value greater than zero."
+msgstr ""
+
+#: include/wizards/standard.php:411
+msgid "Please, set a reward percentage greater than 0% up to 100%."
+msgstr ""
+
+#: include/wizards/standard.php:416
+msgid "Please, set a positive reward amount."
+msgstr ""
+
+#: include/wizards/standard.php:421
+msgid "Please, set a positive point value."
+msgstr ""
+
+#: include/wizards/standard.php:424
+msgid "Please, select a reward type."
+msgstr ""
+
+#: woorewards.php:137
+msgid "Help"
+msgstr ""
+
+#: woorewards.php:232
+msgid "Point"
+msgstr ""
+
+#: woorewards.php:297
+msgid "MyRewards Thumbnail"
+msgstr ""
+
+#: woorewards.php:298
+msgid "MyRewards Thumbnail Small"
+msgstr ""
+
+#: woorewards.php:359
+msgid "WooRewards Blocks"
+msgstr ""
+
+#: woorewards.php:441
+msgid "Loyalty Systems"
+msgstr ""
+
+#: woorewards.php:450
+msgid "Earning Points Methods"
+msgstr ""
+
+#: woorewards.php:451
+msgid "Earning Points Method"
+msgstr ""
+
+#: woorewards.php:527
+msgid "We detect a MyRewards licence downgrade: Click here to restore missing configuration."
+msgstr ""
+
+#: woorewards.php:528
+msgid "Restore"
+msgstr ""
+
+#: woorewards.php:603
+msgid "Your MyRewards Premium trial period is about to expire"
+msgstr ""
+
+#. translators: %s: trial end date
+#: woorewards.php:605
+#: woorewards.php:626
+#, php-format
+msgid "Thank you for trying MyRewards Premium. The trial period will end on <b>%s</b>"
+msgstr ""
+
+#. translators: %s: purchase link
+#: woorewards.php:607
+#, php-format
+msgid "If you want to keep using all Pro Features, please purchase a %s License"
+msgstr ""
+
+#: woorewards.php:608
+#: woorewards.php:627
+msgid "Premium Version features include :"
+msgstr ""
+
+#: woorewards.php:610
+#: woorewards.php:629
+msgid "Free products rewards"
+msgstr ""
+
+#: woorewards.php:611
+#: woorewards.php:630
+msgid "WooCommerce integration tools"
+msgstr ""
+
+#: woorewards.php:612
+#: woorewards.php:631
+msgid "Multiple points and rewards systems"
+msgstr ""
+
+#: woorewards.php:613
+#: woorewards.php:632
+msgid "Lots of widgets and shortcodes"
+msgstr ""
+
+#: woorewards.php:614
+#: woorewards.php:633
+msgid "And a lot more ..."
+msgstr ""
+
+#: woorewards.php:616
+msgid "Purchase WooRewads Premium today to keep the most powerful and customizable loyalty program"
+msgstr ""
+
+#: woorewards.php:624
+msgid "Welcome to your MyRewards Premium trial"
+msgstr ""
+
+#: woorewards.php:635
+msgid "Try all these premium features and create the perfect loyalty program for your website"
+msgstr ""
+
+#: woorewards.php:636
+msgid "At the end of your trial, consider purchasing a MyRewards License"
+msgstr ""
+
+#: build/index.js:1
+#: build/pointsoncart.js:1
+msgid "Use your points"
+msgstr ""
+
+#: build/index.js:1
+#: build/pointsoncart.js:1
+msgid "balance"
+msgstr ""
+
+#. translators: %s: coupon code
+#: build/index.js:2
+#, js-format
+msgid "Coupon code \"%s\" has been applied to your cart."
+msgstr ""
+
+#: build/index.js:2
+msgid "The coupon could not be applied."
+msgstr ""
+
+#: block.json
+msgctxt "block title"
+msgid "My Rewards Blocks"
 msgstr ""

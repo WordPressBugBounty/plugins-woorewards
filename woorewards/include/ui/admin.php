@@ -833,9 +833,7 @@ class Admin
 					'gizmo'   => true,
 					'content' => \LWS\Adminpanel\Tools\Conveniences::array2html(array(
 						'tag' => 'b style="color:#0a41c6;"',
-						__("Fields below are for legacy [woocommerce_cart] shortcode.", 'woorewards-lite'),
-						__("It seems your Cart page is setup with Woocommerce blocks.", 'woorewards-lite'),
-						__("Please edit the WooCommerce Cart page and insert our shortcodes directly in it.", 'woorewards-lite'),
+						__("Your Cart page uses WooCommerce blocks: this content shows under the cart totals. Shortcodes that need the page itself may show nothing there.", 'woorewards-lite'),
 					)),
 				)
 			);
@@ -849,9 +847,7 @@ class Admin
 					'gizmo'   => true,
 					'content' => \LWS\Adminpanel\Tools\Conveniences::array2html(array(
 						'tag' => 'b style="color:#0a41c6;"',
-						__("Fields below are for legacy [woocommerce_checkout] shortcode.", 'woorewards-lite'),
-						__("It seems your Checkout page is setup with Woocommerce blocks.", 'woorewards-lite'),
-						__("Please edit the WooCommerce Checkout page and insert our shortcodes directly in it.", 'woorewards-lite'),
+						__("Your Checkout page uses WooCommerce blocks: this content shows under the order summary. Shortcodes that need the page itself may show nothing there.", 'woorewards-lite'),
 					)),
 				)
 			);
@@ -868,18 +864,19 @@ class Admin
 				)
 			);
 
-			if ($isCartUseBlocs && false !== \strpos($field['id'], '_cart_')) {
-				$field['type'] = 'textarea';
-				$field['extra']['disabled'] = true;
-				$field['extra']['rows'] = 2;
-			}
-			if ($isCheckoutUseBlocs && false !== \strpos($field['id'], '_checkout_')) {
-				$field['type'] = 'textarea';
-				$field['extra']['disabled'] = true;
-				$field['extra']['rows'] = 2;
-			}
-
 			$tab['groups'][$settings['page']]['fields'][$hook] = $field;
+		}
+
+		if (\defined('LWS_WOOREWARDS_ACTIVATED') && LWS_WOOREWARDS_ACTIVATED) {
+			$tab['groups']['checkout']['fields']['blocks_points_preview'] = array(
+				'id'    => 'lws_woorewards_blocks_points_preview',
+				'title' => __("Show the points this order earns in block cart and checkout", 'woorewards-lite'),
+				'type'  => 'box',
+				'extra' => array(
+					'layout'  => 'toggle',
+					'default' => 'on',
+				)
+			);
 		}
 
 		return $tab;
