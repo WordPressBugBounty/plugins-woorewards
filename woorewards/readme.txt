@@ -4,7 +4,7 @@ Tags: points and rewards, loyalty program, woocommerce loyalty, reward points, r
 Requires at least: 5.3
 Tested up to: 7.2
 Requires PHP: 7.3.0
-Stable tag: 5.7.12
+Stable tag: 5.7.13
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -135,6 +135,15 @@ With the premium version: by inactivity, periodical or transactional.
 
 On the wordpress.org support forum of the plugin, and in the [documentation](https://plugins.longwatchstudio.com/kbtopic/wr/).
 
+= Can I customize WooRewards translations =
+
+Yes. WooRewards includes several languages, but you can adapt them to your needs or add new languages.
+
+For static sentences, WooRewards uses the translation system built into WordPress. Translation files can be easily edited using tools such as LocoTranslate.
+
+Custom sentences can be translated using any plugin compatible with the WPML interface, such as Polylang or, of course, WPML itself.
+See the (compatibility report)[https://wpml.org/plugin/woorewards/] by WPML.
+
 == Screenshots ==
 
 1. Points and Rewards System
@@ -144,6 +153,15 @@ On the wordpress.org support forum of the plugin, and in the [documentation](htt
 5. Styling options
 
 == Changelog ==
+
+= 5.7.13 =
+* Fix - A reward's custom description remained in the default WPML language in the coupon
+* Improvement - If user did not select a WPML preferred language, try to git from his last order
+* MyRewards Pro :
+    * Fix - Several missing WPML translations
+    * Improvement - Customers list : each customer shows how many points expire next and when
+    * Fix - The points expiry dates shown to customers now match the day the points actually expire
+    * Fix - A points balance could become negative when transactional expiry followed an inactivity reset
 
 = 5.7.12 - 2026-12-07 =
 * Improvement - Block cart and checkout : the content set for the cart and checkout pages now shows under the order totals
@@ -576,6 +594,9 @@ On the wordpress.org support forum of the plugin, and in the [documentation](htt
 	* Dev - Referrals event type name changed
 
 == Upgrade Notice ==
+
+= 5.7.13 =
+MyRewards Pro shows the real points expiry dates to customers and in the customers list, and no longer lets a balance go negative after an inactivity reset.
 
 = 5.7.12 =
 MyRewards content, reward coupons and points preview now show in the WooCommerce block cart and checkout.

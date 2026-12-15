@@ -410,9 +410,13 @@ class Coupon extends \LWS\WOOREWARDS\Abstracts\Unlockable
 
 	protected function getCustomExcerpt($user)
 	{
-		$txt = $this->getCustomDescription(false);
-		if (empty($txt))
+		$txt = (string)$this->getCustomDescription(false);
+		if (\strlen($txt) && $user) {
+			$txt = \apply_filters('wpml_translate_string', $txt, 'description', $this->getPackageWPML());
+		}
+		if (empty($txt)) {
 			$txt = $this->getCouponDescription('frontend', \date_create());
+		}
 		return $txt;
 	}
 

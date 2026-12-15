@@ -91,11 +91,14 @@ class Mailer
 	public $altBody    = false;
 
 	/** $coupon_id (array|id) an array of coupon post id.
-	 * That function switch langage the time it formats and send the email
-	 * @see https://wpml.org/documentation/support/sending-emails-with-wpml/ */
+	 * That function switch language the time it formats and send the email
+	 * @see https://wpml.org/documentation/support/sending-emails-with-wpml/
+	 * @param mixed $data if it has an array entry or object property named `user_language`,
+	 * it is used to switch language to instead of searching by email.
+	 */
 	function sendMail($email, $template, $data=null)
 	{
-		do_action('wpml_switch_language_for_email', $email); // switch to user language before format email
+		$switch_method = $this->switchLanguage($email, $data); // switch to user language before format email
 
 		$settings = $this->getSettings($template, true);
 		$settings = $this->translateSettings($template, $settings);
@@ -133,7 +136,93 @@ class Mailer
 		);
 		$this->altBody = false;
 
-		do_action('wpml_restore_language_from_email');
+		$this->restoreLanguage($switch_method);
+	}
+
+	/** @param \WC_Order $order
+	 * @return void
+	 */
+	public function setOrderLanguageAfterSave($order)
+	{
+		if ($order) {
+			$language = $order->get_meta('wpml_language');
+			if ($language) {
+				$user_id = (int)$order->get_user_id();
+				if ($user_id) {
+					\update_user_meta($user_id, 'lwswpml_language', $language);
+				}
+			}
+		}
+	}
+
+	/**	@param mixed $data if array or object, looks for a `user_language` entry or property
+	 *	that should content the wpml language code to switch to.
+	 *
+	 * If an order is available at email time, WPML stores the current checkout language
+	 * @code php
+	 * $order->get_meta('wpml_language')
+	 * @endcode
+	 *
+	 *	@return int indicates the wpml hook called for switch to help restore the right way:
+	 *	* -1: no switch done
+	 *	* 0: `wpml_switch_language_for_email`
+	 *  * 1: `wpml_switch_language`
+	 */
+	private function switchLanguage(string $user_email, $data = null): int
+	{
+		$language = apply_filters('wpml_user_language', null, $user_email);
+		if ($language) {
+			// we don't use `do_action('wpml_switch_language_for_email', $user_email);`
+			// anymore since we need to know if a switch occurred
+			$current_lang = apply_filters('wpml_current_language', NULL);
+			if ($language !== $current_lang) {
+				do_action('wpml_switch_language', (string)$language);
+				return 1;
+			} else {
+				return -1;
+			}
+		}
+
+		if ($data) {
+			$language = null;
+			$user_id = 0;
+			if (\is_object($data)) {
+				$language = $data->user_language ?? null;
+				if (!$language && isset($data->user) && \is_a($data->user, 'WP_User')) {
+					$user_id = $data->user->ID;
+				}
+			} elseif (\is_array($data)) {
+				$language = $data['user_language'] ?? null;
+				if (!$language && isset($data['user']) && \is_a($data['user'], 'WP_User')) {
+					$user_id = $data['user']->ID;
+				}
+			}
+
+			if (!$language && $user_id) {
+				$language = \get_user_meta($user_id, 'lwswpml_language', true);
+			}
+
+			if ($language) {
+				$current_lang = apply_filters('wpml_current_language', NULL);
+				if ($language !== $current_lang) {
+					do_action('wpml_switch_language', (string)$language);
+					return 1;
+				} else {
+					return -1;
+				}
+			}
+		}
+
+		return -1;
+	}
+
+	private function restoreLanguage(int $method = 0): void
+	{
+		if (0 === $method) {
+			do_action('wpml_restore_language_from_email');
+		} elseif (1 === $method) {
+			do_action('wpml_switch_language', null); // Closes the switch scope.
+		}
 	}
 
 	/** @return string from mail header */
@@ -417,6 +506,10 @@ class Mailer
 
 		$this->altBody = false;
 		add_action('phpmailer_init', array($this, 'addAltBody'), 9, 1);
+
+		// Conveniency: store last language used during an order creation
+		// since WPML stores it within the order when we need it for the user
+		add_action('woocommerce_after_order_object_save', [$this, 'setOrderLanguageAfterSave']);
 	}
 
 	protected function translateSettings($template, &$settings)
