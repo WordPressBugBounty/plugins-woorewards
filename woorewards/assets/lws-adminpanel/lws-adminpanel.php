@@ -5,7 +5,7 @@
  * Plugin URI: https://plugins.longwatchstudio.com
  * Author: Long Watch Studio
  * Author URI: https://longwatchstudio.com
- * Version: 5.8.0
+ * Version: 5.8.1
  * Text Domain: lws-adminpanel
  *
  */
@@ -57,7 +57,7 @@ if( false === has_action('plugins_loaded', 'lws_adminpanel_init_v4') )
 
 add_filter('lws_adminpanel_versions', function($versions){
 	$previous = $versions;
-	$versions['5.8.0'] = __FILE__;
+	$versions['5.8.1'] = __FILE__;
 
 	if (defined('WP_DEBUG') && WP_DEBUG) {
 		// same version declared by another copy: warn if their content differs

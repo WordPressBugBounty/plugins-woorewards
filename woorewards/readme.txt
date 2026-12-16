@@ -4,7 +4,7 @@ Tags: points and rewards, loyalty program, woocommerce loyalty, reward points, r
 Requires at least: 5.3
 Tested up to: 7.2
 Requires PHP: 7.3.0
-Stable tag: 5.7.13
+Stable tag: 5.7.14
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -153,6 +153,10 @@ See the (compatibility report)[https://wpml.org/plugin/woorewards/] by WPML.
 5. Styling options
 
 == Changelog ==
+
+= 5.7.14 =
+* Fix - Store API checkout requests without an "extensions" object were refused
+* Fix - WooRewards emails prefer last order stored language since WPML fallback to default language without letting us know
 
 = 5.7.13 =
 * Fix - A reward's custom description remained in the default WPML language in the coupon

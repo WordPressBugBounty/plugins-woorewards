@@ -155,13 +155,31 @@ class Mailer
 		}
 	}
 
+	/** @return bool if the language was switch (current was different)
+	 *	@param string $language the code to switch to */
+	private function _doSwitchLanguage(string $language): bool
+	{
+		$current_lang = apply_filters('wpml_current_language', NULL);
+		if ($language !== $current_lang) {
+			do_action('wpml_switch_language', (string)$language);
+			return true;
+		} else {
+			return false;
+		}
+	}
+
 	/**	@param mixed $data if array or object, looks for a `user_language` entry or property
-	 *	that should content the wpml language code to switch to.
+	 *	that could contain the wpml language code to switch to.
 	 *
 	 * If an order is available at email time, WPML stores the current checkout language
 	 * @code php
 	 * $order->get_meta('wpml_language')
 	 * @endcode
+	 *
+	 * We don't use `do_action('wpml_switch_language_for_email', $user_email);`
+	 * anymore since we need to know if a switch occurred.
+	 * The filter 'wpml_user_language' is no use neither since WPML always returns
+	 * a language for that filter: the user's WPML language, else the request's language, else the site's default language
 	 *
 	 *	@return int indicates the wpml hook called for switch to help restore the right way:
 	 *	* -1: no switch done
@@ -170,47 +188,43 @@ class Mailer
 	 */
 	private function switchLanguage(string $user_email, $data = null): int
 	{
-		$language = apply_filters('wpml_user_language', null, $user_email);
-		if ($language) {
-			// we don't use `do_action('wpml_switch_language_for_email', $user_email);`
-			// anymore since we need to know if a switch occurred
-			$current_lang = apply_filters('wpml_current_language', NULL);
-			if ($language !== $current_lang) {
-				do_action('wpml_switch_language', (string)$language);
-				return 1;
-			} else {
-				return -1;
+		// first, lets the same opportunity as wpml for someone to answer
+		$language = apply_filters( 'wpml_user_email_language', null, $user_email );
+		if (!$language) {
+			// Else, is a language given in data, or at least a user?
+			$user_id = 0;
+			if ($data) {
+				if (\is_object($data)) {
+					$language = $data->user_language ?? null;
+					$user_id = (isset($data->user) && \is_a($data->user, 'WP_User')) ? $data->user->ID : 0;
+				} elseif (\is_array($data)) {
+					$language = $data['user_language'] ?? null;
+					$user_id = (isset($data['user']) && \is_a($data['user'], 'WP_User')) ? $data['user']->ID : 0;
+				}
+			}
+
+			if (!$language) {
+				// still no language, do we have a user to look for?
+				if (!$user_id) {
+					$user = \get_user_by('email', $user_email);
+					$user_id = $user ? $user->ID : 0;
+				}
+				if ($user_id) {
+					$language_meta_keys = [
+						'lwswpml_language', // first look at was could be saved
+						'icl_admin_language', // then on what could be selected
+					];
+					foreach ($language_meta_keys as $language_meta_key) {
+						$language = \get_user_meta($user_id, $language_meta_key, true);
+						if ($language) break;
+					}
+				}
 			}
 		}
 
-		if ($data) {
-			$language = null;
-			$user_id = 0;
-			if (\is_object($data)) {
-				$language = $data->user_language ?? null;
-				if (!$language && isset($data->user) && \is_a($data->user, 'WP_User')) {
-					$user_id = $data->user->ID;
-				}
-			} elseif (\is_array($data)) {
-				$language = $data['user_language'] ?? null;
-				if (!$language && isset($data['user']) && \is_a($data['user'], 'WP_User')) {
-					$user_id = $data['user']->ID;
-				}
-			}
-
-			if (!$language && $user_id) {
-				$language = \get_user_meta($user_id, 'lwswpml_language', true);
-			}
-
-			if ($language) {
-				$current_lang = apply_filters('wpml_current_language', NULL);
-				if ($language !== $current_lang) {
-					do_action('wpml_switch_language', (string)$language);
-					return 1;
-				} else {
-					return -1;
-				}
-			}
+		if ($language) {
+			// We have a user's language, so switch to it
+			return $this->_doSwitchLanguage(\strtolower((string)$language)) ? 1 : -1;
 		}
 
 		return -1;

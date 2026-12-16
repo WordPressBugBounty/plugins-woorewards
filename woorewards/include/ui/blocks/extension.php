@@ -155,13 +155,13 @@ class Extension {
 				'description' => __('List of Loyalty systems.', 'woorewards-lite'),
 				'context'     => ['view', 'edit'],
 				'readonly'    => false,
-				'type'        => 'array',
-				'items'       => \array_fill_keys(\array_keys($this->getSystems()), [
+				'type'        => ['object', 'null'],
+				'additionalProperties' => [
 					'description' => __('System description.', 'woorewards-lite'),
 					'context'     => ['view', 'edit'],
 					'readonly'    => false,
-					'type'        => 'array',
-					'items'       => [
+					'type'        => 'object',
+					'properties'  => [
 						'used' => [
 							'description' => __('Points used in Cart.', 'woorewards-lite'),
 							'type'        => ['integer', 'null'],
@@ -217,14 +217,14 @@ class Extension {
 							'readonly'    => false,
 						],
 					]
-				]),
+				],
 			]
 		];
 		$schema['html'] = [
 			'description' => __('Rendered content zones of the Cart and Checkout pages.', 'woorewards-lite'),
 			'context'     => ['view', 'edit'],
 			'readonly'    => true,
-			'type'        => 'object',
+			'type'        => ['object', 'null'],
 			'properties'  => [
 				'cart'     => $this->htmlEntriesSchema(__('Content zones of the Cart page.', 'woorewards-lite')),
 				'checkout' => $this->htmlEntriesSchema(__('Content zones of the Checkout page.', 'woorewards-lite')),
